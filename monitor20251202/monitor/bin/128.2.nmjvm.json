@@ -1,0 +1,32 @@
+{
+  "beans" : [ {
+    "name" : "Hadoop:service=NodeManager,name=JvmMetrics",
+    "modelerType" : "JvmMetrics",
+    "tag.Context" : "jvm",
+    "tag.ProcessName" : "NodeManager",
+    "tag.SessionId" : null,
+    "tag.Hostname" : "core-1-1.emr-demo.cn-north-1.emr.example.com",
+    "MemNonHeapUsedM" : 101.07755,
+    "MemNonHeapCommittedM" : 102.75,
+    "MemNonHeapMaxM" : -1.0,
+    "MemHeapUsedM" : 1379.6385,
+    "MemHeapCommittedM" : 4055.0,
+    "MemHeapMaxM" : 7282.0,
+    "MemMaxM" : 7282.0,
+    "GcCount" : 36,
+    "GcTimeMillis" : 1560,
+    "GcNumWarnThresholdExceeded" : 0,
+    "GcNumInfoThresholdExceeded" : 0,
+    "GcTotalExtraSleepTime" : 171,
+    "ThreadsNew" : 0,
+    "ThreadsRunnable" : 215,
+    "ThreadsBlocked" : 3,
+    "ThreadsWaiting" : 13,
+    "ThreadsTimedWaiting" : 92,
+    "ThreadsTerminated" : 0,
+    "LogFatal" : 0,
+    "LogError" : 0,
+    "LogWarn" : 260,
+    "LogInfo" : 8387
+  } ]
+}

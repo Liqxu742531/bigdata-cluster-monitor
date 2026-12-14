@@ -1,0 +1,2 @@
+bjwg01-public-datacenter120010066.bjwg01.ksyun.com,active
+bjwg01-public-datacenter120010001.bjwg01.ksyun.com,standby

@@ -1,0 +1,9 @@
+{"bjwg01-public-datacenter120018011.bjwg01.ksyun.com":
+	{"region":"BJWG",
+	"sub_type":"BIG",
+	"ip":"10.0.1.11",
+	"project":"logrelay",
+	"check_dirs": ["/data"],
+	"module_list": ["cdn_file_bj","cdn_live_bj","cdn_small_file_bj","cm_exchange","dorado","slalog"]
+	}
+}

@@ -1,0 +1,11 @@
+queueName
+capacity
+usedCapacity
+maxCapacity
+absoluteCapacity
+absoluteMaxCapacity
+absoluteUsedCapacity
+numApplications
+state
+resourcesUsedMemory
+resourcesUsedvCores

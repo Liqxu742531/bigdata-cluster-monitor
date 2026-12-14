@@ -1,0 +1,42 @@
+#def!/usr/bin/python
+#-*- coding: utf-8 -*-
+from __future__ import division
+from __future__ import print_function
+import requests
+import json
+import time
+#from views import post_data_host
+
+cluster_url = 'http://10.0.4.15:8081/v1/cluster'
+mem_url = 'http://10.0.4.15:8081/v1/cluster/memory'
+query_url = 'http://10.0.4.15:8081/v1/query'
+
+def presto_monitor(url):
+    result = json.loads(requests.get(url=url).content)
+    return result
+
+cluster_res = presto_monitor(cluster_url)
+cluster_res['totalInputBytes'] = str(round(float(cluster_res['totalInputBytes'])/1024/1024/1024/1024,3))
+cluster_res['totalInputTB'] = cluster_res.pop('totalInputBytes')
+print(cluster_res)
+
+memory_res = presto_monitor(mem_url)
+memory_res_general = memory_res['general']
+mem_general={}
+mem_general['maxGB'] = str(round(float(memory_res_general['maxBytes'])/1024/1024/1024,3))
+
+mem_general['reservedGB'] = str(round(float(memory_res_general['reservedBytes'])/1024/1024/1024,3))
+
+mem_general['freeGB'] = str(round(float(memory_res_general['freeBytes'])/1024/1024/1024,3))
+
+mon_dict=dict(cluster_res,**mem_general)
+presto_mon_dict={}
+times = time.time()
+def presto_execute():
+    for k,v in mon_dict.items():
+        key = 'presto.'+k
+        presto_mon_dict[key] = v    
+    presto_mon_dict['timestamp'] = times
+    return presto_mon_dict
+presto_mon = presto_execute()
+coodinator_host = '10.0.4.15'

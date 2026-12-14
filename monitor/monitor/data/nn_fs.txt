@@ -1,0 +1,13 @@
+MissingBlocks,0
+ExpiredHeartbeats,1
+TransactionsSinceLastCheckpoint,1124955
+TransactionsSinceLastLogRoll,104673
+LastCheckpointTime,1571920234418
+CapacityTotalGB,19658560.0
+CapacityUsedGB,14584369.0
+CapacityRemainingGB,5072583.0
+TotalLoad,20628
+SnapshottableDirectories,0
+Snapshots,0
+BlocksTotal,198107506
+FilesTotal,205379451

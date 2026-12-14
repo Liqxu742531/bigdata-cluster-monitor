@@ -1,0 +1,17 @@
+MissingBlocks
+ExpiredHeartbeats
+TransactionsSinceLastCheckpoint
+TransactionsSinceLastLogRoll
+LastCheckpointTime
+CapacityTotalGB
+CapacityUsedGB
+CapacityRemainingGB
+TotalLoad
+SnapshottableDirectories
+Snapshots
+BlocksTotal
+FilesTotal
+PendingDeletionBlocks
+UnderReplicatedBlocks
+CorruptBlocks
+ScheduledReplicationBlocks

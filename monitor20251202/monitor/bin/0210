@@ -1,0 +1,824 @@
+core-1-9.emr-demo.cn-north-1.emr.example.com
+core-1-19.emr-demo.cn-north-1.emr.example.com
+core-1-20.emr-demo.cn-north-1.emr.example.com
+core-1-17.emr-demo.cn-north-1.emr.example.com
+core-1-4.emr-demo.cn-north-1.emr.example.com
+core-1-3.emr-demo.cn-north-1.emr.example.com
+core-1-10.emr-demo.cn-north-1.emr.example.com
+core-1-13.emr-demo.cn-north-1.emr.example.com
+core-1-16.emr-demo.cn-north-1.emr.example.com
+core-1-2.emr-demo.cn-north-1.emr.example.com
+core-1-1.emr-demo.cn-north-1.emr.example.com
+core-1-12.emr-demo.cn-north-1.emr.example.com
+core-1-15.emr-demo.cn-north-1.emr.example.com
+core-1-8.emr-demo.cn-north-1.emr.example.com
+core-1-7.emr-demo.cn-north-1.emr.example.com
+core-1-14.emr-demo.cn-north-1.emr.example.com
+core-1-18.emr-demo.cn-north-1.emr.example.com
+core-1-6.emr-demo.cn-north-1.emr.example.com
+core-1-11.emr-demo.cn-north-1.emr.example.com
+core-1-5.emr-demo.cn-north-1.emr.example.com
+True
+[u'core-1-9.emr-demo.cn-north-1.emr.example.com', u'core-1-19.emr-demo.cn-north-1.emr.example.com', u'core-1-20.emr-demo.cn-north-1.emr.example.com', u'core-1-17.emr-demo.cn-north-1.emr.example.com', u'core-1-4.emr-demo.cn-north-1.emr.example.com', u'core-1-3.emr-demo.cn-north-1.emr.example.com', u'core-1-10.emr-demo.cn-north-1.emr.example.com', u'core-1-13.emr-demo.cn-north-1.emr.example.com', u'core-1-16.emr-demo.cn-north-1.emr.example.com', u'core-1-2.emr-demo.cn-north-1.emr.example.com', u'core-1-1.emr-demo.cn-north-1.emr.example.com', u'core-1-12.emr-demo.cn-north-1.emr.example.com', u'core-1-15.emr-demo.cn-north-1.emr.example.com', u'core-1-8.emr-demo.cn-north-1.emr.example.com', u'core-1-7.emr-demo.cn-north-1.emr.example.com', u'core-1-14.emr-demo.cn-north-1.emr.example.com', u'core-1-18.emr-demo.cn-north-1.emr.example.com', u'core-1-6.emr-demo.cn-north-1.emr.example.com', u'core-1-11.emr-demo.cn-north-1.emr.example.com', u'core-1-5.emr-demo.cn-north-1.emr.example.com']
+http://core-1-9.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-9.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-19.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-19.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-20.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-20.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-17.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-17.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-4.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-4.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-3.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-3.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-10.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-10.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-13.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-13.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-16.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-16.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-2.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-2.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-1.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-1.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-12.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-12.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-15.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-15.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-8.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-8.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-7.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-7.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-14.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-14.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-18.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-18.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-6.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-6.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-11.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-11.emr-demo.cn-north-1.emr.example.com-50010
+http://core-1-5.emr-demo.cn-north-1.emr.example.com:50075/jmx?qry=Hadoop:service=DataNode,name=DataNodeActivity-core-1-5.emr-demo.cn-north-1.emr.example.com-50010
+[u'core-1-9.emr-demo.cn-north-1.emr.example.com', u'core-1-19.emr-demo.cn-north-1.emr.example.com', u'core-1-20.emr-demo.cn-north-1.emr.example.com', u'core-1-17.emr-demo.cn-north-1.emr.example.com', u'core-1-4.emr-demo.cn-north-1.emr.example.com', u'core-1-3.emr-demo.cn-north-1.emr.example.com', u'core-1-10.emr-demo.cn-north-1.emr.example.com', u'core-1-13.emr-demo.cn-north-1.emr.example.com', u'core-1-16.emr-demo.cn-north-1.emr.example.com', u'core-1-2.emr-demo.cn-north-1.emr.example.com', u'core-1-1.emr-demo.cn-north-1.emr.example.com', u'core-1-12.emr-demo.cn-north-1.emr.example.com', u'core-1-15.emr-demo.cn-north-1.emr.example.com', u'core-1-8.emr-demo.cn-north-1.emr.example.com', u'core-1-7.emr-demo.cn-north-1.emr.example.com', u'core-1-14.emr-demo.cn-north-1.emr.example.com', u'core-1-18.emr-demo.cn-north-1.emr.example.com', u'core-1-6.emr-demo.cn-north-1.emr.example.com', u'core-1-11.emr-demo.cn-north-1.emr.example.com', u'core-1-5.emr-demo.cn-north-1.emr.example.com']
+core-1-9.emr-demo.cn-north-1.emr.example.com
+core-1-19.emr-demo.cn-north-1.emr.example.com
+core-1-20.emr-demo.cn-north-1.emr.example.com
+core-1-17.emr-demo.cn-north-1.emr.example.com
+core-1-4.emr-demo.cn-north-1.emr.example.com
+core-1-3.emr-demo.cn-north-1.emr.example.com
+core-1-10.emr-demo.cn-north-1.emr.example.com
+core-1-13.emr-demo.cn-north-1.emr.example.com
+core-1-16.emr-demo.cn-north-1.emr.example.com
+core-1-2.emr-demo.cn-north-1.emr.example.com
+core-1-1.emr-demo.cn-north-1.emr.example.com
+core-1-12.emr-demo.cn-north-1.emr.example.com
+core-1-15.emr-demo.cn-north-1.emr.example.com
+core-1-8.emr-demo.cn-north-1.emr.example.com
+core-1-7.emr-demo.cn-north-1.emr.example.com
+core-1-14.emr-demo.cn-north-1.emr.example.com
+core-1-18.emr-demo.cn-north-1.emr.example.com
+core-1-6.emr-demo.cn-north-1.emr.example.com
+core-1-11.emr-demo.cn-north-1.emr.example.com
+core-1-5.emr-demo.cn-north-1.emr.example.com
+http://core-1-1.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-1.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-2.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-2.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-3.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-3.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-4.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-4.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-5.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-5.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-6.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-6.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-7.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-7.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-8.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-8.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-9.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-9.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-10.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-10.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-11.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-11.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-12.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-12.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-13.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-13.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-14.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-14.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-15.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-15.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-16.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-16.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-17.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-17.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-18.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-18.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-19.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-19.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+http://core-1-20.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=NodeManagerMetrics
+http://core-1-20.emr-demo.cn-north-1.emr.example.com:8042/jmx?qry=Hadoop:service=NodeManager,name=JvmMetrics
+['master-1-1.emr-demo.cn-north-1.emr.example.com', 'master-1-2.emr-demo.cn-north-1.emr.example.com', 'master-1-3.emr-demo.cn-north-1.emr.example.com']
+10.0.3.3
+10.0.3.7
+10.0.3.5
+['Memory consumption / limit: <', '>531.14 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>458.95 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>474.07 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>487.15 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>449.69 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>467.09 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>468.06 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>404.38 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>410.77 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>408.47 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>405.80 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>403.10 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>401.55 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>403.69 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>406.20 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>410.73 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>402.30 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>401.41 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>399.03 MB</', '> / <', '>424.65 GB</', '>\n']
+['Memory consumption / limit: <', '>397.60 MB</', '> / <', '>424.65 GB</', '>\n']
+{u'blockedQueries': 0, u'queuedQueries': 0, u'runningTasks': 0, u'activeWorkers': 20, u'runningQueries': 0, 'totalInputTB': '0.235', u'runningDrivers': 0, u'reservedMemory': 0.0, u'adjustedQueueSize': 0, u'totalCpuTimeSecs': 15701, u'totalInputRows': 5006998312}
+master-1-2.emr-demo.cn-north-1.emr.example.com:8088
+queue {u'root.users.work.total_mem': 1790.099609375, u'root.rainbowx.kpi.total_vcore': 0, u'root.adhoc.total_vcore': 0, u'root.rainbowx.da_test.total_vcore': 0, u'root.reporting.used_mem': 0.0, u'root.default.used_mem': 6.0, u'root.rd.total_mem': 35.8017578125, u'root.adhoc.used_vcore': 0, u'root.reporting.p1.total_mem': 8.9501953125, u'root.reporting.p0.total_mem': 8.9501953125, u'root.rainbowx.low.total_vcore': 0, u'root.rainbowx.top.used_vcore': 5, u'root.adhoc.total_mem': 1790.099609375, u'root.flink.p0.used_mem': 0.0, u'root.flink.used_mem': 325.0, u'root.default.total_vcore': 0, u'root.users.total_mem': 1790.099609375, u'root.users.used_mem': 0.0, u'root.rd.total_vcore': 0, u'root.rainbowx.kpi.total_mem': 426.21484375, u'root.rainbowx.low.total_mem': 42.62109375, u'root.rainbowx.kpi.used_vcore': 634, u'root.rainbowx.normal.total_mem': 426.21484375, u'root.reporting.total_mem': 17.900390625, u'root.flink.p0.total_vcore': 0, u'root.rainbowx.normal.used_mem': 1.0, u'root.users.work.used_mem': 0.0, u'root.top.total_mem': 1790.099609375, u'root.flink.kpi.used_mem': 325.0, u'root.rainbowx.kylin.used_vcore': 0, u'root.rainbowx.used_mem': 8263.0, u'root.top.used_vcore': 0, u'root.rainbowx.top.used_mem': 24.0, u'root.rainbowx.normal.total_vcore': 0, u'root.rainbowx.top.total_mem': 426.21484375, u'root.rd.used_mem': 0.0, u'root.reporting.p1.used_mem': 0.0, u'root.rainbowx.da_test.used_vcore': 0, u'root.top.total_vcore': 0, u'root.reporting.total_vcore': 0, u'root.dolphinscheduler.total_vcore': 0, u'root.flink.p0.total_mem': 17.5498046875, u'root.reporting.p1.used_vcore': 0, u'root.reporting.p0.total_vcore': 0, u'root.dolphinscheduler.total_mem': 17.900390625, u'root.rainbowx.total_vcore': 0, u'root.rainbowx.low.used_mem': 0.0, u'root.reporting.used_vcore': 0, u'root.rainbowx.kylin.total_vcore': 0, u'root.flink.p0.used_vcore': 0, u'root.rainbowx.kpi.used_mem': 8238.0, u'root.flink.used_vcore': 11, u'root.rainbowx.total_mem': 1790.099609375, u'root.flink.kpi.total_mem': 0.3505859375, u'root.rainbowx.da_test.total_mem': 426.21484375, u'root.reporting.p0.used_vcore': 0, u'root.adhoc.used_mem': 0.0, u'root.flink.total_vcore': 0, u'root.default.total_mem': 1790.099609375, u'root.dolphinscheduler.used_mem': 0.0, u'root.rainbowx.low.used_vcore': 0, u'root.users.used_vcore': 0, u'root.users.work.total_vcore': 0, u'root.rainbowx.da_test.used_mem': 0.0, u'root.dolphinscheduler.used_vcore': 0, u'root.flink.kpi.total_vcore': 0, u'root.rainbowx.normal.used_vcore': 1, u'root.rainbowx.kylin.used_mem': 0.0, u'root.flink.total_mem': 17.900390625, u'root.top.used_mem': 0.0, u'root.rainbowx.kylin.total_mem': 42.62109375, u'root.rainbowx.top.total_vcore': 0, u'root.users.total_vcore': 0, u'root.reporting.p1.total_vcore': 0, u'root.rd.used_vcore': 0, u'root.flink.kpi.used_vcore': 11, u'root.rainbowx.used_vcore': 640, u'root.reporting.p0.used_mem': 0.0, u'root.users.work.used_vcore': 0, u'root.default.used_vcore': 2}
+20250210 http://master-1-1.emr-demo.cn-north-1.emr.example.com:50070/jmx?qry=Hadoop:service=NameNode,name=FSNamesystem
+{u'beans': [{u'PendingReconstructionBlocks': 0, u'LowRedundancyECBlockGroups': 0, u'NumDecomDeadDataNodes': 0, u'ReadLockLongHoldCount': 0, u'NumEnteringMaintenanceDataNodes': 0, u'PendingDeletionECBlocks': 0, u'TotalECBlockGroups': 0, u'BytesInFutureECBlockGroups': 0, u'CapacityTotalGB': 140593.0, u'MissingBlocks': 0, u'TotalReplicatedBlocks': 624937, u'CorruptBlocks': 0, u'HighestPriorityLowRedundancyECBlocks': 0, u'CapacityUsedNonDFS': 5031142098183, u'StaleDataNodes': 0, u'tag.Context': u'dfs', u'NumLiveDataNodes': 20, u'CapacityUsedGB': 17950.0, u'PendingDataNodeMessageCount': 0, u'LockQueueLength': 0, u'CapacityRemainingGB': 110797.0, u'TotalSyncCount': 56, u'FilesTotal': 799343, u'NumDeadDataNodes': 0, u'BytesInFutureReplicatedBlocks': 0, u'TransactionsSinceLastLogRoll': 65, u'WriteLockLongHoldCount': 0, u'PendingReplicationBlocks': 0, u'modelerType': u'FSNamesystem', u'NumEncryptionZones': 0, u'CurrentTokensCount': 0, u'UnderReplicatedBlocks': 0, u'LowRedundancyReplicatedBlocks': 0, u'tag.HAState': u'active', u'NumActiveClients': 25, u'ScheduledReplicationBlocks': 0, u'LastCheckpointTime': 1739160742308, u'VolumeFailuresTotal': 0, u'NumTimedOutPendingReconstructions': 0, u'BlockCapacity': 16777216, u'PendingDeletionReplicatedBlocks': 0, u'MissingReplicationOneBlocks': 0, u'EstimatedCapacityLostTotal': 0, u'CorruptReplicatedBlocks': 0, u'CapacityTotal': 150961081815040, u'SnapshottableDirectories': 0, u'BlocksTotal': 624937, u'LastWrittenTransactionId': 311290050, u'NumDecommissioningDataNodes': 0, u'MissingReplOneBlocks': 0, u'MillisSinceLastLoadedEdits': 0, u'ExpiredHeartbeats': 0, u'LowRedundancyBlocks': 0, u'MissingReplicatedBlocks': 0, u'NumDecomLiveDataNodes': 0, u'PendingDeletionBlocks': 0, u'ExcessBlocks': 0, u'NumInMaintenanceDeadDataNodes': 0, u'name': u'Hadoop:service=NameNode,name=FSNamesystem', u'NumInServiceLiveDataNodes': 20, u'CapacityUsed': 19273558612729, u'tag.Hostname': u'master-1-1.emr-demo.cn-north-1.emr.example.com', u'TransactionsSinceLastCheckpoint': 762855, u'tag.TotalSyncTimes': u'35 25 ', u'NumInMaintenanceLiveDataNodes': 0, u'Snapshots': 0, u'CapacityRemaining': 118967489165961, u'PostponedMisreplicatedBlocks': 0, u'MissingECBlockGroups': 0, u'NumStaleStorages': 0, u'ProvidedCapacityTotal': 0, u'tag.EnabledEcPolicies': u'RS-6-3-1024k', u'TotalLoad': 100, u'HighestPriorityLowRedundancyReplicatedBlocks': 0, u'CorruptECBlockGroups': 0, u'NumFilesUnderConstruction': 25}]}
+20250210 http://master-1-1.emr-demo.cn-north-1.emr.example.com:50070/jmx?qry=Hadoop:service=NameNode,name=JvmMetrics
+{u'beans': [{u'ThreadsWaiting': 13, u'MemNonHeapUsedM': 122.52371, u'LogError': 0, u'tag.Context': u'jvm', u'MemNonHeapCommittedM': 125.19922, u'GcNumInfoThresholdExceeded': 1, u'GcTimeMillis': 56684, u'MemHeapMaxM': 7987.25, u'modelerType': u'JvmMetrics', u'MemHeapUsedM': 1856.5829, u'ThreadsBlocked': 3, u'LogWarn': 8287, u'GcTimeMillisConcurrentMarkSweep': 289, u'GcTimeMillisParNew': 56395, u'MemHeapCommittedM': 7987.25, u'GcCountParNew': 4048, u'MemNonHeapMaxM': -1.0, u'GcCountConcurrentMarkSweep': 3, u'tag.SessionId': None, u'ThreadsNew': 0, u'ThreadsRunnable': 20, u'GcCount': 4051, u'name': u'Hadoop:service=NameNode,name=JvmMetrics', u'tag.Hostname': u'master-1-1.emr-demo.cn-north-1.emr.example.com', u'ThreadsTimedWaiting': 830, u'MemMaxM': 7987.25, u'GcTotalExtraSleepTime': 8911, u'tag.ProcessName': u'NameNode', u'GcNumWarnThresholdExceeded': 0, u'GcTimePercentage': 0, u'LogInfo': 38851228, u'LogFatal': 0, u'ThreadsTerminated': 0}]}
+20250210 http://master-1-1.emr-demo.cn-north-1.emr.example.com:50070/jmx?qry=Hadoop:service=NameNode,name=NameNodeActivity
+{u'beans': [{u'ResourceCheckTimeNumOps': 2067724, u'RenameSnapshotOps': 0, u'TotalFileOps': 153985322, u'GetAdditionalDatanodeOps': 0, u'ResourceCheckTimeAvgTime': 0.04, u'GetEditNumOps': 0, u'SuccessfulReReplications': 648344, u'NumEditLogLoadedAvgCount': 29023.666666666668, u'GetAliasMapAvgTime': 0.0, u'TransactionsNumOps': 83734482, u'CreateSymlinkOps': 0, u'StorageBlockReportNumOps': 3238, u'tag.Context': u'dfs', u'FilesRenamed': 9104960, u'NumEditLogLoadedNumOps': 3, u'EditLogTailIntervalAvgTime': 532.3333333333334, u'BlockOpsQueued': 2, u'GetLinkTargetOps': 0, u'NumTimesReReplicationNotScheduled': 18, u'GetEditAvgTime': 0.0, u'modelerType': u'NameNodeActivity', u'EditLogFetchTimeAvgTime': 4.333333333333333, u'SnapshotDiffReportOps': 0, u'CacheReportNumOps': 0, u'FsImageLoadTime': 6625, u'PutImageNumOps': 110, u'GenerateEDEKTimeAvgTime': 0.0, u'GetListingOps': 8861704, u'DeleteBlocksQueued': 2, u'GenerateEDEKTimeNumOps': 0, u'PendingEditsCount': 0, u'FilesInGetListingOps': 447753097, u'AddBlockOps': 12535963, u'WarmUpEDEKTimeNumOps': 0, u'AllowSnapshotOps': 0, u'BlockReceivedAndDeletedOps': 29461720, u'PendingDeleteBlocksCount': 0, u'WarmUpEDEKTimeAvgTime': 0.0, u'ListSnapshottableDirOps': 0, u'EditLogTailIntervalNumOps': 3, u'TransactionsBatchedInSync': 251095589, u'EditLogTailTimeAvgTime': 161.0, u'FilesTruncated': 0, u'DisallowSnapshotOps': 0, u'tag.ProcessName': u'NameNode', u'DeleteFileOps': 2270613, u'GetImageNumOps': 0, u'TransactionsAvgTime': 0.0, u'TimeoutReReplications': 0, u'FileInfoOps': 67229978, u'tag.SessionId': None, u'GetAliasMapNumOps': 0, u'CreateSnapshotOps': 0, u'SafeModeTime': 36361, u'EditLogTailTimeNumOps': 3, u'name': u'Hadoop:service=NameNode,name=NameNodeActivity', u'DeleteSnapshotOps': 0, u'SyncsNumOps': 60194461, u'CacheReportAvgTime': 0.0, u'SyncsAvgTime': 1.0, u'CreateFileOps': 12919346, u'GetImageAvgTime': 0.0, u'StorageBlockReportAvgTime': 11.5, u'BlockOpsBatched': 3881596, u'EditLogFetchTimeNumOps': 3, u'FilesDeleted': 19124488, u'PutImageAvgTime': 431.0, u'tag.Hostname': u'master-1-1.emr-demo.cn-north-1.emr.example.com', u'GetBlockLocations': 41062758, u'FilesCreated': 19138772, u'FilesAppended': 0}]}
+20250210 http://master-1-1.emr-demo.cn-north-1.emr.example.com:50070/jmx?qry=Hadoop:service=NameNode,name=RpcActivityForPort8020
+{u'beans': [{u'tag.serverName': u'ClientNamenodeProtocol', u'RpcLockWaitTimeAvgTime': 0.015810276679841896, u'RpcQueueTimeAvgTime': 0.0, u'DeferredRpcProcessingTimeNumOps': 0, u'RpcProcessingTimeAvgTime': 0.1067193675889328, u'tag.Context': u'rpc', u'SentBytes': 248929172497, u'RpcAuthenticationSuccesses': 0, u'modelerType': u'RpcActivityForPort8020', u'RpcClientBackoff': 0, u'RpcAuthenticationFailures': 0, u'tag.port': u'8020', u'RpcSlowCalls': 0, u'tag.NumOpenConnectionsPerUser': u'{"work":4,"flink":3,"spark":3,"hdfs":21,"yarn":1,"hbase":21}', u'NumDroppedConnections': 0, u'RpcLockWaitTimeNumOps': 254095518, u'RpcAuthorizationFailures': 0, u'NumOpenConnections': 53, u'RpcAuthorizationSuccesses': 26696075, u'name': u'Hadoop:service=NameNode,name=RpcActivityForPort8020', u'tag.Hostname': u'master-1-1.emr-demo.cn-north-1.emr.example.com', u'RpcProcessingTimeNumOps': 254095518, u'RpcQueueTimeNumOps': 254095518, u'ReceivedBytes': 81331301328, u'CallQueueLength': 0, u'DeferredRpcProcessingTimeAvgTime': 0.0}]}
+20250210 http://master-1-1.emr-demo.cn-north-1.emr.example.com:50070/jmx?qry=Hadoop:service=NameNode,name=RpcDetailedActivityForPort8020
+{u'beans': [{u'UpdatePipelineNumOps': 1, u'CheckAccessAvgTime': 0.0, u'BlockReportNumOps': 1619, u'BlockReportAvgTime': 23.0, u'MonitorHealthNumOps': 1722980, u'GetEZForPathNumOps': 1245, u'UpdateBlockForPipelineAvgTime': 0.0, u'CommitBlockSynchronizationNumOps': 398, u'RenewLeaseAvgTime': 0.0, u'GetBlockLocationsNumOps': 41054173, u'modelerType': u'RpcDetailedActivityForPort8020', u'ListCachePoolsAvgTime': 0.0, u'BlockReceivedAndDeletedNumOps': 29461720, u'GetContentSummaryAvgTime': 0.0, u'GetListingNumOps': 8900794, u'GetServerDefaultsNumOps': 29264587, u'name': u'Hadoop:service=NameNode,name=RpcDetailedActivityForPort8020', u'SetSafeModeNumOps': 70, u'RecoverLeaseNumOps': 969, u'CompleteNumOps': 12918593, u'RenewLeaseNumOps': 9082838, u'FsyncAvgTime': 0.0, u'MkdirsNumOps': 809331, u'CompleteAvgTime': 0.0, u'RenameAvgTime': 0.0, u'UpdateBlockForPipelineNumOps': 570, u'SendHeartbeatNumOps': 11491401, u'FsyncNumOps': 115260, u'CreateNumOps': 12919346, u'VersionRequestAvgTime': 4.6, u'SetTimesNumOps': 27171, u'GetAclStatusAvgTime': 0.0, u'SetErasureCodingPolicyAvgTime': 0.0, u'SetReplicationAvgTime': 0.0, u'GetEZForPathAvgTime': 0.0, u'MonitorHealthAvgTime': 0.0, u'ListEncryptionZonesAvgTime': 0.0, u'GetServiceStatusAvgTime': 0.0, u'MkdirsAvgTime': 0.0, u'TransitionToActiveAvgTime': 1603.0, u'SetAclNumOps': 57, u'(external)NumOps': 202, u'ListCachePoolsNumOps': 28729, u'FileNotFoundExceptionNumOps': 22089, u'CommitBlockSynchronizationAvgTime': 0.0, u'StandbyExceptionNumOps': 346, u'SetPermissionNumOps': 1964989, u'AddBlockAvgTime': 0.0, u'TransitionToActiveNumOps': 1, u'BlockReceivedAndDeletedAvgTime': 0.0, u'RetriableExceptionAvgTime': 0.0, u'GetContentSummaryNumOps': 71390, u'RenameNumOps': 8873673, u'Rename2AvgTime': 0.0, u'RegisterDatanodeNumOps': 20, u'StandbyExceptionAvgTime': 15.294797687861271, u'GetServiceStatusNumOps': 2067085, u'GetBlockLocationsAvgTime': 0.0, u'tag.Hostname': u'master-1-1.emr-demo.cn-north-1.emr.example.com', u'RegisterDatanodeAvgTime': 18.65, u'SetTimesAvgTime': 0.0, u'GetFileInfoNumOps': 67229827, u'RollEditLogNumOps': 14354, u'VersionRequestNumOps': 20, u'GetServerDefaultsAvgTime': 0.0, u'AddBlockNumOps': 12535963, u'ListEncryptionZonesNumOps': 958, u'SetReplicationNumOps': 488282, u'SetSafeModeAvgTime': 0.0, u'DeleteNumOps': 2696449, u'CreateAvgTime': 0.0, u'tag.Context': u'rpcdetailed', u'UpdatePipelineAvgTime': 0.0, u'GetAclStatusNumOps': 574, u'GetFileInfoAvgTime': 0.0, u'RetriableExceptionNumOps': 8373, u'SetPermissionAvgTime': 0.0, u'tag.port': u'8020', u'SendHeartbeatAvgTime': 0.0, u'CheckAccessNumOps': 272, u'DeleteAvgTime': 0.0, u'(external)AvgTime': 0.0, u'RollEditLogAvgTime': 24.0, u'RecoverLeaseAvgTime': 0.0, u'SetErasureCodingPolicyNumOps': 87131, u'GetListingAvgTime': 0.0, u'Rename2NumOps': 231669, u'SetAclAvgTime': 0.0, u'FileNotFoundExceptionAvgTime': 0.0}]}
+20250210 http://master-1-1.emr-demo.cn-north-1.emr.example.com:50070/jmx?qry=Hadoop:service=NameNode,name=RpcDetailedActivityForPort8020
+{u'beans': [{u'UpdatePipelineNumOps': 1, u'CheckAccessAvgTime': 0.0, u'BlockReportNumOps': 1619, u'BlockReportAvgTime': 23.0, u'MonitorHealthNumOps': 1722980, u'GetEZForPathNumOps': 1245, u'UpdateBlockForPipelineAvgTime': 0.0, u'CommitBlockSynchronizationNumOps': 398, u'RenewLeaseAvgTime': 0.0, u'GetBlockLocationsNumOps': 41054173, u'modelerType': u'RpcDetailedActivityForPort8020', u'ListCachePoolsAvgTime': 0.0, u'BlockReceivedAndDeletedNumOps': 29461720, u'GetContentSummaryAvgTime': 0.0, u'GetListingNumOps': 8900794, u'GetServerDefaultsNumOps': 29264587, u'name': u'Hadoop:service=NameNode,name=RpcDetailedActivityForPort8020', u'SetSafeModeNumOps': 70, u'RecoverLeaseNumOps': 969, u'CompleteNumOps': 12918593, u'RenewLeaseNumOps': 9082838, u'FsyncAvgTime': 0.0, u'MkdirsNumOps': 809331, u'CompleteAvgTime': 0.0, u'RenameAvgTime': 0.0, u'UpdateBlockForPipelineNumOps': 570, u'SendHeartbeatNumOps': 11491401, u'FsyncNumOps': 115260, u'CreateNumOps': 12919346, u'VersionRequestAvgTime': 4.6, u'SetTimesNumOps': 27171, u'GetAclStatusAvgTime': 0.0, u'SetErasureCodingPolicyAvgTime': 0.0, u'SetReplicationAvgTime': 0.0, u'GetEZForPathAvgTime': 0.0, u'MonitorHealthAvgTime': 0.0, u'ListEncryptionZonesAvgTime': 0.0, u'GetServiceStatusAvgTime': 0.0, u'MkdirsAvgTime': 0.0, u'TransitionToActiveAvgTime': 1603.0, u'SetAclNumOps': 57, u'(external)NumOps': 202, u'ListCachePoolsNumOps': 28729, u'FileNotFoundExceptionNumOps': 22089, u'CommitBlockSynchronizationAvgTime': 0.0, u'StandbyExceptionNumOps': 346, u'SetPermissionNumOps': 1964989, u'AddBlockAvgTime': 0.0, u'TransitionToActiveNumOps': 1, u'BlockReceivedAndDeletedAvgTime': 0.0, u'RetriableExceptionAvgTime': 0.0, u'GetContentSummaryNumOps': 71390, u'RenameNumOps': 8873673, u'Rename2AvgTime': 0.0, u'RegisterDatanodeNumOps': 20, u'StandbyExceptionAvgTime': 15.294797687861271, u'GetServiceStatusNumOps': 2067085, u'GetBlockLocationsAvgTime': 0.0, u'tag.Hostname': u'master-1-1.emr-demo.cn-north-1.emr.example.com', u'RegisterDatanodeAvgTime': 18.65, u'SetTimesAvgTime': 0.0, u'GetFileInfoNumOps': 67229827, u'RollEditLogNumOps': 14354, u'VersionRequestNumOps': 20, u'GetServerDefaultsAvgTime': 0.0, u'AddBlockNumOps': 12535963, u'ListEncryptionZonesNumOps': 958, u'SetReplicationNumOps': 488282, u'SetSafeModeAvgTime': 0.0, u'DeleteNumOps': 2696449, u'CreateAvgTime': 0.0, u'tag.Context': u'rpcdetailed', u'UpdatePipelineAvgTime': 0.0, u'GetAclStatusNumOps': 574, u'GetFileInfoAvgTime': 0.0, u'RetriableExceptionNumOps': 8373, u'SetPermissionAvgTime': 0.0, u'tag.port': u'8020', u'SendHeartbeatAvgTime': 0.0, u'CheckAccessNumOps': 272, u'DeleteAvgTime': 0.0, u'(external)AvgTime': 0.0, u'RollEditLogAvgTime': 24.0, u'RecoverLeaseAvgTime': 0.0, u'SetErasureCodingPolicyNumOps': 87131, u'GetListingAvgTime': 0.0, u'Rename2NumOps': 231669, u'SetAclAvgTime': 0.0, u'FileNotFoundExceptionAvgTime': 0.0}]}
+20250210 http://master-1-1.emr-demo.cn-north-1.emr.example.com:50070/jmx?qry=Hadoop:service=NameNode,name=FSNamesystemState
+{u'beans': [{u'PendingReconstructionBlocks': 0, u'NumDecomDeadDataNodes': 0, u'NumEnteringMaintenanceDataNodes': 0, u'BlockDeletionStartTime': 1737461891471, u'NumLiveDataNodes': 20, u'NumInMaintenanceLiveDataNodes': 0, u'FilesTotal': 799343, u'SnapshotStats': u'{"SnapshottableDirectories":0,"Snapshots":0}', u'NumInMaintenanceDeadDataNodes': 0, u'PendingReplicationBlocks': 0, u'modelerType': u'org.apache.hadoop.hdfs.server.namenode.FSNamesystem', u'NumEncryptionZones': 0, u'PendingDeletionBlocks': 0, u'UnderReplicatedBlocks': 0, u'FsLockQueueLength': 0, u'CurrentTokensCount': 0, u'FSState': u'Operational', u'ScheduledReplicationBlocks': 0, u'TotalLoad': 100, u'VolumeFailuresTotal': 0, u'TotalSyncCount': 56, u'EstimatedCapacityLostTotal': 0, u'CapacityTotal': 150961081815040, u'BlocksTotal': 624937, u'TotalSyncTimes': u'35 25 ', u'NumStaleDataNodes': 0, u'NumDeadDataNodes': 0, u'LowRedundancyBlocks': 0, u'NumStaleStorages': 0, u'NumDecomLiveDataNodes': 0, u'name': u'Hadoop:service=NameNode,name=FSNamesystemState', u'NumInServiceLiveDataNodes': 20, u'CapacityUsed': 19273558612729, u'NumDecommissioningDataNodes': 0, u'CapacityRemaining': 118967434328867, u'MaxObjects': 0, u'ProvidedCapacityTotal': 0, u'TopUserOpCounts': u'{"timestamp":"2025-02-10T18:07:36+0800","windows":[{"ops":[{"opType":"*","totalCount":96,"topUsers":[{"user":"work","count":40},{"user":"spark","count":36},{"user":"flink","count":13},{"user":"yarn","count":6},{"user":"impala","count":1}],"allUsers":[{"user":"work","count":40},{"user":"spark","count":36},{"user":"flink","count":13},{"user":"yarn","count":6},{"user":"impala","count":1}]},{"opType":"listCachePools","totalCount":1,"topUsers":[{"user":"impala","count":1}],"allUsers":[{"user":"impala","count":1}]},{"opType":"listStatus","totalCount":26,"topUsers":[{"user":"flink","count":13},{"user":"spark","count":12},{"user":"yarn","count":1}],"allUsers":[{"user":"flink","count":13},{"user":"spark","count":12},{"user":"yarn","count":1}]},{"opType":"delete","totalCount":1,"topUsers":[{"user":"yarn","count":1}],"allUsers":[{"user":"yarn","count":1}]},{"opType":"getfileinfo","totalCount":38,"topUsers":[{"user":"work","count":36},{"user":"yarn","count":2}],"allUsers":[{"user":"work","count":36},{"user":"yarn","count":2}]},{"opType":"mkdirs","totalCount":1,"topUsers":[{"user":"work","count":1}],"allUsers":[{"user":"work","count":1}]},{"opType":"create","totalCount":3,"topUsers":[{"user":"work","count":2},{"user":"yarn","count":1}],"allUsers":[{"user":"work","count":2},{"user":"yarn","count":1}]},{"opType":"setPermission","totalCount":1,"topUsers":[{"user":"yarn","count":1}],"allUsers":[{"user":"yarn","count":1}]},{"opType":"open","totalCount":25,"topUsers":[{"user":"spark","count":24},{"user":"work","count":1}],"allUsers":[{"user":"spark","count":24},{"user":"work","count":1}]}],"windowLenMs":60000},{"ops":[{"opType":"*","totalCount":715,"topUsers":[{"user":"work","count":285},{"user":"spark","count":177},{"user":"mapred","count":156},{"user":"hbase","count":39},{"user":"yarn","count":30},{"user":"flink","count":19},{"user":"impala","count":5},{"user":"hdfs","count":2},{"user":"dolphinscheduler","count":2}],"allUsers":[{"user":"work","count":285},{"user":"spark","count":177},{"user":"mapred","count":156},{"user":"hbase","count":39},{"user":"yarn","count":30},{"user":"flink","count":19},{"user":"impala","count":5},{"user":"hdfs","count":2},{"user":"dolphinscheduler","count":2}]},{"opType":"rollEditLog","totalCount":2,"topUsers":[{"user":"hdfs","count":2}],"allUsers":[{"user":"hdfs","count":2}]},{"opType":"rename (options=[NONE])","totalCount":14,"topUsers":[{"user":"mapred","count":14}],"allUsers":[{"user":"mapred","count":14}]},{"opType":"listCachePools","totalCount":5,"topUsers":[{"user":"impala","count":5}],"allUsers":[{"user":"impala","count":5}]},{"opType":"listStatus","totalCount":221,"topUsers":[{"user":"mapred","count":114},{"user":"spark","count":63},{"user":"hbase","count":20},{"user":"flink","count":19},{"user":"yarn","count":5}],"allUsers":[{"user":"mapred","count":114},{"user":"spark","count":63},{"user":"hbase","count":20},{"user":"flink","count":19},{"user":"yarn","count":5}]},{"opType":"delete","totalCount":34,"topUsers":[{"user":"work","count":17},{"user":"mapred","count":7},{"user":"yarn","count":5},{"user":"hbase","count":5}],"allUsers":[{"user":"work","count":17},{"user":"mapred","count":7},{"user":"yarn","count":5},{"user":"hbase","count":5}]},{"opType":"getfileinfo","totalCount":191,"topUsers":[{"user":"work","count":164},{"user":"mapred","count":14},{"user":"yarn","count":10},{"user":"hbase","count":2},{"user":"dolphinscheduler","count":1}],"allUsers":[{"user":"work","count":164},{"user":"mapred","count":14},{"user":"yarn","count":10},{"user":"hbase","count":2},{"user":"dolphinscheduler","count":1}]},{"opType":"rename","totalCount":28,"topUsers":[{"user":"work","count":24},{"user":"hbase","count":4}],"allUsers":[{"user":"work","count":24},{"user":"hbase","count":4}]},{"opType":"mkdirs","totalCount":17,"topUsers":[{"user":"work","count":17}],"allUsers":[{"user":"work","count":17}]},{"opType":"create","totalCount":40,"topUsers":[{"user":"work","count":34},{"user":"yarn","count":5},{"user":"hbase","count":1}],"allUsers":[{"user":"work","count":34},{"user":"yarn","count":5},{"user":"hbase","count":1}]},{"opType":"setTimes","totalCount":2,"topUsers":[{"user":"hbase","count":2}],"allUsers":[{"user":"hbase","count":2}]},{"opType":"setPermission","totalCount":23,"topUsers":[{"user":"work","count":18},{"user":"yarn","count":5}],"allUsers":[{"user":"work","count":18},{"user":"yarn","count":5}]},{"opType":"open","totalCount":133,"topUsers":[{"user":"spark","count":114},{"user":"work","count":11},{"user":"mapred","count":7},{"user":"dolphinscheduler","count":1}],"allUsers":[{"user":"spark","count":114},{"user":"work","count":11},{"user":"mapred","count":7},{"user":"dolphinscheduler","count":1}]},{"opType":"contentSummary","totalCount":5,"topUsers":[{"user":"hbase","count":5}],"allUsers":[{"user":"hbase","count":5}]}],"windowLenMs":300000},{"ops":[{"opType":"*","totalCount":3325,"topUsers":[{"user":"work","count":1262},{"user":"spark","count":653},{"user":"yarn","count":432},{"user":"mapred","count":415},{"user":"hbase","count":319},{"user":"flink","count":145},{"user":"hdfs","count":38},{"user":"sftc013058","count":19},{"user":"impala","count":18},{"user":"sys_rainbow","count":16},{"user":"dolphinscheduler","count":8}],"allUsers":[{"user":"work","count":1262},{"user":"spark","count":653},{"user":"yarn","count":432},{"user":"mapred","count":415},{"user":"hbase","count":319},{"user":"flink","count":145},{"user":"hdfs","count":38},{"user":"sftc013058","count":19},{"user":"impala","count":18},{"user":"sys_rainbow","count":16},{"user":"dolphinscheduler","count":8}]},{"opType":"rollEditLog","totalCount":4,"topUsers":[{"user":"hdfs","count":4}],"allUsers":[{"user":"hdfs","count":4}]},{"opType":"rename (options=[NONE])","totalCount":18,"topUsers":[{"user":"mapred","count":18}],"allUsers":[{"user":"mapred","count":18}]},{"opType":"listCachePools","totalCount":18,"topUsers":[{"user":"impala","count":18}],"allUsers":[{"user":"impala","count":18}]},{"opType":"listStatus","totalCount":902,"topUsers":[{"user":"mapred","count":360},{"user":"spark","count":264},{"user":"flink","count":145},{"user":"hbase","count":98},{"user":"yarn","count":17},{"user":"sftc013058","count":10},{"user":"hdfs","count":5},{"user":"work","count":3}],"allUsers":[{"user":"mapred","count":360},{"user":"spark","count":264},{"user":"flink","count":145},{"user":"hbase","count":98},{"user":"yarn","count":17},{"user":"sftc013058","count":10},{"user":"hdfs","count":5},{"user":"work","count":3}]},{"opType":"delete","totalCount":183,"topUsers":[{"user":"yarn","count":83},{"user":"work","count":47},{"user":"hbase","count":38},{"user":"mapred","count":9},{"user":"sys_rainbow","count":4},{"user":"sftc013058","count":1},{"user":"hdfs","count":1}],"allUsers":[{"user":"yarn","count":83},{"user":"work","count":47},{"user":"hbase","count":38},{"user":"mapred","count":9},{"user":"sys_rainbow","count":4},{"user":"sftc013058","count":1},{"user":"hdfs","count":1}]},{"opType":"getfileinfo","totalCount":1084,"topUsers":[{"user":"work","count":771},{"user":"yarn","count":166},{"user":"hbase","count":83},{"user":"hdfs","count":27},{"user":"mapred","count":18},{"user":"sys_rainbow","count":8},{"user":"sftc013058","count":6},{"user":"dolphinscheduler","count":4},{"user":"spark","count":1}],"allUsers":[{"user":"work","count":771},{"user":"yarn","count":166},{"user":"hbase","count":83},{"user":"hdfs","count":27},{"user":"mapred","count":18},{"user":"sys_rainbow","count":8},{"user":"sftc013058","count":6},{"user":"dolphinscheduler","count":4},{"user":"spark","count":1}]},{"opType":"rename","totalCount":32,"topUsers":[{"user":"work","count":20},{"user":"hbase","count":12}],"allUsers":[{"user":"work","count":20},{"user":"hbase","count":12}]},{"opType":"mkdirs","totalCount":54,"topUsers":[{"user":"work","count":48},{"user":"sys_rainbow","count":4},{"user":"sftc013058","count":2}],"allUsers":[{"user":"work","count":48},{"user":"sys_rainbow","count":4},{"user":"sftc013058","count":2}]},{"opType":"listEncryptionZones","totalCount":1,"topUsers":[{"user":"hdfs","count":1}],"allUsers":[{"user":"hdfs","count":1}]},{"opType":"create","totalCount":136,"topUsers":[{"user":"yarn","count":83},{"user":"work","count":40},{"user":"hbase","count":13}],"allUsers":[{"user":"yarn","count":83},{"user":"work","count":40},{"user":"hbase","count":13}]},{"opType":"setTimes","totalCount":10,"topUsers":[{"user":"hbase","count":9},{"user":"work","count":1}],"allUsers":[{"user":"hbase","count":9},{"user":"work","count":1}]},{"opType":"setPermission","totalCount":119,"topUsers":[{"user":"yarn","count":83},{"user":"work","count":36}],"allUsers":[{"user":"yarn","count":83},{"user":"work","count":36}]},{"opType":"open","totalCount":744,"topUsers":[{"user":"spark","count":388},{"user":"work","count":296},{"user":"hbase","count":46},{"user":"mapred","count":10},{"user":"dolphinscheduler","count":4}],"allUsers":[{"user":"spark","count":388},{"user":"work","count":296},{"user":"hbase","count":46},{"user":"mapred","count":10},{"user":"dolphinscheduler","count":4}]},{"opType":"contentSummary","totalCount":20,"topUsers":[{"user":"hbase","count":20}],"allUsers":[{"user":"hbase","count":20}]}],"windowLenMs":1500000}]}'}]}
+True
+True
+True
+True
+presto.totalCpuTimeSecs 15701
+presto.runningQueries 0
+timestamp 1739182056.69
+presto.totalInputTB 0.235
+presto.reservedGB 0.0
+presto.queuedQueries 0
+presto.activeWorkers 20
+presto.totalInputRows 5006998312
+presto.maxGB 380.0
+presto.adjustedQueueSize 0
+presto.blockedQueries 0
+presto.freeGB 380.0
+presto.runningTasks 0
+presto.reservedMemory 0.0
+presto.runningDrivers 0
+root.rainbowx.normal.used_mem 1.0
+yarn.resourcemanager.MemNonHeapUsedM 145.39383
+root.top.used_vcore 0
+root.top.total_mem 1790.09960938
+root.users.used_mem 0.0
+yarn.resourcemanager.GcCount 83
+root.users.work.used_vcore 0
+yarn.resourcemanager.ThreadsTerminated 0
+root.rainbowx.normal.used_vcore 1
+root.users.work.total_vcore 0
+yarn.resourcemanager.lostNodes 0
+root.default.total_mem 1790.09960938
+timestamp 1739182056.7
+yarn.resourcemanager.MemHeapCommittedM 2452.0
+root.flink.p0.used_vcore 0
+yarn.resourcemanager.appsSubmitted 192
+yarn.resourcemanager.decommissioningNodes 0
+root.flink.kpi.total_mem 0.3505859375
+root.rainbowx.da_test.total_mem 426.21484375
+root.adhoc.used_mem 0.0
+root.rainbowx.da_test.total_vcore 0
+root.rainbowx.low.used_vcore 0
+root.dolphinscheduler.used_vcore 0
+root.rainbowx.low.used_mem 0.0
+root.rainbowx.top.total_vcore 0
+root.users.work.used_mem 0.0
+yarn.resourcemanager.GcTimeMillis 3607
+root.reporting.p1.total_vcore 0
+root.default.used_vcore 2
+root.rd.total_vcore 0
+root.reporting.used_mem 0.0
+yarn.resourcemanager.ThreadsWaiting 71
+yarn.resourcemanager.totalNodes 20
+root.reporting.p1.total_mem 8.9501953125
+root.flink.used_mem 325.0
+root.rainbowx.normal.total_mem 426.21484375
+root.users.total_mem 1790.09960938
+root.rainbowx.total_mem 1790.09960938
+yarn.resourcemanager.utilizedVirtualCoresPercent 22
+root.reporting.total_mem 17.900390625
+root.flink.p0.total_vcore 0
+root.rainbowx.kpi.total_vcore 0
+root.users.total_vcore 0
+root.rainbowx.kylin.used_vcore 0
+root.rainbowx.total_vcore 0
+yarn.resourcemanager.MemHeapRate 0.072
+root.rd.used_mem 0.0
+yarn.resourcemanager.appsCompleted 180
+yarn.resourcemanager.reservedVirtualCores 0
+root.dolphinscheduler.total_vcore 0
+yarn.resourcemanager.decommissionedNodes 0
+yarn.resourcemanager.MemHeapUsedM 1466.7438
+yarn.resourcemanager.availableGB 446.0
+root.rainbowx.used_vcore 640
+yarn.resourcemanager.appsPending 0
+root.flink.used_vcore 11
+yarn.resourcemanager.appsRunning 9
+yarn.resourcemanager.crossPartitionMetricsAvailable False
+root.reporting.used_vcore 0
+yarn.resourcemanager.LogFatal 0
+root.rainbowx.kylin.used_mem 0.0
+root.flink.total_mem 17.900390625
+root.top.total_vcore 0
+yarn.resourcemanager.utilizedMBPercent 46
+yarn.resourcemanager.shutdownNodes 0
+yarn.resourcemanager.pendingVirtualCores 0
+yarn.resourcemanager.availableVirtualCores 5347
+root.adhoc.total_vcore 0
+yarn.resourcemanager.MemMaxM 20480.0
+root.rainbowx.top.used_vcore 5
+root.adhoc.total_mem 1790.09960938
+root.flink.p0.used_mem 0.0
+yarn.resourcemanager.LogWarn 10070
+root.default.total_vcore 0
+yarn.resourcemanager.allocatedGB 8594.0
+root.flink.p0.total_mem 17.5498046875
+yarn.resourcemanager.containersPending 0
+yarn.resourcemanager.LogInfo 243268
+root.rainbowx.top.used_mem 24.0
+root.flink.kpi.total_vcore 0
+root.rainbowx.top.total_mem 426.21484375
+root.reporting.p1.used_mem 0.0
+root.rainbowx.used_mem 8263.0
+yarn.resourcemanager.totalVirtualCores 6000
+root.rd.total_mem 35.8017578125
+yarn.resourcemanager.pendingMB 0
+root.dolphinscheduler.total_mem 17.900390625
+root.rainbowx.kylin.total_vcore 0
+yarn.resourcemanager.rebootedNodes 0
+yarn.resourcemanager.reservedMB 0
+yarn.resourcemanager.totalGB 9040.0
+root.dolphinscheduler.used_mem 0.0
+root.rainbowx.da_test.used_mem 0.0
+root.rainbowx.low.total_mem 42.62109375
+yarn.resourcemanager.ThreadsTimedWaiting 198
+yarn.resourcemanager.rmSchedulerBusyPercent 0
+root.rainbowx.kylin.total_mem 42.62109375
+yarn.resourcemanager.allocatedVirtualCores 653
+root.reporting.p0.total_mem 8.9501953125
+yarn.resourcemanager.ThreadsNew 0
+yarn.resourcemanager.LogError 4
+Error sending batch: {e}
+True
+hdfs.namenode.CacheReportAvgTime 0.0
+hdfs.namenode.StandbyExceptionNumOps 346
+hdfs.namenode.LogWarn 8287
+hdfs.namenode.PutImageAvgTime 431.0
+hdfs.namenode.GetListingNumOps 8900794
+hdfs.namenode.LastCheckpointTime 1739160742308
+hdfs.namenode.MkdirsAvgTime 0.0
+hdfs.namenode.DeleteNumOps 2696449
+hdfs.namenode.DeleteFileOps 2270613
+hdfs.namenode.ExpiredHeartbeats 0
+hdfs.namenode.SyncsAvgTime 1.0
+hdfs.namenode.FilesTotal 799343
+hdfs.namenode.GetServiceStatusAvgTime 0.0
+hdfs.namenode.GcNumInfoThresholdExceeded 1
+hdfs.namenode.ListEncryptionZonesNumOps 958
+hdfs.namenode.SendHeartbeatAvgTime 0.0
+hdfs.namenode.StandbyExceptionAvgTime 15.2947976879
+hdfs.namenode.ListCachePoolsAvgTime 0.0
+hdfs.namenode.GcCount 4051
+hdfs.namenode.RollEditLogAvgTime 24.0
+hdfs.namenode.MemNonHeapCommittedM 125.19922
+hdfs.namenode.MonitorHealthAvgTime 0.0
+hdfs.namenode.GetServerDefaultsNumOps 29264587
+timestamp 1739182056.7
+hdfs.namenode.GetBlockLocationsAvgTime 0.0
+hdfs.namenode.GetImageAvgTime 0.0
+hdfs.namenode.CreateSnapshotOps 0
+hdfs.namenode.NumOpenConnections 53
+hdfs.namenode.ThreadsWaiting 13
+hdfs.namenode.GetServiceStatusNumOps 2067085
+hdfs.namenode.AddBlockNumOps 12535963
+hdfs.namenode.GetListingAvgTime 0.0
+hdfs.namenode.RpcProcessingTimeAvgTime 0.107
+hdfs.namenode.BlocksTotal 624937
+hdfs.namenode.FilesRenamed 9104960
+hdfs.namenode.RecoverLeaseAvgTime 0.0
+hdfs.namenode.TransactionsNumOps 83734482
+hdfs.namenode.GetBlockLocationsNumOps 41054173
+hdfs.namenode.MemNonHeapMaxM -1.0
+hdfs.namenode.MemHeapCommittedG 7.8
+hdfs.namenode.CapacityUsedRate 0.128
+hdfs.namenode.SafeModeTime 36361
+hdfs.namenode.LogError 0
+hdfs.namenode.ThreadsNew 0
+hdfs.namenode.ListEncryptionZonesAvgTime 0.0
+hdfs.namenode.BlockReceivedAndDeletedNumOps 29461720
+hdfs.namenode.CreateFileOps 12919346
+hdfs.namenode.FsyncAvgTime 0.0
+hdfs.namenode.GetFileInfoNumOps 67229827
+hdfs.namenode.MemHeapMaxG 7.8
+hdfs.namenode.MemHeapUsedG 1.81
+hdfs.namenode.Snapshots 0
+hdfs.namenode.SendHeartbeatNumOps 11491401
+hdfs.namenode.SetPermissionAvgTime 0.0
+hdfs.namenode.SetSafeModeNumOps 70
+hdfs.namenode.SetPermissionNumOps 1964989
+hdfs.namenode.Rename2AvgTime 0.0
+hdfs.namenode.FileNotFoundExceptionNumOps 22089
+hdfs.namenode.GcNumWarnThresholdExceeded 0
+hdfs.namenode.UpdatePipelineAvgTime 0.0
+hdfs.namenode.MissingBlocks 0
+hdfs.namenode.MemHeapRate 0.232
+hdfs.namenode.FilesAppended 0
+hdfs.namenode.FilesInGetListingOps 447753097
+hdfs.namenode.MonitorHealthNumOps 1722980
+hdfs.namenode.FilesDeleted 19124488
+hdfs.namenode.BlockReceivedAndDeletedAvgTime 0.0
+hdfs.namenode.ThreadsBlocked 3
+hdfs.namenode.RecoverLeaseNumOps 969
+hdfs.namenode.MemNonHeapUsedM 122.52371
+hdfs.namenode.TransactionsBatchedInSync 251095589
+hdfs.namenode.CommitBlockSynchronizationAvgTime 0.0
+hdfs.namenode.RegisterDatanodeNumOps 20
+hdfs.namenode.TransactionsSinceLastLogRoll 65
+hdfs.namenode.FileInfoOps 67229978
+hdfs.namenode.GetAclStatusAvgTime 0.0
+hdfs.namenode.VolumeFailuresTotal 0
+hdfs.namenode.GetEditNumOps 0
+hdfs.namenode.GetEditAvgTime 0.0
+hdfs.namenode.CapacityUsedPB 0.02
+hdfs.namenode.SetErasureCodingPolicyAvgTime 0.0
+hdfs.namenode.RollEditLogNumOps 14354
+hdfs.namenode.ThreadsRunnable 20
+hdfs.namenode.GetBlockLocations 41062758
+hdfs.namenode.NumDecommissioningDataNodes 0
+hdfs.namenode.LogInfo 38851228
+hdfs.namenode.GcTimeMillis 56684
+hdfs.namenode.UpdateBlockForPipelineNumOps 570
+hdfs.namenode.LogFatal 0
+hdfs.namenode.GetImageNumOps 0
+hdfs.namenode.TotalLoad 100
+hdfs.namenode.RegisterDatanodeAvgTime 18.65
+hdfs.namenode.DeleteSnapshotOps 0
+hdfs.namenode.CreateNumOps 12919346
+hdfs.namenode.GetListingOps 8861704
+hdfs.namenode.CreateSymlinkOps 0
+hdfs.namenode.GetContentSummaryAvgTime 0.0
+hdfs.namenode.SetTimesNumOps 27171
+hdfs.namenode.MemMaxM 7987.25
+hdfs.namenode.TransitionToActiveNumOps 1
+hdfs.namenode.SnapshottableDirectories 0
+Error sending batch: {e}
+hdfs.jn.jvm.LogWarn 7
+hdfs.jn.jvm.MemNonHeapUsedM 52.214806
+hdfs.jn.jvm.MemHeapCommittedM 915.5
+hdfs.jn.jvm.ThreadsWaiting 1
+hdfs.jn.jvm.rate 0.017
+hdfs.jn.jvm.MemHeapUsedM 452.66754
+timestamp 1739182057.38
+hdfs.jn.jvm.MemNonHeapMaxM -1.0
+hdfs.jn.jvm.LogInfo 46621
+hdfs.jn.jvm.GcTimeMillis 7481
+hdfs.jn.jvm.GcCount 4342
+hdfs.jn.jvm.MemHeapMaxM 27305.0
+hdfs.jn.jvm.ThreadsTimedWaiting 15
+hdfs.jn.jvm.MemNonHeapCommittedM 54.0
+hdfs.jn.jvm.MemMaxM 27305.0
+hdfs.jn.jvm.ThreadsBlocked 3
+hdfs.jn.jvm.ThreadsRunnable 17
+hdfs.jn.jvm.LogWarn 5
+hdfs.jn.jvm.MemNonHeapUsedM 48.939713
+hdfs.jn.jvm.MemHeapCommittedM 935.0
+hdfs.jn.jvm.ThreadsWaiting 1
+hdfs.jn.jvm.rate 0.012
+hdfs.jn.jvm.MemHeapUsedM 333.83438
+timestamp 1739182057.54
+hdfs.jn.jvm.MemNonHeapMaxM -1.0
+hdfs.jn.jvm.LogInfo 42505
+hdfs.jn.jvm.GcTimeMillis 7688
+hdfs.jn.jvm.GcCount 4202
+hdfs.jn.jvm.MemHeapMaxM 27305.0
+hdfs.jn.jvm.ThreadsTimedWaiting 15
+hdfs.jn.jvm.MemNonHeapCommittedM 50.8125
+hdfs.jn.jvm.MemMaxM 27305.0
+hdfs.jn.jvm.ThreadsBlocked 3
+hdfs.jn.jvm.ThreadsRunnable 17
+hdfs.jn.jvm.LogWarn 5
+hdfs.jn.jvm.MemNonHeapUsedM 52.154213
+hdfs.jn.jvm.MemHeapCommittedM 931.5
+hdfs.jn.jvm.ThreadsWaiting 1
+hdfs.jn.jvm.rate 0.014
+hdfs.jn.jvm.MemHeapUsedM 376.4041
+timestamp 1739182057.69
+hdfs.jn.jvm.MemNonHeapMaxM -1.0
+hdfs.jn.jvm.LogInfo 52750
+hdfs.jn.jvm.GcTimeMillis 7162
+hdfs.jn.jvm.GcCount 4274
+hdfs.jn.jvm.MemHeapMaxM 27305.0
+hdfs.jn.jvm.ThreadsTimedWaiting 15
+hdfs.jn.jvm.MemNonHeapCommittedM 54.1875
+hdfs.jn.jvm.MemMaxM 27305.0
+hdfs.jn.jvm.ThreadsBlocked 3
+hdfs.jn.jvm.ThreadsRunnable 17
+hdfs.namenode.CacheReportAvgTime 0.0
+hdfs.namenode.StandbyExceptionNumOps 346
+hdfs.namenode.LogWarn 8287
+hdfs.namenode.PutImageAvgTime 431.0
+hdfs.namenode.GetListingNumOps 8900794
+hdfs.namenode.LastCheckpointTime 1739160742308
+hdfs.namenode.MkdirsAvgTime 0.0
+hdfs.namenode.DeleteNumOps 2696449
+hdfs.namenode.DeleteFileOps 2270613
+hdfs.namenode.ExpiredHeartbeats 0
+hdfs.namenode.SyncsAvgTime 1.0
+hdfs.namenode.FilesTotal 799343
+hdfs.namenode.GetServiceStatusAvgTime 0.0
+hdfs.namenode.GcNumInfoThresholdExceeded 1
+hdfs.namenode.ListEncryptionZonesNumOps 958
+hdfs.namenode.SendHeartbeatAvgTime 0.0
+hdfs.namenode.StandbyExceptionAvgTime 15.2947976879
+hdfs.namenode.ListCachePoolsAvgTime 0.0
+hdfs.namenode.GcCount 4051
+hdfs.namenode.RollEditLogAvgTime 24.0
+hdfs.namenode.MemNonHeapCommittedM 125.19922
+hdfs.namenode.MonitorHealthAvgTime 0.0
+hdfs.namenode.GetServerDefaultsNumOps 29264587
+timestamp 1739182056.7
+hdfs.namenode.GetBlockLocationsAvgTime 0.0
+hdfs.namenode.GetImageAvgTime 0.0
+hdfs.namenode.CreateSnapshotOps 0
+hdfs.namenode.NumOpenConnections 53
+hdfs.namenode.ThreadsWaiting 13
+hdfs.namenode.GetServiceStatusNumOps 2067085
+hdfs.namenode.AddBlockNumOps 12535963
+hdfs.namenode.GetListingAvgTime 0.0
+hdfs.namenode.RpcProcessingTimeAvgTime 0.107
+hdfs.namenode.BlocksTotal 624937
+hdfs.namenode.FilesRenamed 9104960
+hdfs.namenode.RecoverLeaseAvgTime 0.0
+hdfs.namenode.TransactionsNumOps 83734482
+hdfs.namenode.GetBlockLocationsNumOps 41054173
+hdfs.namenode.MemNonHeapMaxM -1.0
+hdfs.namenode.MemHeapCommittedG 7.8
+hdfs.namenode.CapacityUsedRate 0.128
+hdfs.namenode.SafeModeTime 36361
+hdfs.namenode.LogError 0
+hdfs.namenode.ThreadsNew 0
+hdfs.namenode.ListEncryptionZonesAvgTime 0.0
+hdfs.namenode.BlockReceivedAndDeletedNumOps 29461720
+hdfs.namenode.CreateFileOps 12919346
+hdfs.namenode.FsyncAvgTime 0.0
+hdfs.namenode.GetFileInfoNumOps 67229827
+hdfs.namenode.MemHeapMaxG 7.8
+hdfs.namenode.MemHeapUsedG 1.81
+hdfs.namenode.Snapshots 0
+hdfs.namenode.SendHeartbeatNumOps 11491401
+hdfs.namenode.SetPermissionAvgTime 0.0
+hdfs.namenode.SetSafeModeNumOps 70
+hdfs.namenode.SetPermissionNumOps 1964989
+hdfs.namenode.Rename2AvgTime 0.0
+hdfs.namenode.FileNotFoundExceptionNumOps 22089
+hdfs.namenode.GcNumWarnThresholdExceeded 0
+hdfs.namenode.UpdatePipelineAvgTime 0.0
+hdfs.namenode.MissingBlocks 0
+hdfs.namenode.MemHeapRate 0.232
+hdfs.namenode.FilesAppended 0
+hdfs.namenode.FilesInGetListingOps 447753097
+hdfs.namenode.MonitorHealthNumOps 1722980
+hdfs.namenode.FilesDeleted 19124488
+hdfs.namenode.BlockReceivedAndDeletedAvgTime 0.0
+hdfs.namenode.ThreadsBlocked 3
+hdfs.namenode.RecoverLeaseNumOps 969
+hdfs.namenode.MemNonHeapUsedM 122.52371
+hdfs.namenode.TransactionsBatchedInSync 251095589
+hdfs.namenode.CommitBlockSynchronizationAvgTime 0.0
+hdfs.namenode.RegisterDatanodeNumOps 20
+hdfs.namenode.TransactionsSinceLastLogRoll 65
+hdfs.namenode.FileInfoOps 67229978
+hdfs.namenode.GetAclStatusAvgTime 0.0
+hdfs.namenode.VolumeFailuresTotal 0
+hdfs.namenode.GetEditNumOps 0
+hdfs.namenode.GetEditAvgTime 0.0
+hdfs.namenode.CapacityUsedPB 0.02
+hdfs.namenode.SetErasureCodingPolicyAvgTime 0.0
+hdfs.namenode.RollEditLogNumOps 14354
+hdfs.namenode.ThreadsRunnable 20
+hdfs.namenode.GetBlockLocations 41062758
+hdfs.namenode.NumDecommissioningDataNodes 0
+hdfs.namenode.LogInfo 38851228
+hdfs.namenode.GcTimeMillis 56684
+hdfs.namenode.UpdateBlockForPipelineNumOps 570
+hdfs.namenode.LogFatal 0
+hdfs.namenode.GetImageNumOps 0
+hdfs.namenode.TotalLoad 100
+hdfs.namenode.RegisterDatanodeAvgTime 18.65
+hdfs.namenode.DeleteSnapshotOps 0
+hdfs.namenode.CreateNumOps 12919346
+hdfs.namenode.GetListingOps 8861704
+hdfs.namenode.CreateSymlinkOps 0
+hdfs.namenode.GetContentSummaryAvgTime 0.0
+hdfs.namenode.SetTimesNumOps 27171
+hdfs.namenode.MemMaxM 7987.25
+hdfs.namenode.TransitionToActiveNumOps 1
+hdfs.namenode.SnapshottableDirectories 0
+Error sending batch: {e}
+hdfs.namenode.CacheReportAvgTime 0.0
+hdfs.namenode.StandbyExceptionNumOps 346
+hdfs.namenode.LogWarn 8287
+hdfs.namenode.PutImageAvgTime 431.0
+hdfs.namenode.GetListingNumOps 8900794
+hdfs.namenode.LastCheckpointTime 1739160742308
+hdfs.namenode.MkdirsAvgTime 0.0
+hdfs.namenode.DeleteNumOps 2696449
+hdfs.namenode.DeleteFileOps 2270613
+hdfs.namenode.ExpiredHeartbeats 0
+hdfs.namenode.SyncsAvgTime 1.0
+hdfs.namenode.FilesTotal 799343
+hdfs.namenode.GetServiceStatusAvgTime 0.0
+hdfs.namenode.GcNumInfoThresholdExceeded 1
+hdfs.namenode.ListEncryptionZonesNumOps 958
+hdfs.namenode.SendHeartbeatAvgTime 0.0
+hdfs.namenode.StandbyExceptionAvgTime 15.2947976879
+hdfs.namenode.ListCachePoolsAvgTime 0.0
+hdfs.namenode.GcCount 4051
+hdfs.namenode.RollEditLogAvgTime 24.0
+hdfs.namenode.MemNonHeapCommittedM 125.19922
+hdfs.namenode.MonitorHealthAvgTime 0.0
+hdfs.namenode.GetServerDefaultsNumOps 29264587
+timestamp 1739182056.7
+hdfs.namenode.GetBlockLocationsAvgTime 0.0
+hdfs.namenode.GetImageAvgTime 0.0
+hdfs.namenode.CreateSnapshotOps 0
+hdfs.namenode.NumOpenConnections 53
+hdfs.namenode.ThreadsWaiting 13
+hdfs.namenode.GetServiceStatusNumOps 2067085
+hdfs.namenode.AddBlockNumOps 12535963
+hdfs.namenode.GetListingAvgTime 0.0
+hdfs.namenode.RpcProcessingTimeAvgTime 0.107
+hdfs.namenode.BlocksTotal 624937
+hdfs.namenode.FilesRenamed 9104960
+hdfs.namenode.RecoverLeaseAvgTime 0.0
+hdfs.namenode.TransactionsNumOps 83734482
+hdfs.namenode.GetBlockLocationsNumOps 41054173
+hdfs.namenode.MemNonHeapMaxM -1.0
+hdfs.namenode.MemHeapCommittedG 7.8
+hdfs.namenode.CapacityUsedRate 0.128
+hdfs.namenode.SafeModeTime 36361
+hdfs.namenode.LogError 0
+hdfs.namenode.ThreadsNew 0
+hdfs.namenode.ListEncryptionZonesAvgTime 0.0
+hdfs.namenode.BlockReceivedAndDeletedNumOps 29461720
+hdfs.namenode.CreateFileOps 12919346
+hdfs.namenode.FsyncAvgTime 0.0
+hdfs.namenode.GetFileInfoNumOps 67229827
+hdfs.namenode.MemHeapMaxG 7.8
+hdfs.namenode.MemHeapUsedG 1.81
+hdfs.namenode.Snapshots 0
+hdfs.namenode.SendHeartbeatNumOps 11491401
+hdfs.namenode.SetPermissionAvgTime 0.0
+hdfs.namenode.SetSafeModeNumOps 70
+hdfs.namenode.SetPermissionNumOps 1964989
+hdfs.namenode.Rename2AvgTime 0.0
+hdfs.namenode.FileNotFoundExceptionNumOps 22089
+hdfs.namenode.GcNumWarnThresholdExceeded 0
+hdfs.namenode.UpdatePipelineAvgTime 0.0
+hdfs.namenode.MissingBlocks 0
+hdfs.namenode.MemHeapRate 0.232
+hdfs.namenode.FilesAppended 0
+hdfs.namenode.FilesInGetListingOps 447753097
+hdfs.namenode.MonitorHealthNumOps 1722980
+hdfs.namenode.FilesDeleted 19124488
+hdfs.namenode.BlockReceivedAndDeletedAvgTime 0.0
+hdfs.namenode.ThreadsBlocked 3
+hdfs.namenode.RecoverLeaseNumOps 969
+hdfs.namenode.MemNonHeapUsedM 122.52371
+hdfs.namenode.TransactionsBatchedInSync 251095589
+hdfs.namenode.CommitBlockSynchronizationAvgTime 0.0
+hdfs.namenode.RegisterDatanodeNumOps 20
+hdfs.namenode.TransactionsSinceLastLogRoll 65
+hdfs.namenode.FileInfoOps 67229978
+hdfs.namenode.GetAclStatusAvgTime 0.0
+hdfs.namenode.VolumeFailuresTotal 0
+hdfs.namenode.GetEditNumOps 0
+hdfs.namenode.GetEditAvgTime 0.0
+hdfs.namenode.CapacityUsedPB 0.02
+hdfs.namenode.SetErasureCodingPolicyAvgTime 0.0
+hdfs.namenode.RollEditLogNumOps 14354
+hdfs.namenode.ThreadsRunnable 20
+hdfs.namenode.GetBlockLocations 41062758
+hdfs.namenode.NumDecommissioningDataNodes 0
+hdfs.namenode.LogInfo 38851228
+hdfs.namenode.GcTimeMillis 56684
+hdfs.namenode.UpdateBlockForPipelineNumOps 570
+hdfs.namenode.LogFatal 0
+hdfs.namenode.GetImageNumOps 0
+hdfs.namenode.TotalLoad 100
+hdfs.namenode.RegisterDatanodeAvgTime 18.65
+hdfs.namenode.DeleteSnapshotOps 0
+hdfs.namenode.CreateNumOps 12919346
+hdfs.namenode.GetListingOps 8861704
+hdfs.namenode.CreateSymlinkOps 0
+hdfs.namenode.GetContentSummaryAvgTime 0.0
+hdfs.namenode.SetTimesNumOps 27171
+hdfs.namenode.MemMaxM 7987.25
+hdfs.namenode.TransitionToActiveNumOps 1
+hdfs.namenode.SnapshottableDirectories 0
+Error sending batch: {e}
+hdfs.namenode.CacheReportAvgTime 0.0
+hdfs.namenode.StandbyExceptionNumOps 346
+hdfs.namenode.LogWarn 8287
+hdfs.namenode.PutImageAvgTime 431.0
+hdfs.namenode.GetListingNumOps 8900794
+hdfs.namenode.LastCheckpointTime 1739160742308
+hdfs.namenode.MkdirsAvgTime 0.0
+hdfs.namenode.DeleteNumOps 2696449
+hdfs.namenode.DeleteFileOps 2270613
+hdfs.namenode.ExpiredHeartbeats 0
+hdfs.namenode.SyncsAvgTime 1.0
+hdfs.namenode.FilesTotal 799343
+hdfs.namenode.GetServiceStatusAvgTime 0.0
+hdfs.namenode.GcNumInfoThresholdExceeded 1
+hdfs.namenode.ListEncryptionZonesNumOps 958
+hdfs.namenode.SendHeartbeatAvgTime 0.0
+hdfs.namenode.StandbyExceptionAvgTime 15.2947976879
+hdfs.namenode.ListCachePoolsAvgTime 0.0
+hdfs.namenode.GcCount 4051
+hdfs.namenode.RollEditLogAvgTime 24.0
+hdfs.namenode.MemNonHeapCommittedM 125.19922
+hdfs.namenode.MonitorHealthAvgTime 0.0
+hdfs.namenode.GetServerDefaultsNumOps 29264587
+timestamp 1739182056.7
+hdfs.namenode.GetBlockLocationsAvgTime 0.0
+hdfs.namenode.GetImageAvgTime 0.0
+hdfs.namenode.CreateSnapshotOps 0
+hdfs.namenode.NumOpenConnections 53
+hdfs.namenode.ThreadsWaiting 13
+hdfs.namenode.GetServiceStatusNumOps 2067085
+hdfs.namenode.AddBlockNumOps 12535963
+hdfs.namenode.GetListingAvgTime 0.0
+hdfs.namenode.RpcProcessingTimeAvgTime 0.107
+hdfs.namenode.BlocksTotal 624937
+hdfs.namenode.FilesRenamed 9104960
+hdfs.namenode.RecoverLeaseAvgTime 0.0
+hdfs.namenode.TransactionsNumOps 83734482
+hdfs.namenode.GetBlockLocationsNumOps 41054173
+hdfs.namenode.MemNonHeapMaxM -1.0
+hdfs.namenode.MemHeapCommittedG 7.8
+hdfs.namenode.CapacityUsedRate 0.128
+hdfs.namenode.SafeModeTime 36361
+hdfs.namenode.LogError 0
+hdfs.namenode.ThreadsNew 0
+hdfs.namenode.ListEncryptionZonesAvgTime 0.0
+hdfs.namenode.BlockReceivedAndDeletedNumOps 29461720
+hdfs.namenode.CreateFileOps 12919346
+hdfs.namenode.FsyncAvgTime 0.0
+hdfs.namenode.GetFileInfoNumOps 67229827
+hdfs.namenode.MemHeapMaxG 7.8
+hdfs.namenode.MemHeapUsedG 1.81
+hdfs.namenode.Snapshots 0
+hdfs.namenode.SendHeartbeatNumOps 11491401
+hdfs.namenode.SetPermissionAvgTime 0.0
+hdfs.namenode.SetSafeModeNumOps 70
+hdfs.namenode.SetPermissionNumOps 1964989
+hdfs.namenode.Rename2AvgTime 0.0
+hdfs.namenode.FileNotFoundExceptionNumOps 22089
+hdfs.namenode.GcNumWarnThresholdExceeded 0
+hdfs.namenode.UpdatePipelineAvgTime 0.0
+hdfs.namenode.MissingBlocks 0
+hdfs.namenode.MemHeapRate 0.232
+hdfs.namenode.FilesAppended 0
+hdfs.namenode.FilesInGetListingOps 447753097
+hdfs.namenode.MonitorHealthNumOps 1722980
+hdfs.namenode.FilesDeleted 19124488
+hdfs.namenode.BlockReceivedAndDeletedAvgTime 0.0
+hdfs.namenode.ThreadsBlocked 3
+hdfs.namenode.RecoverLeaseNumOps 969
+hdfs.namenode.MemNonHeapUsedM 122.52371
+hdfs.namenode.TransactionsBatchedInSync 251095589
+hdfs.namenode.CommitBlockSynchronizationAvgTime 0.0
+hdfs.namenode.RegisterDatanodeNumOps 20
+hdfs.namenode.TransactionsSinceLastLogRoll 65
+hdfs.namenode.FileInfoOps 67229978
+hdfs.namenode.GetAclStatusAvgTime 0.0
+hdfs.namenode.VolumeFailuresTotal 0
+hdfs.namenode.GetEditNumOps 0
+hdfs.namenode.GetEditAvgTime 0.0
+hdfs.namenode.CapacityUsedPB 0.02
+hdfs.namenode.SetErasureCodingPolicyAvgTime 0.0
+hdfs.namenode.RollEditLogNumOps 14354
+hdfs.namenode.ThreadsRunnable 20
+hdfs.namenode.GetBlockLocations 41062758
+hdfs.namenode.NumDecommissioningDataNodes 0
+hdfs.namenode.LogInfo 38851228
+hdfs.namenode.GcTimeMillis 56684
+hdfs.namenode.UpdateBlockForPipelineNumOps 570
+hdfs.namenode.LogFatal 0
+hdfs.namenode.GetImageNumOps 0
+hdfs.namenode.TotalLoad 100
+hdfs.namenode.RegisterDatanodeAvgTime 18.65
+hdfs.namenode.DeleteSnapshotOps 0
+hdfs.namenode.CreateNumOps 12919346
+hdfs.namenode.GetListingOps 8861704
+hdfs.namenode.CreateSymlinkOps 0
+hdfs.namenode.GetContentSummaryAvgTime 0.0
+hdfs.namenode.SetTimesNumOps 27171
+hdfs.namenode.MemMaxM 7987.25
+hdfs.namenode.TransitionToActiveNumOps 1
+hdfs.namenode.SnapshottableDirectories 0
+Error sending batch: {e}
+['zk_version', '3.7.0-98d523a850082b9901355b9a11c171e8324cfcf5, built on 2023-04-19 08:15 UTC\n']
+timestamp 1739182061.15
+['zk_version', '3.7.0-98d523a850082b9901355b9a11c171e8324cfcf5, built on 2023-04-19 08:15 UTC\n']
+timestamp 1739182061.3
+['zk_version', '3.7.0-98d523a850082b9901355b9a11c171e8324cfcf5, built on 2023-04-19 08:15 UTC\n']
+timestamp 1739182061.46
+http://core-1-1.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-1.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-1.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-10.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-10.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-10.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-11.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-11.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-11.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-12.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-12.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-12.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-13.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-13.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-13.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-14.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-14.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-14.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-15.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-15.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-15.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-16.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-16.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-16.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-17.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-17.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-17.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-18.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-18.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-18.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-19.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-19.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-19.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-2.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-2.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-2.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-20.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-20.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-20.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-3.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-3.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-3.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-4.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-4.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-4.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-5.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-5.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-5.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-6.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-6.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-6.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-7.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-7.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-7.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-8.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-8.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-8.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://core-1-9.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=Server
+http://core-1-9.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+http://core-1-9.emr-demo.cn-north-1.emr.example.com:16030/jmx?qry=Hadoop:service=HBase,name=RegionServer,sub=IPC
+http://10.0.3.7:16010/jmx?qry=Hadoop:service=HBase,name=Master,sub=Server
+http://10.0.3.7:16010/jmx?qry=Hadoop:service=HBase,name=Master,sub=AssignmentManager
+http://10.0.3.7:16010/jmx?qry=Hadoop:service=HBase,name=JvmMetrics
+hbase.hmaster.GcTimeMillis 70049
+hbase.hmaster.ritCountOverThreshold 0
+timestamp 1739182062.83
+hbase.hmaster.ritCount 0
+hbase.hmaster.MemNonHeapUsedM 183.12631
+hbase.hmaster.MemHeapUsedM 694.6206
+hbase.hmaster.ThreadsRunnable 70
+hbase.hmaster.heaprate 0.678
+hbase.hmaster.ritOldestAge 0
+hbase.hmaster.LogError 0
+hbase.hmaster.ThreadsWaiting 219
+hbase.hmaster.MemMaxM 1024.0
+hbase.hmaster.ThreadsBlocked 3
+hbase.hmaster.numDeadRegionServers 20
+hbase.hmaster.MemHeapCommittedM 1024.0
+hbase.hmaster.clusterRequests 11807116
+hbase.hmaster.averageLoad 3.95
+hbase.hmaster.ThreadsTimedWaiting 43
+hbase.hmaster.ThreadsNew 0
+hbase.hmaster.LogWarn 0
+hbase.hmaster.MemNonHeapCommittedM 188.0
+hbase.hmaster.MemHeapMaxM 1024.0
+hbase.hmaster.LogFatal 0
+hbase.hmaster.ThreadsTerminated 0
+hbase.hmaster.MemNonHeapMaxM -1.0
+hbase.hmaster.numRegionServers 20
+hbase.hmaster.LogInfo 0
+hbase.hmaster.GcCount 19803
+True
+发一次监控数据的需要6.25261187553秒

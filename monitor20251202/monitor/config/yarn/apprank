@@ -1,0 +1,7 @@
+name
+queue
+queueUsagePercentage
+applicationType
+runningContainers
+allocatedVCores
+allocatedMB

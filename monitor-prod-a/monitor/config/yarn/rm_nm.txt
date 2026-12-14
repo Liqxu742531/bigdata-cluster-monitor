@@ -1,0 +1,7 @@
+nodeHostName
+state
+numContainers
+usedVirtualCores
+availableVirtualCores
+usedMemoryMB
+availMemoryMB

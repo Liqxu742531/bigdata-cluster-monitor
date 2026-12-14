@@ -1,0 +1,1385 @@
+{
+  "beans" : [ {
+    "name" : "Hadoop:service=NameNode,name=JvmMetrics",
+    "modelerType" : "JvmMetrics",
+    "tag.Context" : "jvm",
+    "tag.ProcessName" : "NameNode",
+    "tag.SessionId" : null,
+    "tag.Hostname" : "master-1-1.emr-demo.cn-north-1.emr.example.com",
+    "MemNonHeapUsedM" : 121.71039,
+    "MemNonHeapCommittedM" : 124.44922,
+    "MemNonHeapMaxM" : -1.0,
+    "MemHeapUsedM" : 1830.6868,
+    "MemHeapCommittedM" : 7987.25,
+    "MemHeapMaxM" : 7987.25,
+    "MemMaxM" : 7987.25,
+    "GcCountParNew" : 4039,
+    "GcTimeMillisParNew" : 56300,
+    "GcCountConcurrentMarkSweep" : 3,
+    "GcTimeMillisConcurrentMarkSweep" : 289,
+    "GcCount" : 4042,
+    "GcTimeMillis" : 56589,
+    "GcNumWarnThresholdExceeded" : 0,
+    "GcNumInfoThresholdExceeded" : 1,
+    "GcTotalExtraSleepTime" : 8861,
+    "GcTimePercentage" : 0,
+    "ThreadsNew" : 0,
+    "ThreadsRunnable" : 20,
+    "ThreadsBlocked" : 3,
+    "ThreadsWaiting" : 13,
+    "ThreadsTimedWaiting" : 831,
+    "ThreadsTerminated" : 0,
+    "LogFatal" : 0,
+    "LogError" : 0,
+    "LogWarn" : 8282,
+    "LogInfo" : 38818460
+  }, {
+    "name" : "Hadoop:service=NameNode,name=IPCLoggerChannel-10.0.3.3-8485",
+    "modelerType" : "IPCLoggerChannel-10.0.3.3-8485",
+    "tag.Context" : "dfs",
+    "tag.IsOutOfSync" : "false",
+    "tag.Hostname" : "master-1-1.emr-demo.cn-north-1.emr.example.com",
+    "QueuedEditsSize" : 0,
+    "CurrentLagTxns" : 0,
+    "LagTimeMillis" : 0
+  }, {
+    "name" : "JMImplementation:type=MBeanServerDelegate",
+    "modelerType" : "javax.management.MBeanServerDelegate",
+    "MBeanServerId" : "master-1-1.emr-demo.cn-north-1.emr.example.com_1737458290894",
+    "SpecificationName" : "Java Management Extensions",
+    "SpecificationVersion" : "1.4",
+    "SpecificationVendor" : "Oracle Corporation",
+    "ImplementationName" : "JMX",
+    "ImplementationVersion" : "1.8.0_351-b10",
+    "ImplementationVendor" : "Oracle Corporation"
+  }, {
+    "name" : "java.lang:type=Runtime",
+    "modelerType" : "sun.management.RuntimeImpl",
+    "ManagementSpecVersion" : "1.2",
+    "SpecName" : "Java Virtual Machine Specification",
+    "SpecVendor" : "Oracle Corporation",
+    "SpecVersion" : "1.8",
+    "InputArguments" : [ "-Dproc_namenode", "-Djava.net.preferIPv4Stack=true", "-Dhdfs.audit.logger=INFO,NullAppender", "-javaagent:/usr/lib/emr/current/prometheus/exports/jmx_prometheus_javaagent-0.17.2.jar=30002:/etc/emr/hadoop/conf/namenode.yaml", "-XX:ParallelGCThreads=8", "-XX:+UseConcMarkSweepGC", "-XX:NewSize=2048m", "-XX:MaxNewSize=2048m", "-XX:PermSize=1024m", "-XX:MaxPermSize=1024m", "-verbose:gc", "-XX:+PrintGCDetails", "-XX:+PrintGCTimeStamps", "-XX:+PrintGCDateStamps", "-XX:CMSInitiatingOccupancyFraction=70", "-XX:+UseCMSInitiatingOccupancyOnly", "-Xms8192m", "-Xmx8192m", "-Dhadoop.security.logger=INFO,DRFAS", "-Dhdfs.audit.logger=INFO,DRFAAUDIT", "-Dyarn.log.dir=/var/log/emr/hdfs", "-Dyarn.log.file=hadoop-hdfs-namenode-master-1-1.emr-demo.log", "-Dyarn.home.dir=/usr/lib/emr/current/hadoop", "-Dyarn.root.logger=INFO,console", "-Djava.library.path=:/usr/lib/emr/current/hadoop/lib/native:/usr/lib/emr/current/hadoop/lib/native/Linux-amd64-64", "-Dhadoop.log.dir=/var/log/emr/hdfs", "-Dhadoop.log.file=hadoop-hdfs-namenode-master-1-1.emr-demo.log", "-Dhadoop.home.dir=/usr/lib/emr/current/hadoop", "-Dhadoop.id.str=hdfs", "-Dhadoop.root.logger=INFO,RFA", "-Dhadoop.policy.file=hadoop-policy.xml" ],
+    "SystemProperties" : [ {
+      "key" : "awt.toolkit",
+      "value" : "sun.awt.X11.XToolkit"
+    }, {
+      "key" : "file.encoding.pkg",
+      "value" : "sun.io"
+    }, {
+      "key" : "java.specification.version",
+      "value" : "1.8"
+    }, {
+      "key" : "sun.cpu.isalist",
+      "value" : ""
+    }, {
+      "key" : "sun.jnu.encoding",
+      "value" : "UTF-8"
+    }, {
+      "key" : "java.class.path",
+      "value" : "/etc/emr/hadoop/conf:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-configuration2-2.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/checker-qual-2.5.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/failureaccess-1.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-lang3-3.12.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-math3-3.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/audience-annotations-0.5.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/slf4j-api-1.7.36.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-io-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/netty-3.10.6.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-client-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/dnsjava-2.1.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jackson-annotations-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jackson-core-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jettison-1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerby-asn1-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/curator-client-4.2.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/hadoop-shaded-guava-1.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/asm-5.0.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jul-to-slf4j-1.7.36.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-webapp-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-collections-3.2.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/hadoop-auth-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jaxb-api-2.2.11.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/protobuf-java-2.5.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/woodstox-core-5.3.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-text-1.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-simplekdc-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-servlet-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-server-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-beanutils-1.9.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/avro-1.7.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/gson-2.8.9.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jackson-databind-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-compress-1.21.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jersey-core-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/nimbus-jose-jwt-9.8.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/json-smart-2.4.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jakarta.activation-api-1.2.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/httpcore-4.4.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jackson-jaxrs-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/hadoop-shaded-protobuf_3_7-1.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/zookeeper-jute-3.5.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/j2objc-annotations-1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jaxb-impl-2.2.3-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerby-xdr-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-crypto-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jackson-xc-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/snappy-java-1.1.8.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/guava-27.0-jre.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jsr305-3.0.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jsr311-api-1.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerby-util-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-util-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/stax2-api-4.2.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-util-ajax-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/reload4j-1.2.22.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/paranamer-2.3.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-common-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/accessors-smart-2.4.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jackson-core-asl-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-net-3.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/zookeeper-3.5.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-http-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerby-pkix-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-daemon-1.0.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-security-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerby-config-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/curator-recipes-4.2.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jsp-api-2.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-admin-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jackson-mapper-asl-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-cli-1.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-core-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-identity-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-xml-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/animal-sniffer-annotations-1.17.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/javax.servlet-api-3.1.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/metrics-core-3.2.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-util-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jersey-json-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-io-2.8.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/curator-framework-4.2.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jcip-annotations-1.0-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jersey-server-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/token-provider-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/httpclient-4.5.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/re2j-1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-codec-1.15.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-logging-1.1.3.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jersey-servlet-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jsch-0.1.55.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/hadoop-annotations-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-server-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/hadoop-nfs-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/hadoop-common-3.3.4-ve-1-tests.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/hadoop-lzo-0.4.21-SNAPSHOT.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/hadoop-registry-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/hadoop-kms-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/hadoop-common-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-configuration2-2.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/checker-qual-2.5.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/failureaccess-1.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-lang3-3.12.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-math3-3.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/audience-annotations-0.5.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-udt-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-http2-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-io-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-3.10.6.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-client-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/dnsjava-2.1.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jackson-annotations-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jackson-core-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jettison-1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerby-asn1-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/curator-client-4.2.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/hadoop-shaded-guava-1.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-native-epoll-4.1.77.Final-linux-aarch_64.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/asm-5.0.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-webapp-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-collections-3.2.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/hadoop-auth-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jaxb-api-2.2.11.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-all-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/protobuf-java-2.5.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-xml-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-resolver-dns-native-macos-4.1.77.Final-osx-aarch_64.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/woodstox-core-5.3.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-text-1.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-simplekdc-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-servlet-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-handler-proxy-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-server-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-beanutils-1.9.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-haproxy-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/avro-1.7.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/gson-2.8.9.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-resolver-dns-native-macos-4.1.77.Final-osx-x86_64.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jackson-databind-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-compress-1.21.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jersey-core-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/nimbus-jose-jwt-9.8.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-sctp-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/json-smart-2.4.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jakarta.activation-api-1.2.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-classes-epoll-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/leveldbjni-all-1.8.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-redis-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/httpcore-4.4.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/ranger-plugin-classloader-2.1.1-SNAPSHOT.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-memcache-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jackson-jaxrs-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-dns-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-native-kqueue-4.1.77.Final-osx-aarch_64.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/hadoop-shaded-protobuf_3_7-1.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-stomp-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/zookeeper-jute-3.5.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/j2objc-annotations-1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jaxb-impl-2.2.3-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerby-xdr-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-crypto-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jackson-xc-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/snappy-java-1.1.8.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/guava-27.0-jre.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jsr305-3.0.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jsr311-api-1.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerby-util-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-socks-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-native-unix-common-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-util-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/stax2-api-4.2.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-util-ajax-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/reload4j-1.2.22.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-handler-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/paranamer-2.3.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-resolver-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-common-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kotlin-stdlib-1.4.10.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/ranger-hdfs-plugin-shim-2.1.1-SNAPSHOT.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-rxtx-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/accessors-smart-2.4.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-buffer-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jackson-core-asl-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-net-3.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-http-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/zookeeper-3.5.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-http-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kotlin-stdlib-common-1.4.10.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerby-pkix-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-daemon-1.0.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-security-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-resolver-dns-classes-macos-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerby-config-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/curator-recipes-4.2.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-mqtt-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-admin-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jackson-mapper-asl-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-resolver-dns-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-cli-1.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-core-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-identity-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-native-epoll-4.1.77.Final-linux-x86_64.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/json-simple-1.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-xml-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/animal-sniffer-annotations-1.17.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/javax.servlet-api-3.1.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-native-kqueue-4.1.77.Final-osx-x86_64.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/okhttp-4.9.3.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-util-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-common-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jersey-json-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-io-2.8.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/curator-framework-4.2.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jcip-annotations-1.0-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jersey-server-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/token-provider-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/httpclient-4.5.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/re2j-1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-codec-1.15.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-logging-1.1.3.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jersey-servlet-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jsch-0.1.55.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/hadoop-annotations-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/okio-2.8.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-smtp-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-classes-kqueue-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-server-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-client-3.3.4-ve-1-tests.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-native-client-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/proton-hadoop3-bundle-2.1.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-rbf-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-rbf-3.3.4-ve-1-tests.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-httpfs-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-3.3.4-ve-1-tests.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/cloudfs-hadoop-with-dependencies-1.1.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-native-client-3.3.4-ve-1-tests.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-nfs-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-client-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/emr-credentials-provider-1.0-SNAPSHOT-jar-with-dependencies.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-core-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-hs-plugins-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-jobclient-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-app-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-hs-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-shuffle-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-jobclient-3.3.4-ve-1-tests.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-common-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-uploader-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-examples-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-nativetask-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jetty-jndi-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/ranger-yarn-plugin-shim-2.1.1-SNAPSHOT.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/json-io-2.5.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/javax-websocket-server-impl-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jackson-jaxrs-base-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/asm-commons-9.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jersey-client-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/guice-servlet-4.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/guice-4.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/javax.websocket-client-api-1.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/bcpkix-jdk15on-1.60.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/javax.inject-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/websocket-server-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/geronimo-jcache_1.0_spec-1.0-alpha-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/javax.websocket-api-1.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/websocket-client-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jackson-module-jaxb-annotations-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/swagger-annotations-1.5.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jakarta.xml.bind-api-2.3.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/ranger-plugin-classloader-2.1.1-SNAPSHOT.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jersey-guice-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jetty-annotations-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/asm-tree-9.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/java-util-1.9.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/asm-analysis-9.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jline-3.9.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/aopalliance-1.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/javax-websocket-client-impl-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/mssql-jdbc-6.2.1.jre7.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/bcprov-jdk15on-1.60.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jetty-client-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/websocket-api-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/snakeyaml-1.26.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/websocket-servlet-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/fst-2.50.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/ehcache-3.3.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jetty-plus-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/metrics-core-3.2.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/websocket-common-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jackson-jaxrs-json-provider-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/objenesis-2.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/HikariCP-java7-2.4.12.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jna-5.2.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-sharedcachemanager-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-tests-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-applicationhistoryservice-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/libfb303-0.8.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/tensorflow-hadoop-1.0-SNAPSHOT.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-timeline-pluginstorage-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-common-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-services-api-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/commons-collections4-4.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-registry-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/libfb303-0.9.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/msgpack-core-0.7.0-p9.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-client-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-nodemanager-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-applications-mawo-core-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-router-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-resourcemanager-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/bookkeeper-stats-api-4.5.0-SNAPSHOT.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-applications-distributedshell-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-api-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-services-core-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/spark-3.2.1-yarn-shuffle.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/bookkeeper-server-shaded-4.6.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/bookkeeper-server-4.4.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-common-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-web-proxy-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-applications-unmanaged-am-launcher-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/netty-all-4.1.51.Final.jar:/etc/emr/tez/conf:/usr/lib/emr/current/tez//hadoop-shim-0.10.2.jar:/usr/lib/emr/current/tez//hadoop-shim-2.8-0.10.2.jar:/usr/lib/emr/current/tez//lib:/usr/lib/emr/current/tez//LICENSE:/usr/lib/emr/current/tez//LICENSE-BSD-3clause:/usr/lib/emr/current/tez//LICENSE-CDDLv1.0:/usr/lib/emr/current/tez//LICENSE-CDDLv1.1-GPLv2_withCPE:/usr/lib/emr/current/tez//LICENSE-MIT:/usr/lib/emr/current/tez//LICENSE-SIL_OpenFontLicense-v1.1:/usr/lib/emr/current/tez//NOTICE:/usr/lib/emr/current/tez//tez-0.10.2-minimal.tar.gz:/usr/lib/emr/current/tez//tez-0.10.2.tar.gz:/usr/lib/emr/current/tez//tez-api-0.10.2.jar:/usr/lib/emr/current/tez//tez-build-tools-0.10.2.jar:/usr/lib/emr/current/tez//tez-common-0.10.2.jar:/usr/lib/emr/current/tez//tez-dag-0.10.2.jar:/usr/lib/emr/current/tez//tez-examples-0.10.2.jar:/usr/lib/emr/current/tez//tez-ext-service-tests-0.10.2.jar:/usr/lib/emr/current/tez//tez-history-parser-0.10.2.jar:/usr/lib/emr/current/tez//tez-javadoc-tools-0.10.2.jar:/usr/lib/emr/current/tez//tez-job-analyzer-0.10.2.jar:/usr/lib/emr/current/tez//tez-mapreduce-0.10.2.jar:/usr/lib/emr/current/tez//tez-protobuf-history-plugin-0.10.2.jar:/usr/lib/emr/current/tez//tez-runtime-internals-0.10.2.jar:/usr/lib/emr/current/tez//tez-runtime-library-0.10.2.jar:/usr/lib/emr/current/tez//tez-tests-0.10.2.jar:/usr/lib/emr/current/tez//tez-ui-0.10.2.war:/usr/lib/emr/current/tez//tez-yarn-timeline-cache-plugin-0.10.2.jar:/usr/lib/emr/current/tez//tez-yarn-timeline-history-0.10.2.jar:/usr/lib/emr/current/tez//tez-yarn-timeline-history-with-acls-0.10.2.jar:/usr/lib/emr/current/tez//tez-yarn-timeline-history-with-fs-0.10.2.jar:/usr/lib/emr/current/tez//tomcat:/usr/lib/emr/current/tez//lib/accessors-smart-2.4.7.jar:/usr/lib/emr/current/tez//lib/aopalliance-1.0.jar:/usr/lib/emr/current/tez//lib/asm-9.1.jar:/usr/lib/emr/current/tez//lib/async-http-client-2.12.3.jar:/usr/lib/emr/current/tez//lib/async-http-client-netty-utils-2.12.3.jar:/usr/lib/emr/current/tez//lib/audience-annotations-0.5.0.jar:/usr/lib/emr/current/tez//lib/avro-1.7.7.jar:/usr/lib/emr/current/tez//lib/bcpkix-jdk15on-1.60.jar:/usr/lib/emr/current/tez//lib/checker-qual-3.12.0.jar:/usr/lib/emr/current/tez//lib/commons-beanutils-1.9.4.jar:/usr/lib/emr/current/tez//lib/commons-cli-1.2.jar:/usr/lib/emr/current/tez//lib/commons-codec-1.11.jar:/usr/lib/emr/current/tez//lib/commons-collections-3.2.2.jar:/usr/lib/emr/current/tez//lib/commons-collections4-4.1.jar:/usr/lib/emr/current/tez//lib/commons-compress-1.21.jar:/usr/lib/emr/current/tez//lib/commons-configuration2-2.1.1.jar:/usr/lib/emr/current/tez//lib/commons-daemon-1.0.13.jar:/usr/lib/emr/current/tez//lib/commons-io-2.8.0.jar:/usr/lib/emr/current/tez//lib/commons-lang-2.6.jar:/usr/lib/emr/current/tez//lib/commons-lang3-3.12.0.jar:/usr/lib/emr/current/tez//lib/commons-logging-1.1.3.jar:/usr/lib/emr/current/tez//lib/commons-math3-3.1.1.jar:/usr/lib/emr/current/tez//lib/commons-net-3.6.jar:/usr/lib/emr/current/tez//lib/commons-text-1.4.jar:/usr/lib/emr/current/tez//lib/curator-client-4.2.0.jar:/usr/lib/emr/current/tez//lib/curator-framework-4.2.0.jar:/usr/lib/emr/current/tez//lib/curator-recipes-4.2.0.jar:/usr/lib/emr/current/tez//lib/dnsjava-2.1.7.jar:/usr/lib/emr/current/tez//lib/ehcache-3.3.1.jar:/usr/lib/emr/current/tez//lib/error_prone_annotations-2.11.0.jar:/usr/lib/emr/current/tez//lib/failureaccess-1.0.1.jar:/usr/lib/emr/current/tez//lib/fst-2.50.jar:/usr/lib/emr/current/tez//lib/geronimo-jcache_1.0_spec-1.0-alpha-1.jar:/usr/lib/emr/current/tez//lib/gson-2.8.9.jar:/usr/lib/emr/current/tez//lib/guava-31.1-jre.jar:/usr/lib/emr/current/tez//lib/guice-4.0.jar:/usr/lib/emr/current/tez//lib/guice-servlet-4.0.jar:/usr/lib/emr/current/tez//lib/HikariCP-java7-2.4.12.jar:/usr/lib/emr/current/tez//lib/j2objc-annotations-1.3.jar:/usr/lib/emr/current/tez//lib/jackson-annotations-2.12.7.jar:/usr/lib/emr/current/tez//lib/jackson-core-2.12.7.jar:/usr/lib/emr/current/tez//lib/jackson-core-asl-1.9.2.jar:/usr/lib/emr/current/tez//lib/jackson-databind-2.12.7.jar:/usr/lib/emr/current/tez//lib/jackson-jaxrs-1.9.2.jar:/usr/lib/emr/current/tez//lib/jackson-jaxrs-base-2.12.7.jar:/usr/lib/emr/current/tez//lib/jackson-jaxrs-json-provider-2.12.7.jar:/usr/lib/emr/current/tez//lib/jackson-mapper-asl-1.9.2.jar:/usr/lib/emr/current/tez//lib/jackson-module-jaxb-annotations-2.12.7.jar:/usr/lib/emr/current/tez//lib/jackson-xc-1.9.2.jar:/usr/lib/emr/current/tez//lib/jakarta.activation-1.2.2.jar:/usr/lib/emr/current/tez//lib/jakarta.activation-api-1.2.1.jar:/usr/lib/emr/current/tez//lib/jakarta.xml.bind-api-2.3.2.jar:/usr/lib/emr/current/tez//lib/java-util-1.9.0.jar:/usr/lib/emr/current/tez//lib/javax.inject-1.jar:/usr/lib/emr/current/tez//lib/javax.servlet-api-3.1.0.jar:/usr/lib/emr/current/tez//lib/jaxb-api-2.2.11.jar:/usr/lib/emr/current/tez//lib/jaxb-impl-2.2.3-1.jar:/usr/lib/emr/current/tez//lib/jcip-annotations-1.0-1.jar:/usr/lib/emr/current/tez//lib/jersey-client-1.19.jar:/usr/lib/emr/current/tez//lib/jersey-core-1.19.jar:/usr/lib/emr/current/tez//lib/jersey-guice-1.19.jar:/usr/lib/emr/current/tez//lib/jersey-json-1.19.jar:/usr/lib/emr/current/tez//lib/jersey-servlet-1.19.jar:/usr/lib/emr/current/tez//lib/jettison-1.3.4.jar:/usr/lib/emr/current/tez//lib/jetty-client-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-http-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-io-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-security-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-server-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-servlet-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-util-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-util-ajax-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-webapp-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-xml-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jline-3.9.0.jar:/usr/lib/emr/current/tez//lib/json-io-2.5.1.jar:/usr/lib/emr/current/tez//lib/json-smart-2.4.7.jar:/usr/lib/emr/current/tez//lib/jsr305-3.0.0.jar:/usr/lib/emr/current/tez//lib/jsr311-api-1.1.1.jar:/usr/lib/emr/current/tez//lib/kerb-admin-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-client-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-common-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-core-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-crypto-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-identity-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-server-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-simplekdc-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-util-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerby-asn1-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerby-config-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerby-pkix-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerby-util-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerby-xdr-1.0.1.jar:/usr/lib/emr/current/tez//lib/kotlin-stdlib-1.4.10.jar:/usr/lib/emr/current/tez//lib/kotlin-stdlib-common-1.4.10.jar:/usr/lib/emr/current/tez//lib/leveldbjni-all-1.8.jar:/usr/lib/emr/current/tez//lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/usr/lib/emr/current/tez//lib/log4j-1.2.17.jar:/usr/lib/emr/current/tez//lib/metrics-core-3.1.0.jar:/usr/lib/emr/current/tez//lib/mssql-jdbc-6.2.1.jre7.jar:/usr/lib/emr/current/tez//lib/netty-all-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-buffer-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-dns-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-haproxy-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-http2-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-http-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-memcache-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-mqtt-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-redis-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-smtp-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-socks-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-stomp-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-xml-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-common-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-handler-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-handler-proxy-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-reactive-streams-2.0.4.jar:/usr/lib/emr/current/tez//lib/netty-resolver-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-resolver-dns-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-resolver-dns-classes-macos-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-resolver-dns-native-macos-4.1.72.Final-osx-aarch_64.jar:/usr/lib/emr/current/tez//lib/netty-resolver-dns-native-macos-4.1.72.Final-osx-x86_64.jar:/usr/lib/emr/current/tez//lib/netty-tcnative-classes-2.0.46.Final.jar:/usr/lib/emr/current/tez//lib/netty-transport-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-transport-classes-epoll-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-transport-classes-kqueue-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-transport-native-epoll-4.1.72.Final-linux-aarch_64.jar:/usr/lib/emr/current/tez//lib/netty-transport-native-epoll-4.1.72.Final-linux-x86_64.jar:/usr/lib/emr/current/tez//lib/netty-transport-native-kqueue-4.1.72.Final-osx-aarch_64.jar:/usr/lib/emr/current/tez//lib/netty-transport-native-kqueue-4.1.72.Final-osx-x86_64.jar:/usr/lib/emr/current/tez//lib/netty-transport-native-unix-common-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-transport-rxtx-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-transport-sctp-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-transport-udt-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/nimbus-jose-jwt-9.8.1.jar:/usr/lib/emr/current/tez//lib/objenesis-2.5.1.jar:/usr/lib/emr/current/tez//lib/okhttp-4.9.3.jar:/usr/lib/emr/current/tez//lib/okio-2.8.0.jar:/usr/lib/emr/current/tez//lib/paranamer-2.3.jar:/usr/lib/emr/current/tez//lib/protobuf-java-2.5.0.jar:/usr/lib/emr/current/tez//lib/re2j-1.1.jar:/usr/lib/emr/current/tez//lib/reactive-streams-1.0.3.jar:/usr/lib/emr/current/tez//lib/reload4j-1.2.19.jar:/usr/lib/emr/current/tez//lib/reload4j-1.2.22.jar:/usr/lib/emr/current/tez//lib/RoaringBitmap-0.7.45.jar:/usr/lib/emr/current/tez//lib/shims-0.7.45.jar:/usr/lib/emr/current/tez//lib/snappy-java-1.1.8.2.jar:/usr/lib/emr/current/tez//lib/stax2-api-4.2.1.jar:/usr/lib/emr/current/tez//lib/stax-api-1.0.1.jar:/usr/lib/emr/current/tez//lib/token-provider-1.0.1.jar:/usr/lib/emr/current/tez//lib/websocket-api-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/websocket-client-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/websocket-common-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/woodstox-core-5.3.0.jar:/usr/lib/emr/current/tez//lib/zookeeper-3.5.6.jar:/usr/lib/emr/current/tez//lib/zookeeper-jute-3.5.6.jar:/usr/lib/emr/current/prometheus/exports/jmx_prometheus_javaagent-0.17.2.jar"
+    }, {
+      "key" : "yarn.home.dir",
+      "value" : "/usr/lib/emr/current/hadoop"
+    }, {
+      "key" : "java.vm.vendor",
+      "value" : "Oracle Corporation"
+    }, {
+      "key" : "sun.arch.data.model",
+      "value" : "64"
+    }, {
+      "key" : "java.vendor.url",
+      "value" : "http://java.oracle.com/"
+    }, {
+      "key" : "user.timezone",
+      "value" : "Asia/Shanghai"
+    }, {
+      "key" : "os.name",
+      "value" : "Linux"
+    }, {
+      "key" : "java.vm.specification.version",
+      "value" : "1.8"
+    }, {
+      "key" : "user.country",
+      "value" : "US"
+    }, {
+      "key" : "sun.java.launcher",
+      "value" : "SUN_STANDARD"
+    }, {
+      "key" : "yarn.root.logger",
+      "value" : "INFO,console"
+    }, {
+      "key" : "sun.boot.library.path",
+      "value" : "/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/lib/amd64"
+    }, {
+      "key" : "sun.java.command",
+      "value" : "org.apache.hadoop.hdfs.server.namenode.NameNode"
+    }, {
+      "key" : "hdfs.audit.logger",
+      "value" : "INFO,DRFAAUDIT"
+    }, {
+      "key" : "sun.cpu.endian",
+      "value" : "little"
+    }, {
+      "key" : "user.home",
+      "value" : "/usr/lib/emr/current/hadoop"
+    }, {
+      "key" : "user.language",
+      "value" : "en"
+    }, {
+      "key" : "java.specification.vendor",
+      "value" : "Oracle Corporation"
+    }, {
+      "key" : "java.home",
+      "value" : "/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre"
+    }, {
+      "key" : "file.separator",
+      "value" : "/"
+    }, {
+      "key" : "line.separator",
+      "value" : "\n"
+    }, {
+      "key" : "java.vm.specification.vendor",
+      "value" : "Oracle Corporation"
+    }, {
+      "key" : "java.specification.name",
+      "value" : "Java Platform API Specification"
+    }, {
+      "key" : "java.awt.graphicsenv",
+      "value" : "sun.awt.X11GraphicsEnvironment"
+    }, {
+      "key" : "sun.net.httpserver.maxReqTime",
+      "value" : "60"
+    }, {
+      "key" : "hadoop.security.logger",
+      "value" : "INFO,DRFAS"
+    }, {
+      "key" : "hadoop.log.dir",
+      "value" : "/var/log/emr/hdfs"
+    }, {
+      "key" : "sun.boot.class.path",
+      "value" : "/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/lib/resources.jar:/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/lib/rt.jar:/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/lib/jsse.jar:/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/lib/jce.jar:/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/lib/charsets.jar:/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/lib/jfr.jar:/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/classes"
+    }, {
+      "key" : "yarn.log.dir",
+      "value" : "/var/log/emr/hdfs"
+    }, {
+      "key" : "sun.management.compiler",
+      "value" : "HotSpot 64-Bit Tiered Compilers"
+    }, {
+      "key" : "java.runtime.version",
+      "value" : "1.8.0_351-b10"
+    }, {
+      "key" : "hadoop.log.file",
+      "value" : "hadoop-hdfs-namenode-master-1-1.emr-demo.log"
+    }, {
+      "key" : "java.net.preferIPv4Stack",
+      "value" : "true"
+    }, {
+      "key" : "user.name",
+      "value" : "hdfs"
+    }, {
+      "key" : "hadoop.home.dir",
+      "value" : "/usr/lib/emr/current/hadoop"
+    }, {
+      "key" : "path.separator",
+      "value" : ":"
+    }, {
+      "key" : "hadoop.id.str",
+      "value" : "hdfs"
+    }, {
+      "key" : "os.version",
+      "value" : "5.4.250-2-velinux1-amd64"
+    }, {
+      "key" : "java.endorsed.dirs",
+      "value" : "/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/lib/endorsed"
+    }, {
+      "key" : "java.runtime.name",
+      "value" : "Java(TM) SE Runtime Environment"
+    }, {
+      "key" : "hadoop.root.logger",
+      "value" : "INFO,RFA"
+    }, {
+      "key" : "file.encoding",
+      "value" : "UTF-8"
+    }, {
+      "key" : "java.vm.name",
+      "value" : "Java HotSpot(TM) 64-Bit Server VM"
+    }, {
+      "key" : "jetty.git.hash",
+      "value" : "526006ecfa3af7f1a27ef3a288e2bef7ea9dd7e8"
+    }, {
+      "key" : "java.vendor.url.bug",
+      "value" : "http://bugreport.sun.com/bugreport/"
+    }, {
+      "key" : "java.io.tmpdir",
+      "value" : "/tmp"
+    }, {
+      "key" : "java.version",
+      "value" : "1.8.0_351"
+    }, {
+      "key" : "sun.net.httpserver.maxRspTime",
+      "value" : "600"
+    }, {
+      "key" : "user.dir",
+      "value" : "/tmp"
+    }, {
+      "key" : "os.arch",
+      "value" : "amd64"
+    }, {
+      "key" : "java.vm.specification.name",
+      "value" : "Java Virtual Machine Specification"
+    }, {
+      "key" : "java.awt.printerjob",
+      "value" : "sun.print.PSPrinterJob"
+    }, {
+      "key" : "hadoop.policy.file",
+      "value" : "hadoop-policy.xml"
+    }, {
+      "key" : "yarn.log.file",
+      "value" : "hadoop-hdfs-namenode-master-1-1.emr-demo.log"
+    }, {
+      "key" : "sun.os.patch.level",
+      "value" : "unknown"
+    }, {
+      "key" : "proc_namenode",
+      "value" : ""
+    }, {
+      "key" : "java.library.path",
+      "value" : ":/usr/lib/emr/current/hadoop/lib/native:/usr/lib/emr/current/hadoop/lib/native/Linux-amd64-64"
+    }, {
+      "key" : "java.vm.info",
+      "value" : "mixed mode"
+    }, {
+      "key" : "java.vendor",
+      "value" : "Oracle Corporation"
+    }, {
+      "key" : "java.vm.version",
+      "value" : "25.351-b10"
+    }, {
+      "key" : "java.specification.maintenance.version",
+      "value" : "4"
+    }, {
+      "key" : "java.ext.dirs",
+      "value" : "/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/lib/ext:/usr/java/packages/lib/ext"
+    }, {
+      "key" : "sun.io.unicode.encoding",
+      "value" : "UnicodeLittle"
+    }, {
+      "key" : "java.class.version",
+      "value" : "52.0"
+    } ],
+    "BootClassPathSupported" : true,
+    "VmName" : "Java HotSpot(TM) 64-Bit Server VM",
+    "VmVendor" : "Oracle Corporation",
+    "VmVersion" : "25.351-b10",
+    "LibraryPath" : ":/usr/lib/emr/current/hadoop/lib/native:/usr/lib/emr/current/hadoop/lib/native/Linux-amd64-64",
+    "BootClassPath" : "/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/lib/resources.jar:/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/lib/rt.jar:/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/lib/jsse.jar:/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/lib/jce.jar:/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/lib/charsets.jar:/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/lib/jfr.jar:/usr/lib/jvm/java-8-openjdk-velinux-amd64/jre/classes",
+    "Uptime" : 1714692398,
+    "StartTime" : 1737458289693,
+    "Name" : "3136647@master-1-1.emr-demo.cn-north-1.emr.example.com",
+    "ClassPath" : "/etc/emr/hadoop/conf:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-configuration2-2.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/checker-qual-2.5.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/failureaccess-1.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-lang3-3.12.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-math3-3.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/audience-annotations-0.5.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/slf4j-api-1.7.36.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-io-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/netty-3.10.6.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-client-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/dnsjava-2.1.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jackson-annotations-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jackson-core-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jettison-1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerby-asn1-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/curator-client-4.2.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/hadoop-shaded-guava-1.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/asm-5.0.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jul-to-slf4j-1.7.36.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-webapp-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-collections-3.2.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/hadoop-auth-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jaxb-api-2.2.11.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/protobuf-java-2.5.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/woodstox-core-5.3.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-text-1.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-simplekdc-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-servlet-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-server-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-beanutils-1.9.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/avro-1.7.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/gson-2.8.9.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jackson-databind-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-compress-1.21.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jersey-core-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/nimbus-jose-jwt-9.8.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/json-smart-2.4.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jakarta.activation-api-1.2.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/httpcore-4.4.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jackson-jaxrs-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/hadoop-shaded-protobuf_3_7-1.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/zookeeper-jute-3.5.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/j2objc-annotations-1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jaxb-impl-2.2.3-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerby-xdr-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-crypto-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jackson-xc-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/snappy-java-1.1.8.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/guava-27.0-jre.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jsr305-3.0.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jsr311-api-1.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerby-util-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-util-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/stax2-api-4.2.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-util-ajax-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/reload4j-1.2.22.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/paranamer-2.3.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-common-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/accessors-smart-2.4.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jackson-core-asl-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-net-3.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/zookeeper-3.5.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-http-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerby-pkix-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-daemon-1.0.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-security-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerby-config-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/curator-recipes-4.2.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jsp-api-2.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-admin-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jackson-mapper-asl-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-cli-1.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-core-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/kerb-identity-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-xml-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/animal-sniffer-annotations-1.17.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/javax.servlet-api-3.1.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/metrics-core-3.2.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-util-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jersey-json-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-io-2.8.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/curator-framework-4.2.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jcip-annotations-1.0-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jersey-server-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/token-provider-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/httpclient-4.5.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/re2j-1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-codec-1.15.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/commons-logging-1.1.3.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jersey-servlet-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jsch-0.1.55.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/hadoop-annotations-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/lib/jetty-server-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/hadoop-nfs-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/hadoop-common-3.3.4-ve-1-tests.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/hadoop-lzo-0.4.21-SNAPSHOT.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/hadoop-registry-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/hadoop-kms-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/common/hadoop-common-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-configuration2-2.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/checker-qual-2.5.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/failureaccess-1.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-lang3-3.12.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-math3-3.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/audience-annotations-0.5.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-udt-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-http2-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-io-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-3.10.6.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-client-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/dnsjava-2.1.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jackson-annotations-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jackson-core-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jettison-1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerby-asn1-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/curator-client-4.2.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/hadoop-shaded-guava-1.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-native-epoll-4.1.77.Final-linux-aarch_64.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/asm-5.0.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-webapp-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-collections-3.2.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/hadoop-auth-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jaxb-api-2.2.11.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-all-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/protobuf-java-2.5.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-xml-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-resolver-dns-native-macos-4.1.77.Final-osx-aarch_64.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/woodstox-core-5.3.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-text-1.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-simplekdc-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-servlet-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-handler-proxy-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-server-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-beanutils-1.9.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-haproxy-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/avro-1.7.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/gson-2.8.9.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-resolver-dns-native-macos-4.1.77.Final-osx-x86_64.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jackson-databind-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-compress-1.21.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jersey-core-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/nimbus-jose-jwt-9.8.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-sctp-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/json-smart-2.4.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jakarta.activation-api-1.2.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-classes-epoll-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/leveldbjni-all-1.8.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-redis-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/httpcore-4.4.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/ranger-plugin-classloader-2.1.1-SNAPSHOT.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-memcache-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jackson-jaxrs-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-dns-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-native-kqueue-4.1.77.Final-osx-aarch_64.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/hadoop-shaded-protobuf_3_7-1.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-stomp-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/zookeeper-jute-3.5.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/j2objc-annotations-1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jaxb-impl-2.2.3-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerby-xdr-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-crypto-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jackson-xc-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/snappy-java-1.1.8.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/guava-27.0-jre.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jsr305-3.0.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jsr311-api-1.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerby-util-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-socks-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-native-unix-common-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-util-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/stax2-api-4.2.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-util-ajax-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/reload4j-1.2.22.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-handler-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/paranamer-2.3.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-resolver-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-common-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kotlin-stdlib-1.4.10.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/ranger-hdfs-plugin-shim-2.1.1-SNAPSHOT.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-rxtx-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/accessors-smart-2.4.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-buffer-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jackson-core-asl-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-net-3.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-http-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/zookeeper-3.5.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-http-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kotlin-stdlib-common-1.4.10.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerby-pkix-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-daemon-1.0.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-security-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-resolver-dns-classes-macos-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerby-config-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/curator-recipes-4.2.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-mqtt-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-admin-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jackson-mapper-asl-1.9.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-resolver-dns-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-cli-1.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-core-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/kerb-identity-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-native-epoll-4.1.77.Final-linux-x86_64.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/json-simple-1.1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-xml-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/animal-sniffer-annotations-1.17.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/javax.servlet-api-3.1.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-native-kqueue-4.1.77.Final-osx-x86_64.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/okhttp-4.9.3.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-util-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-common-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jersey-json-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-io-2.8.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/curator-framework-4.2.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jcip-annotations-1.0-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jersey-server-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/token-provider-1.0.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/httpclient-4.5.13.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/re2j-1.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-codec-1.15.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/commons-logging-1.1.3.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jersey-servlet-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jsch-0.1.55.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/hadoop-annotations-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/okio-2.8.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-codec-smtp-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/netty-transport-classes-kqueue-4.1.77.Final.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/lib/jetty-server-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-client-3.3.4-ve-1-tests.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-native-client-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/proton-hadoop3-bundle-2.1.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-rbf-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-rbf-3.3.4-ve-1-tests.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-httpfs-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-3.3.4-ve-1-tests.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/cloudfs-hadoop-with-dependencies-1.1.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-native-client-3.3.4-ve-1-tests.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-nfs-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/hadoop-hdfs-client-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/hdfs/emr-credentials-provider-1.0-SNAPSHOT-jar-with-dependencies.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-core-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-hs-plugins-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-jobclient-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-app-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-hs-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-shuffle-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-jobclient-3.3.4-ve-1-tests.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-common-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-uploader-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-examples-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-client-nativetask-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jetty-jndi-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/ranger-yarn-plugin-shim-2.1.1-SNAPSHOT.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/json-io-2.5.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/javax-websocket-server-impl-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jackson-jaxrs-base-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/asm-commons-9.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jersey-client-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/guice-servlet-4.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/guice-4.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/javax.websocket-client-api-1.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/bcpkix-jdk15on-1.60.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/javax.inject-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/websocket-server-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/geronimo-jcache_1.0_spec-1.0-alpha-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/javax.websocket-api-1.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/websocket-client-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jackson-module-jaxb-annotations-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/swagger-annotations-1.5.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jakarta.xml.bind-api-2.3.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/ranger-plugin-classloader-2.1.1-SNAPSHOT.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jersey-guice-1.19.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jetty-annotations-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/asm-tree-9.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/java-util-1.9.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/asm-analysis-9.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jline-3.9.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/aopalliance-1.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/javax-websocket-client-impl-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/mssql-jdbc-6.2.1.jre7.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/bcprov-jdk15on-1.60.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jetty-client-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/websocket-api-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/snakeyaml-1.26.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/websocket-servlet-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/fst-2.50.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/ehcache-3.3.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jetty-plus-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/metrics-core-3.2.4.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/websocket-common-9.4.43.v20210629.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jackson-jaxrs-json-provider-2.12.7.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/objenesis-2.6.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/HikariCP-java7-2.4.12.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/lib/jna-5.2.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-sharedcachemanager-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-tests-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-applicationhistoryservice-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/libfb303-0.8.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/tensorflow-hadoop-1.0-SNAPSHOT.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-timeline-pluginstorage-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-common-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-services-api-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/commons-collections4-4.1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-registry-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/libfb303-0.9.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/msgpack-core-0.7.0-p9.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-client-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-nodemanager-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-applications-mawo-core-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-router-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-resourcemanager-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/bookkeeper-stats-api-4.5.0-SNAPSHOT.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-applications-distributedshell-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-api-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-services-core-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/spark-3.2.1-yarn-shuffle.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/bookkeeper-server-shaded-4.6.2.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/bookkeeper-server-4.4.0.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-common-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-server-web-proxy-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/hadoop-yarn-applications-unmanaged-am-launcher-3.3.4-ve-1.jar:/usr/lib/emr/current/hadoop/share/hadoop/yarn/netty-all-4.1.51.Final.jar:/etc/emr/tez/conf:/usr/lib/emr/current/tez//hadoop-shim-0.10.2.jar:/usr/lib/emr/current/tez//hadoop-shim-2.8-0.10.2.jar:/usr/lib/emr/current/tez//lib:/usr/lib/emr/current/tez//LICENSE:/usr/lib/emr/current/tez//LICENSE-BSD-3clause:/usr/lib/emr/current/tez//LICENSE-CDDLv1.0:/usr/lib/emr/current/tez//LICENSE-CDDLv1.1-GPLv2_withCPE:/usr/lib/emr/current/tez//LICENSE-MIT:/usr/lib/emr/current/tez//LICENSE-SIL_OpenFontLicense-v1.1:/usr/lib/emr/current/tez//NOTICE:/usr/lib/emr/current/tez//tez-0.10.2-minimal.tar.gz:/usr/lib/emr/current/tez//tez-0.10.2.tar.gz:/usr/lib/emr/current/tez//tez-api-0.10.2.jar:/usr/lib/emr/current/tez//tez-build-tools-0.10.2.jar:/usr/lib/emr/current/tez//tez-common-0.10.2.jar:/usr/lib/emr/current/tez//tez-dag-0.10.2.jar:/usr/lib/emr/current/tez//tez-examples-0.10.2.jar:/usr/lib/emr/current/tez//tez-ext-service-tests-0.10.2.jar:/usr/lib/emr/current/tez//tez-history-parser-0.10.2.jar:/usr/lib/emr/current/tez//tez-javadoc-tools-0.10.2.jar:/usr/lib/emr/current/tez//tez-job-analyzer-0.10.2.jar:/usr/lib/emr/current/tez//tez-mapreduce-0.10.2.jar:/usr/lib/emr/current/tez//tez-protobuf-history-plugin-0.10.2.jar:/usr/lib/emr/current/tez//tez-runtime-internals-0.10.2.jar:/usr/lib/emr/current/tez//tez-runtime-library-0.10.2.jar:/usr/lib/emr/current/tez//tez-tests-0.10.2.jar:/usr/lib/emr/current/tez//tez-ui-0.10.2.war:/usr/lib/emr/current/tez//tez-yarn-timeline-cache-plugin-0.10.2.jar:/usr/lib/emr/current/tez//tez-yarn-timeline-history-0.10.2.jar:/usr/lib/emr/current/tez//tez-yarn-timeline-history-with-acls-0.10.2.jar:/usr/lib/emr/current/tez//tez-yarn-timeline-history-with-fs-0.10.2.jar:/usr/lib/emr/current/tez//tomcat:/usr/lib/emr/current/tez//lib/accessors-smart-2.4.7.jar:/usr/lib/emr/current/tez//lib/aopalliance-1.0.jar:/usr/lib/emr/current/tez//lib/asm-9.1.jar:/usr/lib/emr/current/tez//lib/async-http-client-2.12.3.jar:/usr/lib/emr/current/tez//lib/async-http-client-netty-utils-2.12.3.jar:/usr/lib/emr/current/tez//lib/audience-annotations-0.5.0.jar:/usr/lib/emr/current/tez//lib/avro-1.7.7.jar:/usr/lib/emr/current/tez//lib/bcpkix-jdk15on-1.60.jar:/usr/lib/emr/current/tez//lib/checker-qual-3.12.0.jar:/usr/lib/emr/current/tez//lib/commons-beanutils-1.9.4.jar:/usr/lib/emr/current/tez//lib/commons-cli-1.2.jar:/usr/lib/emr/current/tez//lib/commons-codec-1.11.jar:/usr/lib/emr/current/tez//lib/commons-collections-3.2.2.jar:/usr/lib/emr/current/tez//lib/commons-collections4-4.1.jar:/usr/lib/emr/current/tez//lib/commons-compress-1.21.jar:/usr/lib/emr/current/tez//lib/commons-configuration2-2.1.1.jar:/usr/lib/emr/current/tez//lib/commons-daemon-1.0.13.jar:/usr/lib/emr/current/tez//lib/commons-io-2.8.0.jar:/usr/lib/emr/current/tez//lib/commons-lang-2.6.jar:/usr/lib/emr/current/tez//lib/commons-lang3-3.12.0.jar:/usr/lib/emr/current/tez//lib/commons-logging-1.1.3.jar:/usr/lib/emr/current/tez//lib/commons-math3-3.1.1.jar:/usr/lib/emr/current/tez//lib/commons-net-3.6.jar:/usr/lib/emr/current/tez//lib/commons-text-1.4.jar:/usr/lib/emr/current/tez//lib/curator-client-4.2.0.jar:/usr/lib/emr/current/tez//lib/curator-framework-4.2.0.jar:/usr/lib/emr/current/tez//lib/curator-recipes-4.2.0.jar:/usr/lib/emr/current/tez//lib/dnsjava-2.1.7.jar:/usr/lib/emr/current/tez//lib/ehcache-3.3.1.jar:/usr/lib/emr/current/tez//lib/error_prone_annotations-2.11.0.jar:/usr/lib/emr/current/tez//lib/failureaccess-1.0.1.jar:/usr/lib/emr/current/tez//lib/fst-2.50.jar:/usr/lib/emr/current/tez//lib/geronimo-jcache_1.0_spec-1.0-alpha-1.jar:/usr/lib/emr/current/tez//lib/gson-2.8.9.jar:/usr/lib/emr/current/tez//lib/guava-31.1-jre.jar:/usr/lib/emr/current/tez//lib/guice-4.0.jar:/usr/lib/emr/current/tez//lib/guice-servlet-4.0.jar:/usr/lib/emr/current/tez//lib/HikariCP-java7-2.4.12.jar:/usr/lib/emr/current/tez//lib/j2objc-annotations-1.3.jar:/usr/lib/emr/current/tez//lib/jackson-annotations-2.12.7.jar:/usr/lib/emr/current/tez//lib/jackson-core-2.12.7.jar:/usr/lib/emr/current/tez//lib/jackson-core-asl-1.9.2.jar:/usr/lib/emr/current/tez//lib/jackson-databind-2.12.7.jar:/usr/lib/emr/current/tez//lib/jackson-jaxrs-1.9.2.jar:/usr/lib/emr/current/tez//lib/jackson-jaxrs-base-2.12.7.jar:/usr/lib/emr/current/tez//lib/jackson-jaxrs-json-provider-2.12.7.jar:/usr/lib/emr/current/tez//lib/jackson-mapper-asl-1.9.2.jar:/usr/lib/emr/current/tez//lib/jackson-module-jaxb-annotations-2.12.7.jar:/usr/lib/emr/current/tez//lib/jackson-xc-1.9.2.jar:/usr/lib/emr/current/tez//lib/jakarta.activation-1.2.2.jar:/usr/lib/emr/current/tez//lib/jakarta.activation-api-1.2.1.jar:/usr/lib/emr/current/tez//lib/jakarta.xml.bind-api-2.3.2.jar:/usr/lib/emr/current/tez//lib/java-util-1.9.0.jar:/usr/lib/emr/current/tez//lib/javax.inject-1.jar:/usr/lib/emr/current/tez//lib/javax.servlet-api-3.1.0.jar:/usr/lib/emr/current/tez//lib/jaxb-api-2.2.11.jar:/usr/lib/emr/current/tez//lib/jaxb-impl-2.2.3-1.jar:/usr/lib/emr/current/tez//lib/jcip-annotations-1.0-1.jar:/usr/lib/emr/current/tez//lib/jersey-client-1.19.jar:/usr/lib/emr/current/tez//lib/jersey-core-1.19.jar:/usr/lib/emr/current/tez//lib/jersey-guice-1.19.jar:/usr/lib/emr/current/tez//lib/jersey-json-1.19.jar:/usr/lib/emr/current/tez//lib/jersey-servlet-1.19.jar:/usr/lib/emr/current/tez//lib/jettison-1.3.4.jar:/usr/lib/emr/current/tez//lib/jetty-client-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-http-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-io-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-security-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-server-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-servlet-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-util-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-util-ajax-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-webapp-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jetty-xml-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/jline-3.9.0.jar:/usr/lib/emr/current/tez//lib/json-io-2.5.1.jar:/usr/lib/emr/current/tez//lib/json-smart-2.4.7.jar:/usr/lib/emr/current/tez//lib/jsr305-3.0.0.jar:/usr/lib/emr/current/tez//lib/jsr311-api-1.1.1.jar:/usr/lib/emr/current/tez//lib/kerb-admin-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-client-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-common-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-core-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-crypto-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-identity-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-server-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-simplekdc-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerb-util-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerby-asn1-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerby-config-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerby-pkix-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerby-util-1.0.1.jar:/usr/lib/emr/current/tez//lib/kerby-xdr-1.0.1.jar:/usr/lib/emr/current/tez//lib/kotlin-stdlib-1.4.10.jar:/usr/lib/emr/current/tez//lib/kotlin-stdlib-common-1.4.10.jar:/usr/lib/emr/current/tez//lib/leveldbjni-all-1.8.jar:/usr/lib/emr/current/tez//lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/usr/lib/emr/current/tez//lib/log4j-1.2.17.jar:/usr/lib/emr/current/tez//lib/metrics-core-3.1.0.jar:/usr/lib/emr/current/tez//lib/mssql-jdbc-6.2.1.jre7.jar:/usr/lib/emr/current/tez//lib/netty-all-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-buffer-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-dns-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-haproxy-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-http2-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-http-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-memcache-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-mqtt-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-redis-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-smtp-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-socks-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-stomp-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-codec-xml-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-common-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-handler-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-handler-proxy-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-reactive-streams-2.0.4.jar:/usr/lib/emr/current/tez//lib/netty-resolver-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-resolver-dns-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-resolver-dns-classes-macos-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-resolver-dns-native-macos-4.1.72.Final-osx-aarch_64.jar:/usr/lib/emr/current/tez//lib/netty-resolver-dns-native-macos-4.1.72.Final-osx-x86_64.jar:/usr/lib/emr/current/tez//lib/netty-tcnative-classes-2.0.46.Final.jar:/usr/lib/emr/current/tez//lib/netty-transport-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-transport-classes-epoll-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-transport-classes-kqueue-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-transport-native-epoll-4.1.72.Final-linux-aarch_64.jar:/usr/lib/emr/current/tez//lib/netty-transport-native-epoll-4.1.72.Final-linux-x86_64.jar:/usr/lib/emr/current/tez//lib/netty-transport-native-kqueue-4.1.72.Final-osx-aarch_64.jar:/usr/lib/emr/current/tez//lib/netty-transport-native-kqueue-4.1.72.Final-osx-x86_64.jar:/usr/lib/emr/current/tez//lib/netty-transport-native-unix-common-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-transport-rxtx-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-transport-sctp-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/netty-transport-udt-4.1.72.Final.jar:/usr/lib/emr/current/tez//lib/nimbus-jose-jwt-9.8.1.jar:/usr/lib/emr/current/tez//lib/objenesis-2.5.1.jar:/usr/lib/emr/current/tez//lib/okhttp-4.9.3.jar:/usr/lib/emr/current/tez//lib/okio-2.8.0.jar:/usr/lib/emr/current/tez//lib/paranamer-2.3.jar:/usr/lib/emr/current/tez//lib/protobuf-java-2.5.0.jar:/usr/lib/emr/current/tez//lib/re2j-1.1.jar:/usr/lib/emr/current/tez//lib/reactive-streams-1.0.3.jar:/usr/lib/emr/current/tez//lib/reload4j-1.2.19.jar:/usr/lib/emr/current/tez//lib/reload4j-1.2.22.jar:/usr/lib/emr/current/tez//lib/RoaringBitmap-0.7.45.jar:/usr/lib/emr/current/tez//lib/shims-0.7.45.jar:/usr/lib/emr/current/tez//lib/snappy-java-1.1.8.2.jar:/usr/lib/emr/current/tez//lib/stax2-api-4.2.1.jar:/usr/lib/emr/current/tez//lib/stax-api-1.0.1.jar:/usr/lib/emr/current/tez//lib/token-provider-1.0.1.jar:/usr/lib/emr/current/tez//lib/websocket-api-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/websocket-client-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/websocket-common-9.4.43.v20210629.jar:/usr/lib/emr/current/tez//lib/woodstox-core-5.3.0.jar:/usr/lib/emr/current/tez//lib/zookeeper-3.5.6.jar:/usr/lib/emr/current/tez//lib/zookeeper-jute-3.5.6.jar:/usr/lib/emr/current/prometheus/exports/jmx_prometheus_javaagent-0.17.2.jar",
+    "ObjectName" : "java.lang:type=Runtime"
+  }, {
+    "name" : "Hadoop:service=NameNode,name=StartupProgress",
+    "modelerType" : "StartupProgress",
+    "tag.Hostname" : "master-1-1.emr-demo.cn-north-1.emr.example.com",
+    "ElapsedTime" : 43299,
+    "PercentComplete" : 1.0,
+    "LoadingFsImageCount" : 749170,
+    "LoadingFsImageElapsedTime" : 2298,
+    "LoadingFsImageTotal" : 749170,
+    "LoadingFsImagePercentComplete" : 1.0,
+    "LoadingEditsCount" : 819049,
+    "LoadingEditsElapsedTime" : 4299,
+    "LoadingEditsTotal" : 819049,
+    "LoadingEditsPercentComplete" : 1.0,
+    "SavingCheckpointCount" : 0,
+    "SavingCheckpointElapsedTime" : 0,
+    "SavingCheckpointTotal" : 0,
+    "SavingCheckpointPercentComplete" : 1.0,
+    "SafeModeCount" : 632323,
+    "SafeModeElapsedTime" : 36370,
+    "SafeModeTotal" : 629287,
+    "SafeModePercentComplete" : 1.0
+  }, {
+    "name" : "java.lang:type=Threading",
+    "modelerType" : "sun.management.ThreadImpl",
+    "ThreadAllocatedMemoryEnabled" : true,
+    "ThreadAllocatedMemorySupported" : true,
+    "ThreadCount" : 870,
+    "TotalStartedThreadCount" : 45859,
+    "AllThreadIds" : [ 45879, 45878, 45877, 45876, 45875, 45872, 45871, 45865, 45864, 45852, 45846, 45845, 45844, 45812, 45811, 45810, 45806, 45771, 45460, 43584, 41492, 35856, 924, 922, 921, 920, 919, 918, 917, 916, 911, 910, 909, 908, 907, 900, 899, 898, 885, 884, 883, 882, 881, 880, 879, 878, 877, 876, 875, 874, 873, 872, 871, 870, 869, 868, 867, 866, 865, 864, 863, 862, 861, 860, 859, 858, 857, 856, 855, 854, 853, 852, 851, 850, 849, 848, 847, 846, 845, 844, 843, 842, 841, 840, 839, 838, 837, 836, 835, 834, 833, 832, 831, 830, 829, 828, 827, 826, 825, 824, 823, 822, 821, 820, 819, 818, 817, 816, 815, 814, 813, 812, 811, 810, 809, 808, 807, 806, 805, 804, 803, 802, 801, 800, 799, 798, 797, 796, 795, 794, 793, 792, 791, 790, 789, 788, 787, 786, 785, 784, 783, 782, 781, 780, 779, 778, 777, 776, 775, 774, 773, 772, 771, 770, 769, 768, 767, 766, 765, 764, 763, 762, 761, 760, 759, 758, 757, 756, 755, 754, 753, 752, 751, 750, 749, 748, 747, 746, 745, 744, 743, 742, 741, 740, 739, 738, 737, 736, 735, 734, 733, 732, 731, 730, 729, 728, 727, 726, 725, 724, 723, 722, 721, 720, 719, 718, 717, 716, 715, 714, 713, 712, 711, 710, 709, 708, 707, 706, 705, 704, 703, 702, 701, 700, 699, 698, 697, 696, 695, 694, 693, 692, 691, 690, 689, 688, 687, 686, 685, 684, 683, 682, 681, 680, 679, 678, 677, 676, 675, 674, 673, 672, 671, 670, 669, 668, 667, 666, 665, 664, 663, 662, 661, 660, 659, 658, 657, 656, 655, 654, 653, 652, 651, 650, 649, 648, 647, 646, 645, 644, 643, 642, 641, 640, 639, 638, 637, 636, 635, 634, 633, 632, 631, 630, 629, 628, 627, 626, 625, 624, 623, 622, 621, 620, 619, 618, 617, 616, 615, 614, 613, 612, 611, 610, 609, 608, 607, 606, 605, 604, 603, 602, 601, 600, 599, 598, 597, 596, 595, 594, 593, 592, 591, 590, 589, 588, 587, 586, 585, 584, 583, 582, 581, 580, 579, 578, 577, 576, 575, 574, 573, 572, 571, 570, 569, 568, 567, 566, 565, 564, 563, 562, 561, 560, 559, 558, 557, 556, 555, 554, 553, 552, 551, 550, 549, 548, 547, 546, 545, 544, 543, 542, 541, 540, 539, 538, 537, 536, 535, 534, 533, 532, 531, 530, 529, 528, 527, 526, 525, 524, 523, 522, 521, 520, 519, 518, 517, 516, 515, 514, 513, 512, 511, 510, 509, 508, 507, 506, 505, 504, 503, 502, 501, 500, 499, 498, 497, 496, 495, 494, 493, 492, 491, 490, 489, 488, 487, 486, 485, 484, 483, 482, 481, 480, 479, 478, 477, 476, 475, 474, 473, 472, 471, 470, 469, 468, 467, 466, 465, 464, 463, 462, 461, 460, 459, 458, 457, 456, 455, 454, 453, 452, 451, 450, 449, 448, 447, 446, 445, 444, 443, 442, 441, 440, 439, 438, 437, 436, 435, 434, 433, 432, 431, 430, 429, 428, 427, 426, 425, 424, 423, 422, 421, 420, 419, 418, 417, 416, 415, 414, 413, 412, 411, 410, 409, 408, 407, 406, 405, 404, 403, 402, 401, 400, 399, 398, 397, 396, 395, 394, 393, 392, 391, 390, 389, 388, 387, 386, 385, 384, 383, 382, 381, 380, 379, 378, 377, 376, 375, 374, 373, 372, 371, 370, 369, 368, 367, 366, 365, 364, 363, 362, 361, 360, 359, 358, 357, 356, 355, 354, 353, 352, 351, 350, 349, 348, 347, 346, 345, 344, 343, 342, 341, 340, 339, 338, 337, 336, 335, 334, 333, 332, 331, 330, 329, 328, 327, 326, 325, 324, 323, 322, 321, 320, 319, 318, 317, 316, 315, 314, 313, 312, 311, 310, 309, 308, 307, 306, 305, 304, 303, 302, 301, 300, 299, 298, 297, 296, 295, 294, 293, 292, 291, 290, 289, 288, 287, 286, 285, 284, 283, 282, 281, 280, 279, 278, 277, 276, 275, 274, 273, 272, 271, 270, 269, 268, 267, 266, 265, 264, 263, 262, 261, 260, 259, 258, 257, 256, 255, 254, 253, 252, 251, 250, 249, 248, 247, 246, 245, 244, 243, 242, 241, 240, 239, 238, 237, 236, 235, 234, 233, 232, 231, 230, 229, 228, 227, 226, 225, 224, 223, 222, 221, 220, 219, 218, 217, 216, 215, 214, 213, 212, 211, 210, 209, 208, 207, 206, 205, 204, 203, 202, 201, 200, 199, 198, 197, 196, 195, 194, 193, 192, 191, 190, 189, 188, 187, 186, 185, 184, 183, 182, 181, 180, 179, 178, 177, 176, 175, 174, 173, 172, 171, 170, 169, 168, 167, 166, 165, 164, 163, 162, 161, 160, 159, 158, 157, 156, 155, 154, 153, 152, 151, 150, 149, 148, 147, 146, 145, 144, 143, 142, 141, 140, 139, 138, 137, 136, 135, 134, 133, 132, 131, 130, 129, 128, 127, 126, 125, 124, 123, 122, 121, 120, 119, 118, 117, 116, 115, 114, 113, 112, 111, 110, 109, 108, 107, 106, 105, 104, 103, 102, 101, 100, 99, 98, 97, 96, 95, 94, 93, 92, 91, 90, 89, 88, 87, 86, 85, 84, 77, 80, 58, 55, 54, 56, 83, 82, 79, 78, 76, 74, 53, 51, 50, 49, 48, 43, 42, 33, 32, 31, 30, 10, 8, 7, 5, 3, 2, 1 ],
+    "ThreadContentionMonitoringEnabled" : false,
+    "CurrentThreadCpuTime" : 11105681,
+    "CurrentThreadUserTime" : 10000000,
+    "ThreadCpuTimeSupported" : true,
+    "ThreadCpuTimeEnabled" : true,
+    "ThreadContentionMonitoringSupported" : true,
+    "CurrentThreadCpuTimeSupported" : true,
+    "ObjectMonitorUsageSupported" : true,
+    "SynchronizerUsageSupported" : true,
+    "PeakThreadCount" : 900,
+    "DaemonThreadCount" : 863,
+    "ObjectName" : "java.lang:type=Threading"
+  }, {
+    "name" : "java.lang:type=OperatingSystem",
+    "modelerType" : "sun.management.OperatingSystemImpl",
+    "OpenFileDescriptorCount" : 804,
+    "MaxFileDescriptorCount" : 1024768,
+    "CommittedVirtualMemorySize" : 11571544064,
+    "TotalSwapSpaceSize" : 0,
+    "FreeSwapSpaceSize" : 0,
+    "FreePhysicalMemorySize" : 107497431040,
+    "TotalPhysicalMemorySize" : 269998448640,
+    "SystemCpuLoad" : 0.12241840556447298,
+    "ProcessCpuLoad" : 0.002461472602739726,
+    "ProcessCpuTime" : 89294040000000,
+    "Version" : "5.4.250-2-velinux1-amd64",
+    "AvailableProcessors" : 32,
+    "Arch" : "amd64",
+    "SystemLoadAverage" : 4.5,
+    "Name" : "Linux",
+    "ObjectName" : "java.lang:type=OperatingSystem"
+  }, {
+    "name" : "Hadoop:service=NameNode,name=FSNamesystem",
+    "modelerType" : "FSNamesystem",
+    "tag.Context" : "dfs",
+    "tag.EnabledEcPolicies" : "RS-6-3-1024k",
+    "tag.HAState" : "active",
+    "tag.TotalSyncTimes" : "1 4 ",
+    "tag.Hostname" : "master-1-1.emr-demo.cn-north-1.emr.example.com",
+    "MissingBlocks" : 0,
+    "MissingReplOneBlocks" : 0,
+    "ExpiredHeartbeats" : 0,
+    "TransactionsSinceLastCheckpoint" : 687565,
+    "TransactionsSinceLastLogRoll" : 1,
+    "LastWrittenTransactionId" : 311214760,
+    "LastCheckpointTime" : 1739160742308,
+    "CapacityTotal" : 150961081815040,
+    "CapacityTotalGB" : 140593.0,
+    "CapacityUsed" : 22712646926660,
+    "CapacityUsedGB" : 21153.0,
+    "CapacityRemaining" : 117289299339251,
+    "ProvidedCapacityTotal" : 0,
+    "CapacityRemainingGB" : 109234.0,
+    "CapacityUsedNonDFS" : 3269435784892,
+    "TotalLoad" : 252,
+    "SnapshottableDirectories" : 0,
+    "Snapshots" : 0,
+    "NumEncryptionZones" : 0,
+    "CurrentTokensCount" : 0,
+    "LockQueueLength" : 0,
+    "ReadLockLongHoldCount" : 0,
+    "WriteLockLongHoldCount" : 0,
+    "BlocksTotal" : 643338,
+    "NumFilesUnderConstruction" : 35,
+    "NumActiveClients" : 30,
+    "FilesTotal" : 808770,
+    "PendingReplicationBlocks" : 0,
+    "PendingReconstructionBlocks" : 0,
+    "UnderReplicatedBlocks" : 0,
+    "LowRedundancyBlocks" : 0,
+    "CorruptBlocks" : 0,
+    "ScheduledReplicationBlocks" : 0,
+    "PendingDeletionBlocks" : 0,
+    "LowRedundancyReplicatedBlocks" : 0,
+    "CorruptReplicatedBlocks" : 0,
+    "MissingReplicatedBlocks" : 0,
+    "MissingReplicationOneBlocks" : 0,
+    "HighestPriorityLowRedundancyReplicatedBlocks" : 0,
+    "HighestPriorityLowRedundancyECBlocks" : 0,
+    "BytesInFutureReplicatedBlocks" : 0,
+    "PendingDeletionReplicatedBlocks" : 0,
+    "TotalReplicatedBlocks" : 643338,
+    "LowRedundancyECBlockGroups" : 0,
+    "CorruptECBlockGroups" : 0,
+    "MissingECBlockGroups" : 0,
+    "BytesInFutureECBlockGroups" : 0,
+    "PendingDeletionECBlocks" : 0,
+    "TotalECBlockGroups" : 0,
+    "ExcessBlocks" : 0,
+    "NumTimedOutPendingReconstructions" : 0,
+    "PostponedMisreplicatedBlocks" : 0,
+    "PendingDataNodeMessageCount" : 0,
+    "MillisSinceLastLoadedEdits" : 0,
+    "BlockCapacity" : 16777216,
+    "NumLiveDataNodes" : 20,
+    "NumDeadDataNodes" : 0,
+    "NumDecomLiveDataNodes" : 0,
+    "NumDecomDeadDataNodes" : 0,
+    "NumInServiceLiveDataNodes" : 20,
+    "VolumeFailuresTotal" : 0,
+    "EstimatedCapacityLostTotal" : 0,
+    "NumDecommissioningDataNodes" : 0,
+    "StaleDataNodes" : 0,
+    "NumStaleStorages" : 0,
+    "TotalSyncCount" : 1,
+    "NumInMaintenanceLiveDataNodes" : 0,
+    "NumInMaintenanceDeadDataNodes" : 0,
+    "NumEnteringMaintenanceDataNodes" : 0
+  }, {
+    "name" : "java.lang:type=MemoryPool,name=Code Cache",
+    "modelerType" : "sun.management.MemoryPoolImpl",
+    "Valid" : true,
+    "PeakUsage" : {
+      "committed" : 51904512,
+      "init" : 2555904,
+      "max" : 251658240,
+      "used" : 51286464
+    },
+    "MemoryManagerNames" : [ "CodeCacheManager" ],
+    "UsageThreshold" : 0,
+    "UsageThresholdExceeded" : false,
+    "UsageThresholdCount" : 0,
+    "UsageThresholdSupported" : true,
+    "CollectionUsageThresholdSupported" : false,
+    "Usage" : {
+      "committed" : 51904512,
+      "init" : 2555904,
+      "max" : 251658240,
+      "used" : 51284608
+    },
+    "CollectionUsage" : null,
+    "Name" : "Code Cache",
+    "Type" : "NON_HEAP",
+    "ObjectName" : "java.lang:type=MemoryPool,name=Code Cache"
+  }, {
+    "name" : "java.nio:type=BufferPool,name=direct",
+    "modelerType" : "sun.management.ManagementFactoryHelper$1",
+    "Count" : 830,
+    "TotalCapacity" : 8447604,
+    "MemoryUsed" : 8447604,
+    "Name" : "direct",
+    "ObjectName" : "java.nio:type=BufferPool,name=direct"
+  }, {
+    "name" : "java.lang:type=Compilation",
+    "modelerType" : "sun.management.CompilationImpl",
+    "TotalCompilationTime" : 167953,
+    "CompilationTimeMonitoringSupported" : true,
+    "Name" : "HotSpot 64-Bit Tiered Compilers",
+    "ObjectName" : "java.lang:type=Compilation"
+  }, {
+    "name" : "Hadoop:service=NameNode,name=IPCLoggerChannel-10.0.3.7-8485",
+    "modelerType" : "IPCLoggerChannel-10.0.3.7-8485",
+    "tag.Context" : "dfs",
+    "tag.IsOutOfSync" : "false",
+    "tag.Hostname" : "master-1-1.emr-demo.cn-north-1.emr.example.com",
+    "QueuedEditsSize" : 0,
+    "CurrentLagTxns" : 0,
+    "LagTimeMillis" : 0
+  }, {
+    "name" : "java.lang:type=MemoryManager,name=CodeCacheManager",
+    "modelerType" : "sun.management.MemoryManagerImpl",
+    "Valid" : true,
+    "MemoryPoolNames" : [ "Code Cache" ],
+    "Name" : "CodeCacheManager",
+    "ObjectName" : "java.lang:type=MemoryManager,name=CodeCacheManager"
+  }, {
+    "name" : "java.util.logging:type=Logging",
+    "modelerType" : "sun.management.ManagementFactoryHelper$PlatformLoggingImpl",
+    "ObjectName" : "java.util.logging:type=Logging",
+    "LoggerNames" : [ "com.sun.jersey.server.impl.application.WebApplicationImpl", "jdk.event.security", "javax.management.notification", "javax.management.timer", "com.sun.jersey.spi.inject.Errors", "com.sun.jersey.core.spi.component.ProviderServices", "io.prometheus.jmx.shaded.io.prometheus.client.hotspot.BufferPoolsExports", "com.sun.jersey.spi.container.ContainerResponse", "javax.management.modelmbean", "com.sun.jersey.api.core.ResourceConfig", "com.sun.jersey.server.impl.application.ResourceMethodDispatcherFactory", "com.sun.xml.bind.v2.runtime.reflect.opt.AccessorInjector", "com.sun.jersey.server.impl.application.RootResourceUriRules", "com.sun.jersey.server.impl.model.method.dispatch.MultipartFormDispatchProvider", "com.sun.xml.bind.v2.runtime.reflect.opt.OptimizedAccessorFactory", "javax.management.mbeanserver", "com.sun.jersey.server.impl.wadl.WadlMethodFactory$WadlOptionsMethodDispatcher", "com.sun.jersey.server.wadl.generators.WadlGeneratorJAXBGrammarGenerator", "com.sun.jersey.spi.service.ServiceFinder", "com.sun.jersey.core.impl.provider.entity.EntityHolderReader", "io.prometheus.jmx.shaded.io.prometheus.client.hotspot.StandardExports", "com.sun.xml.bind.v2.runtime.ClassBeanInfoImpl", "com.sun.xml.bind.v2.ClassFactory", "com.sun.xml.bind.v2.bytecode.ClassTailor", "com.sun.jersey.server.impl.cdi.CDIComponentProviderFactoryInitializer", "global", "org.apache.hadoop.thirdparty.com.google.common.cache.CacheBuilder", "org.apache.hadoop.thirdparty.protobuf.Descriptors", "io.prometheus.jmx.OptionalValueExtractor", "com.sun.jersey.server.impl.resource.PerRequestFactory", "org.apache.hadoop.thirdparty.protobuf.UnsafeUtil", "com.sun.jersey.server.impl.managedbeans.ManagedBeanComponentProviderFactoryInitilizer", "com.sun.xml.bind.v2.ContextFactory", "org.apache.hadoop.thirdparty.com.google.common.util.concurrent.ImmediateFuture", "com.sun.net.httpserver", "com.sun.jersey.api.core.ScanningResourceConfig", "java.io.serialization", "javax.security.sasl", "javax.management.snmp", "javax.management", "com.sun.jersey.server.impl.container.filter.FilterFactory", "org.apache.hadoop.thirdparty.com.google.common.util.concurrent.UncaughtExceptionHandlers$Exiter", "javax.management.misc", "com.sun.jersey.api.wadl.config.WadlGeneratorLoader", "com.sun.jersey.server.impl.wadl.WadlFactory", "io.prometheus.jmx.JmxCollector", "com.sun.jersey.server.wadl.generators.AbstractWadlGeneratorGrammarGenerator", "javax.management.monitor", "javax.xml.bind", "com.sun.jersey.server.impl.wadl.WadlApplicationContextImpl", "javax.management.mlet", "io.prometheus.jmx.shaded.org.yaml.snakeyaml", "com.sun.xml.bind.v2.runtime.reflect.opt.Injector", "io.prometheus.jmx.JmxScraper", "org.apache.hadoop.thirdparty.com.google.common.util.concurrent.AbstractFuture", "com.sun.jersey.core.reflection.ReflectionHelper", "com.sun.jersey.server.impl.ejb.EJBComponentProviderFactoryInitilizer", "com.sun.jersey.server.impl.modelapi.annotation.IntrospectionModeller", "javax.management.relation", "com.sun.jersey.spi.container.servlet.WebComponent", "com.sun.jersey.server.impl.application.CloseableServiceFactory", "com.sun.jersey.core.impl.provider.xml.DocumentBuilderFactoryProvider", "org.apache.hadoop.thirdparty.com.google.common.cache.LocalCache", "javax.management.snmp.daemon", "org.apache.hadoop.thirdparty.protobuf.TextFormat", "com.sun.xml.bind.v2.runtime.reflect.opt.OptimizedTransducedAccessorFactory", "org.apache.hadoop.thirdparty.com.google.common.base.Platform", "com.sun.jersey.server.impl.resource.SingletonFactory", "sun.net.www.protocol.http.HttpURLConnection", "org.apache.hadoop.thirdparty.protobuf.CodedOutputStream", "com.sun.xml.bind.v2.runtime.JaxBeanInfo", "org.apache.hadoop.thirdparty.com.google.common.collect.Platform", "com.sun.xml.bind.v2.runtime.reflect.Accessor$FieldReflection", "com.sun.jersey.server.impl.wadl.WadlResource", "com.sun.jersey.spi.container.ContainerRequest", "com.sun.jersey.json.impl.provider.entity.JSONWithPaddingProvider", "com.sun.jersey.core.spi.component.ProviderFactory", "com.sun.jersey.api.core.PackagesResourceConfig", "com.sun.jersey.server.impl.monitoring.GlassFishMonitoringInitializer", "" ]
+  }, {
+    "name" : "java.lang:type=ClassLoading",
+    "modelerType" : "sun.management.ClassLoadingImpl",
+    "Verbose" : false,
+    "TotalLoadedClassCount" : 9903,
+    "LoadedClassCount" : 9862,
+    "UnloadedClassCount" : 41,
+    "ObjectName" : "java.lang:type=ClassLoading"
+  }, {
+    "name" : "java.lang:type=MemoryManager,name=Metaspace Manager",
+    "modelerType" : "sun.management.MemoryManagerImpl",
+    "Valid" : true,
+    "MemoryPoolNames" : [ "Metaspace", "Compressed Class Space" ],
+    "Name" : "Metaspace Manager",
+    "ObjectName" : "java.lang:type=MemoryManager,name=Metaspace Manager"
+  }, {
+    "name" : "Hadoop:service=NameNode,name=ECBlockGroupsState",
+    "modelerType" : "org.apache.hadoop.hdfs.server.namenode.FSNamesystem",
+    "LowRedundancyECBlockGroups" : 0,
+    "CorruptECBlockGroups" : 0,
+    "MissingECBlockGroups" : 0,
+    "BytesInFutureECBlockGroups" : 0,
+    "PendingDeletionECBlocks" : 0,
+    "TotalECBlockGroups" : 0,
+    "EnabledEcPolicies" : "RS-6-3-1024k"
+  }, {
+    "name" : "Hadoop:service=NameNode,name=RpcDetailedActivityForPort8020",
+    "modelerType" : "RpcDetailedActivityForPort8020",
+    "tag.port" : "8020",
+    "tag.Context" : "rpcdetailed",
+    "tag.Hostname" : "master-1-1.emr-demo.cn-north-1.emr.example.com",
+    "GetBlockLocationsNumOps" : 41003220,
+    "GetBlockLocationsAvgTime" : 0.0016891891891891893,
+    "SendHeartbeatNumOps" : 11430846,
+    "SendHeartbeatAvgTime" : 0.0,
+    "RegisterDatanodeNumOps" : 20,
+    "RegisterDatanodeAvgTime" : 18.65,
+    "ListCachePoolsNumOps" : 28578,
+    "ListCachePoolsAvgTime" : 0.0,
+    "FileNotFoundExceptionNumOps" : 22065,
+    "FileNotFoundExceptionAvgTime" : 0.0,
+    "SetAclNumOps" : 57,
+    "SetAclAvgTime" : 0.0,
+    "DeleteNumOps" : 2686087,
+    "DeleteAvgTime" : 0.0898876404494382,
+    "GetServerDefaultsNumOps" : 29239699,
+    "GetServerDefaultsAvgTime" : 0.0,
+    "VersionRequestNumOps" : 20,
+    "VersionRequestAvgTime" : 4.6,
+    "FsyncNumOps" : 115112,
+    "FsyncAvgTime" : 0.0,
+    "TransitionToActiveNumOps" : 1,
+    "TransitionToActiveAvgTime" : 1603.0,
+    "BlockReportNumOps" : 1608,
+    "BlockReportAvgTime" : 39.0,
+    "AddBlockNumOps" : 12525981,
+    "AddBlockAvgTime" : 0.0,
+    "ListEncryptionZonesNumOps" : 953,
+    "ListEncryptionZonesAvgTime" : 0.0,
+    "CreateNumOps" : 12908321,
+    "CreateAvgTime" : 0.0,
+    "SetPermissionNumOps" : 1962737,
+    "SetPermissionAvgTime" : 0.0,
+    "BlockReceivedAndDeletedNumOps" : 29434404,
+    "BlockReceivedAndDeletedAvgTime" : 0.0,
+    "UpdateBlockForPipelineNumOps" : 570,
+    "UpdateBlockForPipelineAvgTime" : 0.0,
+    "GetServiceStatusNumOps" : 2056194,
+    "GetServiceStatusAvgTime" : 0.0,
+    "SetErasureCodingPolicyNumOps" : 87012,
+    "SetErasureCodingPolicyAvgTime" : 0.0,
+    "RollEditLogNumOps" : 14279,
+    "RollEditLogAvgTime" : 30.0,
+    "GetEZForPathNumOps" : 1245,
+    "GetEZForPathAvgTime" : 0.0,
+    "GetAclStatusNumOps" : 574,
+    "GetAclStatusAvgTime" : 0.0,
+    "GetContentSummaryNumOps" : 71162,
+    "GetContentSummaryAvgTime" : 0.0,
+    "SetSafeModeNumOps" : 70,
+    "SetSafeModeAvgTime" : 0.0,
+    "GetListingNumOps" : 8888170,
+    "GetListingAvgTime" : 0.0,
+    "SetReplicationNumOps" : 487449,
+    "SetReplicationAvgTime" : 0.0,
+    "CheckAccessNumOps" : 272,
+    "CheckAccessAvgTime" : 0.0,
+    "MonitorHealthNumOps" : 1713902,
+    "MonitorHealthAvgTime" : 0.0,
+    "Rename2NumOps" : 231393,
+    "Rename2AvgTime" : 0.0,
+    "StandbyExceptionNumOps" : 346,
+    "StandbyExceptionAvgTime" : 15.294797687861271,
+    "RenewLeaseNumOps" : 9075342,
+    "RenewLeaseAvgTime" : 0.0,
+    "CommitBlockSynchronizationNumOps" : 393,
+    "CommitBlockSynchronizationAvgTime" : 0.0,
+    "RenameNumOps" : 8866024,
+    "RenameAvgTime" : 0.0,
+    "MkdirsNumOps" : 808214,
+    "MkdirsAvgTime" : 0.0,
+    "RecoverLeaseNumOps" : 943,
+    "RecoverLeaseAvgTime" : 0.0,
+    "(external)NumOps" : 187,
+    "(external)AvgTime" : 0.0,
+    "SetTimesNumOps" : 26884,
+    "SetTimesAvgTime" : 0.0,
+    "UpdatePipelineNumOps" : 1,
+    "UpdatePipelineAvgTime" : 0.0,
+    "CompleteNumOps" : 12907557,
+    "CompleteAvgTime" : 0.0,
+    "GetFileInfoNumOps" : 67150283,
+    "GetFileInfoAvgTime" : 0.0,
+    "RetriableExceptionNumOps" : 8373,
+    "RetriableExceptionAvgTime" : 0.0
+  }, {
+    "name" : "Hadoop:service=NameNode,name=MetricsSystem,sub=Stats",
+    "modelerType" : "MetricsSystem,sub=Stats",
+    "tag.Context" : "metricssystem",
+    "tag.Hostname" : "master-1-1.emr-demo.cn-north-1.emr.example.com",
+    "NumActiveSources" : 12,
+    "NumAllSources" : 12,
+    "NumActiveSinks" : 0,
+    "NumAllSinks" : 0,
+    "DroppedPubAll" : 0,
+    "PublishNumOps" : 0,
+    "PublishAvgTime" : 0.0,
+    "SnapshotNumOps" : 0,
+    "SnapshotAvgTime" : 0.0
+  }, {
+    "name" : "Hadoop:service=NameNode,name=MetricsSystem,sub=Control",
+    "modelerType" : "org.apache.hadoop.metrics2.impl.MetricsSystemImpl"
+  }, {
+    "name" : "java.lang:type=MemoryPool,name=Metaspace",
+    "modelerType" : "sun.management.MemoryPoolImpl",
+    "Valid" : true,
+    "PeakUsage" : {
+      "committed" : 71098368,
+      "init" : 0,
+      "max" : -1,
+      "used" : 69260792
+    },
+    "MemoryManagerNames" : [ "Metaspace Manager" ],
+    "UsageThreshold" : 0,
+    "UsageThresholdExceeded" : false,
+    "UsageThresholdCount" : 0,
+    "UsageThresholdSupported" : true,
+    "CollectionUsageThresholdSupported" : false,
+    "Usage" : {
+      "committed" : 71098368,
+      "init" : 0,
+      "max" : -1,
+      "used" : 69260792
+    },
+    "CollectionUsage" : null,
+    "Name" : "Metaspace",
+    "Type" : "NON_HEAP",
+    "ObjectName" : "java.lang:type=MemoryPool,name=Metaspace"
+  }, {
+    "name" : "Hadoop:service=NameNode,name=NameNodeActivity",
+    "modelerType" : "NameNodeActivity",
+    "tag.ProcessName" : "NameNode",
+    "tag.SessionId" : null,
+    "tag.Context" : "dfs",
+    "tag.Hostname" : "master-1-1.emr-demo.cn-north-1.emr.example.com",
+    "AddBlockOps" : 12525981,
+    "AllowSnapshotOps" : 0,
+    "BlockOpsBatched" : 3878075,
+    "BlockOpsQueued" : 2,
+    "BlockReceivedAndDeletedOps" : 29434404,
+    "CacheReportNumOps" : 0,
+    "CacheReportAvgTime" : 0.0,
+    "CreateFileOps" : 12908321,
+    "CreateSnapshotOps" : 0,
+    "CreateSymlinkOps" : 0,
+    "DeleteBlocksQueued" : 87,
+    "DeleteFileOps" : 2260580,
+    "DeleteSnapshotOps" : 0,
+    "DisallowSnapshotOps" : 0,
+    "EditLogFetchTimeNumOps" : 3,
+    "EditLogFetchTimeAvgTime" : 4.333333333333333,
+    "EditLogTailIntervalNumOps" : 3,
+    "EditLogTailIntervalAvgTime" : 532.3333333333334,
+    "EditLogTailTimeNumOps" : 3,
+    "EditLogTailTimeAvgTime" : 161.0,
+    "FileInfoOps" : 67150433,
+    "FilesAppended" : 0,
+    "FilesCreated" : 19126324,
+    "FilesDeleted" : 19102613,
+    "FilesInGetListingOps" : 445142751,
+    "FilesRenamed" : 9097035,
+    "FilesTruncated" : 0,
+    "FsImageLoadTime" : 6625,
+    "GenerateEDEKTimeNumOps" : 0,
+    "GenerateEDEKTimeAvgTime" : 0.0,
+    "GetAdditionalDatanodeOps" : 0,
+    "GetAliasMapNumOps" : 0,
+    "GetAliasMapAvgTime" : 0.0,
+    "GetBlockLocations" : 41011805,
+    "GetEditNumOps" : 0,
+    "GetEditAvgTime" : 0.0,
+    "GetImageNumOps" : 0,
+    "GetImageAvgTime" : 0.0,
+    "GetLinkTargetOps" : 0,
+    "GetListingOps" : 8849705,
+    "ListSnapshottableDirOps" : 0,
+    "NumEditLogLoadedNumOps" : 3,
+    "NumEditLogLoadedAvgCount" : 29023.666666666668,
+    "NumTimesReReplicationNotScheduled" : 18,
+    "PendingDeleteBlocksCount" : 0,
+    "PendingEditsCount" : 0,
+    "PutImageNumOps" : 110,
+    "PutImageAvgTime" : 431.0,
+    "RenameSnapshotOps" : 0,
+    "ResourceCheckTimeNumOps" : 2056830,
+    "ResourceCheckTimeAvgTime" : 0.05714285714285714,
+    "SafeModeTime" : 36361,
+    "SnapshotDiffReportOps" : 0,
+    "StorageBlockReportNumOps" : 3216,
+    "StorageBlockReportAvgTime" : 19.0,
+    "SuccessfulReReplications" : 647500,
+    "SyncsNumOps" : 60138934,
+    "SyncsAvgTime" : 4.666666666666667,
+    "TimeoutReReplications" : 0,
+    "TransactionsNumOps" : 83659192,
+    "TransactionsAvgTime" : 0.6,
+    "TransactionsBatchedInSync" : 251075826,
+    "WarmUpEDEKTimeNumOps" : 0,
+    "WarmUpEDEKTimeAvgTime" : 0.0,
+    "TotalFileOps" : 153803860
+  }, {
+    "name" : "Hadoop:service=NameNode,name=IPCLoggerChannel-10.0.3.5-8485",
+    "modelerType" : "IPCLoggerChannel-10.0.3.5-8485",
+    "tag.Context" : "dfs",
+    "tag.IsOutOfSync" : "false",
+    "tag.Hostname" : "master-1-1.emr-demo.cn-north-1.emr.example.com",
+    "QueuedEditsSize" : 0,
+    "CurrentLagTxns" : 0,
+    "LagTimeMillis" : 0
+  }, {
+    "name" : "java.lang:type=MemoryPool,name=Par Eden Space",
+    "modelerType" : "sun.management.MemoryPoolImpl",
+    "Valid" : true,
+    "PeakUsage" : {
+      "committed" : 1718091776,
+      "init" : 1718091776,
+      "max" : 1718091776,
+      "used" : 1718091776
+    },
+    "MemoryManagerNames" : [ "ConcurrentMarkSweep", "ParNew" ],
+    "UsageThresholdSupported" : false,
+    "CollectionUsageThreshold" : 0,
+    "CollectionUsageThresholdExceeded" : false,
+    "CollectionUsageThresholdCount" : 0,
+    "CollectionUsageThresholdSupported" : true,
+    "Usage" : {
+      "committed" : 1718091776,
+      "init" : 1718091776,
+      "max" : 1718091776,
+      "used" : 1339916136
+    },
+    "CollectionUsage" : {
+      "committed" : 1718091776,
+      "init" : 1718091776,
+      "max" : 1718091776,
+      "used" : 0
+    },
+    "Name" : "Par Eden Space",
+    "Type" : "HEAP",
+    "ObjectName" : "java.lang:type=MemoryPool,name=Par Eden Space"
+  }, {
+    "name" : "java.lang:type=GarbageCollector,name=ParNew",
+    "modelerType" : "sun.management.GarbageCollectorImpl",
+    "LastGcInfo" : {
+      "GcThreadCount" : 11,
+      "duration" : 7,
+      "endTime" : 1714364342,
+      "id" : 4039,
+      "memoryUsageAfterGc" : [ {
+        "key" : "Par Survivor Space",
+        "value" : {
+          "committed" : 214695936,
+          "init" : 214695936,
+          "max" : 214695936,
+          "used" : 6150808
+        }
+      }, {
+        "key" : "Compressed Class Space",
+        "value" : {
+          "committed" : 7688192,
+          "init" : 0,
+          "max" : 1073741824,
+          "used" : 7230896
+        }
+      }, {
+        "key" : "Metaspace",
+        "value" : {
+          "committed" : 71098368,
+          "init" : 0,
+          "max" : -1,
+          "used" : 69246920
+        }
+      }, {
+        "key" : "Code Cache",
+        "value" : {
+          "committed" : 51511296,
+          "init" : 2555904,
+          "max" : 251658240,
+          "used" : 50990336
+        }
+      }, {
+        "key" : "Par Eden Space",
+        "value" : {
+          "committed" : 1718091776,
+          "init" : 1718091776,
+          "max" : 1718091776,
+          "used" : 0
+        }
+      }, {
+        "key" : "CMS Old Gen",
+        "value" : {
+          "committed" : 6442450944,
+          "init" : 6442450944,
+          "max" : 6442450944,
+          "used" : 618005896
+        }
+      } ],
+      "memoryUsageBeforeGc" : [ {
+        "key" : "Par Survivor Space",
+        "value" : {
+          "committed" : 214695936,
+          "init" : 214695936,
+          "max" : 214695936,
+          "used" : 5668328
+        }
+      }, {
+        "key" : "Compressed Class Space",
+        "value" : {
+          "committed" : 7688192,
+          "init" : 0,
+          "max" : 1073741824,
+          "used" : 7230896
+        }
+      }, {
+        "key" : "Metaspace",
+        "value" : {
+          "committed" : 71098368,
+          "init" : 0,
+          "max" : -1,
+          "used" : 69246920
+        }
+      }, {
+        "key" : "Code Cache",
+        "value" : {
+          "committed" : 51511296,
+          "init" : 2555904,
+          "max" : 251658240,
+          "used" : 50990336
+        }
+      }, {
+        "key" : "Par Eden Space",
+        "value" : {
+          "committed" : 1718091776,
+          "init" : 1718091776,
+          "max" : 1718091776,
+          "used" : 1718091776
+        }
+      }, {
+        "key" : "CMS Old Gen",
+        "value" : {
+          "committed" : 6442450944,
+          "init" : 6442450944,
+          "max" : 6442450944,
+          "used" : 617961160
+        }
+      } ],
+      "startTime" : 1714364335
+    },
+    "CollectionCount" : 4039,
+    "CollectionTime" : 56300,
+    "Valid" : true,
+    "MemoryPoolNames" : [ "Par Eden Space", "Par Survivor Space" ],
+    "Name" : "ParNew",
+    "ObjectName" : "java.lang:type=GarbageCollector,name=ParNew"
+  }, {
+    "name" : "Hadoop:service=NameNode,name=NNTopUserOpCounts",
+    "modelerType" : "NNTopUserOpCounts",
+    "tag.Context" : "dfs",
+    "tag.Hostname" : "master-1-1.emr-demo.cn-north-1.emr.example.com",
+    "tag.Context.1" : "dfs",
+    "tag.Hostname.1" : "master-1-1.emr-demo.cn-north-1.emr.example.com",
+    "tag.Context.2" : "dfs",
+    "tag.Hostname.2" : "master-1-1.emr-demo.cn-north-1.emr.example.com"
+  }, {
+    "name" : "java.lang:type=GarbageCollector,name=ConcurrentMarkSweep",
+    "modelerType" : "sun.management.GarbageCollectorImpl",
+    "LastGcInfo" : {
+      "GcThreadCount" : 11,
+      "duration" : 6933,
+      "endTime" : 1280563687,
+      "id" : 3,
+      "memoryUsageAfterGc" : [ {
+        "key" : "Par Survivor Space",
+        "value" : {
+          "committed" : 214695936,
+          "init" : 214695936,
+          "max" : 214695936,
+          "used" : 5768976
+        }
+      }, {
+        "key" : "Compressed Class Space",
+        "value" : {
+          "committed" : 7557120,
+          "init" : 0,
+          "max" : 1073741824,
+          "used" : 7215352
+        }
+      }, {
+        "key" : "Metaspace",
+        "value" : {
+          "committed" : 70180864,
+          "init" : 0,
+          "max" : -1,
+          "used" : 68554064
+        }
+      }, {
+        "key" : "Code Cache",
+        "value" : {
+          "committed" : 49283072,
+          "init" : 2555904,
+          "max" : 251658240,
+          "used" : 48779072
+        }
+      }, {
+        "key" : "Par Eden Space",
+        "value" : {
+          "committed" : 1718091776,
+          "init" : 1718091776,
+          "max" : 1718091776,
+          "used" : 173401376
+        }
+      }, {
+        "key" : "CMS Old Gen",
+        "value" : {
+          "committed" : 6442450944,
+          "init" : 6442450944,
+          "max" : 6442450944,
+          "used" : 360951256
+        }
+      } ],
+      "memoryUsageBeforeGc" : [ {
+        "key" : "Par Survivor Space",
+        "value" : {
+          "committed" : 214695936,
+          "init" : 214695936,
+          "max" : 214695936,
+          "used" : 5768976
+        }
+      }, {
+        "key" : "Compressed Class Space",
+        "value" : {
+          "committed" : 7557120,
+          "init" : 0,
+          "max" : 1073741824,
+          "used" : 7215352
+        }
+      }, {
+        "key" : "Metaspace",
+        "value" : {
+          "committed" : 70180864,
+          "init" : 0,
+          "max" : -1,
+          "used" : 68554064
+        }
+      }, {
+        "key" : "Code Cache",
+        "value" : {
+          "committed" : 49283072,
+          "init" : 2555904,
+          "max" : 251658240,
+          "used" : 48779072
+        }
+      }, {
+        "key" : "Par Eden Space",
+        "value" : {
+          "committed" : 1718091776,
+          "init" : 1718091776,
+          "max" : 1718091776,
+          "used" : 3295744
+        }
+      }, {
+        "key" : "CMS Old Gen",
+        "value" : {
+          "committed" : 6442450944,
+          "init" : 6442450944,
+          "max" : 6442450944,
+          "used" : 4509968344
+        }
+      } ],
+      "startTime" : 1280556754
+    },
+    "CollectionCount" : 3,
+    "CollectionTime" : 289,
+    "Valid" : true,
+    "MemoryPoolNames" : [ "Par Eden Space", "Par Survivor Space", "CMS Old Gen" ],
+    "Name" : "ConcurrentMarkSweep",
+    "ObjectName" : "java.lang:type=GarbageCollector,name=ConcurrentMarkSweep"
+  }, {
+    "name" : "Hadoop:service=NameNode,name=NameNodeStatus",
+    "modelerType" : "org.apache.hadoop.hdfs.server.namenode.NameNode",
+    "NNRole" : "NameNode",
+    "HostAndPort" : "master-1-1.emr-demo.cn-north-1.emr.example.com:8020",
+    "SecurityEnabled" : false,
+    "LastHATransitionTime" : 1737458301676,
+    "BytesWithFutureGenerationStamps" : 0,
+    "SlowPeersReport" : null,
+    "SlowDisksReport" : null,
+    "State" : "active"
+  }, {
+    "name" : "Hadoop:service=NameNode,name=NameNodeInfo",
+    "modelerType" : "org.apache.hadoop.hdfs.server.namenode.FSNamesystem",
+    "Total" : 150961081815040,
+    "Version" : "3.3.4-ve-1, ra9b0f58db8646bc02f9c9be326ed9708286fce0b",
+    "Used" : 22712646926660,
+    "BlockPoolId" : "BP-484552177-10.0.3.3-1730102106943",
+    "ClusterId" : "emr-demo",
+    "UpgradeFinalized" : true,
+    "HighestPriorityLowRedundancyReplicatedBlocks" : 0,
+    "HighestPriorityLowRedundancyECBlocks" : 0,
+    "Free" : 117289179161654,
+    "ProvidedCapacity" : 0,
+    "Safemode" : "",
+    "NonDfsUsedSpace" : 3269585030844,
+    "PercentUsed" : 15.045364,
+    "BlockPoolUsedSpace" : 22712646926660,
+    "PercentBlockPoolUsed" : 15.045364,
+    "PercentRemaining" : 77.69498,
+    "CacheCapacity" : 0,
+    "CacheUsed" : 0,
+    "TotalBlocks" : 643338,
+    "NumberOfMissingBlocks" : 0,
+    "NumberOfMissingBlocksWithReplicationFactorOne" : 0,
+    "LiveNodes" : "{\"core-1-11.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.27:50075\",\"infoSecureAddr\":\"10.0.3.27:0\",\"xferaddr\":\"10.0.3.27:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":451965333300,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":22803973324,\"capacity\":7548054090752,\"numBlocks\":68790,\"version\":\"3.3.4-ve-1\",\"used\":451965333300,\"remaining\":6688699302400,\"blockScheduled\":7,\"blockPoolUsed\":451965333300,\"blockPoolUsedPercent\":5.9878387,\"volfails\":0,\"lastBlockReport\":53},\"core-1-3.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.12:50075\",\"infoSecureAddr\":\"10.0.3.12:0\",\"xferaddr\":\"10.0.3.12:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":2265228994244,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":356068695356,\"capacity\":7548054090752,\"numBlocks\":90277,\"version\":\"3.3.4-ve-1\",\"used\":2265228994244,\"remaining\":4542505791285,\"blockScheduled\":1,\"blockPoolUsed\":2265228994244,\"blockPoolUsedPercent\":30.010767,\"volfails\":0,\"lastBlockReport\":26},\"core-1-13.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.34:50075\",\"infoSecureAddr\":\"10.0.3.34:0\",\"xferaddr\":\"10.0.3.34:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":461936373293,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":38949193171,\"capacity\":7548054090752,\"numBlocks\":50235,\"version\":\"3.3.4-ve-1\",\"used\":461936373293,\"remaining\":6662655627934,\"blockScheduled\":5,\"blockPoolUsed\":461936373293,\"blockPoolUsedPercent\":6.1199393,\"volfails\":0,\"lastBlockReport\":263},\"core-1-5.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.13:50075\",\"infoSecureAddr\":\"10.0.3.13:0\",\"xferaddr\":\"10.0.3.13:50010\",\"location\":\"/default-rack\",\"lastContact\":1,\"usedSpace\":1908050298318,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":394536713778,\"capacity\":7548054090752,\"numBlocks\":88555,\"version\":\"3.3.4-ve-1\",\"used\":1908050298318,\"remaining\":4861033907290,\"blockScheduled\":8,\"blockPoolUsed\":1908050298318,\"blockPoolUsedPercent\":25.278704,\"volfails\":0,\"lastBlockReport\":102},\"core-1-8.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.29:50075\",\"infoSecureAddr\":\"10.0.3.29:0\",\"xferaddr\":\"10.0.3.29:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":473514087564,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":44716334964,\"capacity\":7548054090752,\"numBlocks\":69907,\"version\":\"3.3.4-ve-1\",\"used\":473514087564,\"remaining\":6645065068596,\"blockScheduled\":8,\"blockPoolUsed\":473514087564,\"blockPoolUsedPercent\":6.273326,\"volfails\":0,\"lastBlockReport\":229},\"core-1-1.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.2:50075\",\"infoSecureAddr\":\"10.0.3.2:0\",\"xferaddr\":\"10.0.3.2:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":2217445368194,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":335348908670,\"capacity\":7548054090752,\"numBlocks\":89135,\"version\":\"3.3.4-ve-1\",\"used\":2217445368194,\"remaining\":4610743594583,\"blockScheduled\":11,\"blockPoolUsed\":2217445368194,\"blockPoolUsedPercent\":29.37771,\"volfails\":0,\"lastBlockReport\":240},\"core-1-16.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.35:50075\",\"infoSecureAddr\":\"10.0.3.35:0\",\"xferaddr\":\"10.0.3.35:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":415902308588,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":21793577748,\"capacity\":7548054090752,\"numBlocks\":49517,\"version\":\"3.3.4-ve-1\",\"used\":415902308588,\"remaining\":6726108503042,\"blockScheduled\":3,\"blockPoolUsed\":415902308588,\"blockPoolUsedPercent\":5.51006,\"volfails\":0,\"lastBlockReport\":100},\"core-1-19.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.38:50075\",\"infoSecureAddr\":\"10.0.3.38:0\",\"xferaddr\":\"10.0.3.38:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":402336105441,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":39575023647,\"capacity\":7548054090752,\"numBlocks\":49123,\"version\":\"3.3.4-ve-1\",\"used\":402336105441,\"remaining\":6721763676667,\"blockScheduled\":9,\"blockPoolUsed\":402336105441,\"blockPoolUsedPercent\":5.330329,\"volfails\":0,\"lastBlockReport\":256},\"core-1-4.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.14:50075\",\"infoSecureAddr\":\"10.0.3.14:0\",\"xferaddr\":\"10.0.3.14:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":2503578770129,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":548344129839,\"capacity\":7548054090752,\"numBlocks\":94724,\"version\":\"3.3.4-ve-1\",\"used\":2503578770129,\"remaining\":4111631512721,\"blockScheduled\":5,\"blockPoolUsed\":2503578770129,\"blockPoolUsedPercent\":33.16853,\"volfails\":0,\"lastBlockReport\":198},\"core-1-15.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.32:50075\",\"infoSecureAddr\":\"10.0.3.32:0\",\"xferaddr\":\"10.0.3.32:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":413708536146,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":38360591022,\"capacity\":7548054090752,\"numBlocks\":49692,\"version\":\"3.3.4-ve-1\",\"used\":413708536146,\"remaining\":6711366939148,\"blockScheduled\":7,\"blockPoolUsed\":413708536146,\"blockPoolUsedPercent\":5.4809957,\"volfails\":0,\"lastBlockReport\":208},\"core-1-7.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.19:50075\",\"infoSecureAddr\":\"10.0.3.19:0\",\"xferaddr\":\"10.0.3.19:50010\",\"location\":\"/default-rack\",\"lastContact\":2,\"usedSpace\":2060744475402,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":455347761398,\"capacity\":7548054090752,\"numBlocks\":88772,\"version\":\"3.3.4-ve-1\",\"used\":2060744475402,\"remaining\":4647502899093,\"blockScheduled\":7,\"blockPoolUsed\":2060744475402,\"blockPoolUsedPercent\":27.301666,\"volfails\":0,\"lastBlockReport\":217},\"core-1-12.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.31:50075\",\"infoSecureAddr\":\"10.0.3.31:0\",\"xferaddr\":\"10.0.3.31:50010\",\"location\":\"/default-rack\",\"lastContact\":1,\"usedSpace\":423096101724,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":22726117540,\"capacity\":7548054090752,\"numBlocks\":50233,\"version\":\"3.3.4-ve-1\",\"used\":423096101724,\"remaining\":6717644281396,\"blockScheduled\":4,\"blockPoolUsed\":423096101724,\"blockPoolUsedPercent\":5.605366,\"volfails\":0,\"lastBlockReport\":216},\"core-1-18.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.39:50075\",\"infoSecureAddr\":\"10.0.3.39:0\",\"xferaddr\":\"10.0.3.39:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":1318834495680,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":25713771328,\"capacity\":7548054090752,\"numBlocks\":56480,\"version\":\"3.3.4-ve-1\",\"used\":1318834495680,\"remaining\":5819022148030,\"blockScheduled\":7,\"blockPoolUsed\":1318834495680,\"blockPoolUsedPercent\":17.47251,\"volfails\":0,\"lastBlockReport\":270},\"core-1-20.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.36:50075\",\"infoSecureAddr\":\"10.0.3.36:0\",\"xferaddr\":\"10.0.3.36:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":420829145127,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":20988857305,\"capacity\":7548054090752,\"numBlocks\":48911,\"version\":\"3.3.4-ve-1\",\"used\":420829145127,\"remaining\":6721855472355,\"blockScheduled\":5,\"blockPoolUsed\":420829145127,\"blockPoolUsedPercent\":5.5753326,\"volfails\":0,\"lastBlockReport\":278},\"core-1-10.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.28:50075\",\"infoSecureAddr\":\"10.0.3.28:0\",\"xferaddr\":\"10.0.3.28:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":435742725652,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":24445816300,\"capacity\":7548054090752,\"numBlocks\":69494,\"version\":\"3.3.4-ve-1\",\"used\":435742725652,\"remaining\":6703532744511,\"blockScheduled\":3,\"blockPoolUsed\":435742725652,\"blockPoolUsedPercent\":5.7729144,\"volfails\":0,\"lastBlockReport\":296},\"core-1-9.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.26:50075\",\"infoSecureAddr\":\"10.0.3.26:0\",\"xferaddr\":\"10.0.3.26:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":1345900575580,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":28923680932,\"capacity\":7548054090752,\"numBlocks\":75594,\"version\":\"3.3.4-ve-1\",\"used\":1345900575580,\"remaining\":5788580836436,\"blockScheduled\":10,\"blockPoolUsed\":1345900575580,\"blockPoolUsedPercent\":17.83109,\"volfails\":0,\"lastBlockReport\":317},\"core-1-17.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.37:50075\",\"infoSecureAddr\":\"10.0.3.37:0\",\"xferaddr\":\"10.0.3.37:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":417248253191,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":55746350841,\"capacity\":7548054090752,\"numBlocks\":49328,\"version\":\"3.3.4-ve-1\",\"used\":417248253191,\"remaining\":6690697291292,\"blockScheduled\":5,\"blockPoolUsed\":417248253191,\"blockPoolUsedPercent\":5.527891,\"volfails\":0,\"lastBlockReport\":130},\"core-1-2.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.6:50075\",\"infoSecureAddr\":\"10.0.3.6:0\",\"xferaddr\":\"10.0.3.6:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":2146898737180,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":281598720996,\"capacity\":7548054090752,\"numBlocks\":86513,\"version\":\"3.3.4-ve-1\",\"used\":2146898737180,\"remaining\":4734931926482,\"blockScheduled\":9,\"blockPoolUsed\":2146898737180,\"blockPoolUsedPercent\":28.443073,\"volfails\":0,\"lastBlockReport\":0},\"core-1-6.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.11:50075\",\"infoSecureAddr\":\"10.0.3.11:0\",\"xferaddr\":\"10.0.3.11:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":2218198565024,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":494168146784,\"capacity\":7548054090752,\"numBlocks\":91831,\"version\":\"3.3.4-ve-1\",\"used\":2218198565024,\"remaining\":4451083673407,\"blockScheduled\":7,\"blockPoolUsed\":2218198565024,\"blockPoolUsedPercent\":29.387688,\"volfails\":0,\"lastBlockReport\":25},\"core-1-14.emr-demo.cn-north-1.emr.example.com:50010\":{\"infoAddr\":\"10.0.3.33:50075\",\"infoSecureAddr\":\"10.0.3.33:0\",\"xferaddr\":\"10.0.3.33:50010\",\"location\":\"/default-rack\",\"lastContact\":0,\"usedSpace\":411487676883,\"adminState\":\"In Service\",\"nonDfsUsedSpace\":19428665901,\"capacity\":7548054090752,\"numBlocks\":48920,\"version\":\"3.3.4-ve-1\",\"used\":411487676883,\"remaining\":6732753964986,\"blockScheduled\":2,\"blockPoolUsed\":411487676883,\"blockPoolUsedPercent\":5.4515724,\"volfails\":0,\"lastBlockReport\":119}}",
+    "DeadNodes" : "{}",
+    "DecomNodes" : "{}",
+    "EnteringMaintenanceNodes" : "{}",
+    "NameDirStatuses" : "{\"active\":{\"/data01/hadoop/hdfs/namenode\":\"IMAGE_AND_EDITS\"},\"failed\":{}}",
+    "NodeUsage" : "{\"nodeUsage\":{\"min\":\"5.33%\",\"median\":\"6.27%\",\"max\":\"33.17%\",\"stdDev\":\"10.90%\"}}",
+    "NameJournalStatus" : "[{\"manager\":\"QJM to [10.0.3.3:8485, 10.0.3.7:8485, 10.0.3.5:8485]\",\"stream\":\"Writing segment beginning at txid 311214760. \\n10.0.3.3:8485 (Written txid 311214760), 10.0.3.7:8485 (Written txid 311214760), 10.0.3.5:8485 (Written txid 311214760)\",\"disabled\":\"false\",\"required\":\"true\"},{\"manager\":\"FileJournalManager(root=/data01/hadoop/hdfs/namenode)\",\"stream\":\"EditLogFileOutputStream(/data01/hadoop/hdfs/namenode/current/edits_inprogress_0000000000311214760)\",\"disabled\":\"false\",\"required\":\"false\"}]",
+    "JournalTransactionInfo" : "{\"MostRecentCheckpointTxId\":\"310527195\",\"LastAppliedOrWrittenTxId\":\"311214760\"}",
+    "NNStartedTimeInMillis" : 1737458291471,
+    "CompileInfo" : "2024-04-16T10:18Z by root from emr-hadoop-3.3.4-pure",
+    "CorruptFiles" : "[]",
+    "CorruptFilesCount" : 0,
+    "NumberOfSnapshottableDirs" : 0,
+    "DistinctVersionCount" : 1,
+    "DistinctVersions" : [ {
+      "key" : "3.3.4-ve-1",
+      "value" : 20
+    } ],
+    "SoftwareVersion" : "3.3.4-ve-1",
+    "NameDirSize" : "{\"/data01/hadoop/hdfs/namenode\":595912304}",
+    "RollingUpgradeStatus" : null,
+    "VerifyECWithTopologyResult" : "{\"isSupported\":\"false\",\"resultMessage\":\"3 racks are required for the erasure coding policies: RS-6-3-1024k. The number of racks is only 1.\"}",
+    "Threads" : 870
+  }, {
+    "name" : "Hadoop:service=NameNode,name=SnapshotInfo",
+    "modelerType" : "org.apache.hadoop.hdfs.server.namenode.snapshot.SnapshotManager",
+    "SnapshottableDirectories" : [ ],
+    "Snapshots" : [ ]
+  }, {
+    "name" : "Hadoop:service=NameNode,name=BlockStats",
+    "modelerType" : "org.apache.hadoop.hdfs.server.blockmanagement.BlockManager",
+    "StorageTypeStats" : [ {
+      "key" : "DISK",
+      "value" : {
+        "blockPoolUsed" : 22712646926660,
+        "capacityNonDfsUsed" : 3269585030844,
+        "capacityRemaining" : 117289179161654,
+        "capacityTotal" : 150961081815040,
+        "capacityUsed" : 22712646926660,
+        "nodesInService" : 20,
+        "nodesInServiceXceiverCount" : 252
+      }
+    } ]
+  }, {
+    "name" : "java.lang:type=MemoryPool,name=Compressed Class Space",
+    "modelerType" : "sun.management.MemoryPoolImpl",
+    "Valid" : true,
+    "PeakUsage" : {
+      "committed" : 7688192,
+      "init" : 0,
+      "max" : 1073741824,
+      "used" : 7231560
+    },
+    "MemoryManagerNames" : [ "Metaspace Manager" ],
+    "UsageThreshold" : 0,
+    "UsageThresholdExceeded" : false,
+    "UsageThresholdCount" : 0,
+    "UsageThresholdSupported" : true,
+    "CollectionUsageThresholdSupported" : false,
+    "Usage" : {
+      "committed" : 7688192,
+      "init" : 0,
+      "max" : 1073741824,
+      "used" : 7231560
+    },
+    "CollectionUsage" : null,
+    "Name" : "Compressed Class Space",
+    "Type" : "NON_HEAP",
+    "ObjectName" : "java.lang:type=MemoryPool,name=Compressed Class Space"
+  }, {
+    "name" : "Hadoop:service=NameNode,name=ReplicatedBlocksState",
+    "modelerType" : "org.apache.hadoop.hdfs.server.namenode.FSNamesystem",
+    "LowRedundancyReplicatedBlocks" : 0,
+    "CorruptReplicatedBlocks" : 0,
+    "MissingReplicatedBlocks" : 0,
+    "MissingReplicationOneBlocks" : 0,
+    "BytesInFutureReplicatedBlocks" : 0,
+    "PendingDeletionReplicatedBlocks" : 0,
+    "TotalReplicatedBlocks" : 643338
+  }, {
+    "name" : "java.lang:type=Memory",
+    "modelerType" : "sun.management.MemoryImpl",
+    "Verbose" : true,
+    "HeapMemoryUsage" : {
+      "committed" : 8375238656,
+      "init" : 8589934592,
+      "max" : 8375238656,
+      "used" : 1964403704
+    },
+    "NonHeapMemoryUsage" : {
+      "committed" : 130691072,
+      "init" : 2555904,
+      "max" : -1,
+      "used" : 127781632
+    },
+    "ObjectPendingFinalizationCount" : 0,
+    "ObjectName" : "java.lang:type=Memory"
+  }, {
+    "name" : "Hadoop:service=NameNode,name=FSNamesystemState",
+    "modelerType" : "org.apache.hadoop.hdfs.server.namenode.FSNamesystem",
+    "CapacityTotal" : 150961081815040,
+    "CapacityUsed" : 22712646926660,
+    "CapacityRemaining" : 117289179161654,
+    "ProvidedCapacityTotal" : 0,
+    "TotalLoad" : 252,
+    "SnapshotStats" : "{\"SnapshottableDirectories\":0,\"Snapshots\":0}",
+    "NumEncryptionZones" : 0,
+    "CurrentTokensCount" : 0,
+    "FsLockQueueLength" : 0,
+    "BlocksTotal" : 643338,
+    "MaxObjects" : 0,
+    "FilesTotal" : 808770,
+    "PendingReplicationBlocks" : 0,
+    "PendingReconstructionBlocks" : 0,
+    "UnderReplicatedBlocks" : 0,
+    "LowRedundancyBlocks" : 0,
+    "ScheduledReplicationBlocks" : 0,
+    "PendingDeletionBlocks" : 0,
+    "BlockDeletionStartTime" : 1737461891471,
+    "FSState" : "Operational",
+    "NumLiveDataNodes" : 20,
+    "NumDeadDataNodes" : 0,
+    "NumDecomLiveDataNodes" : 0,
+    "NumDecomDeadDataNodes" : 0,
+    "NumInServiceLiveDataNodes" : 20,
+    "VolumeFailuresTotal" : 0,
+    "EstimatedCapacityLostTotal" : 0,
+    "NumDecommissioningDataNodes" : 0,
+    "NumStaleDataNodes" : 0,
+    "NumStaleStorages" : 0,
+    "TopUserOpCounts" : "{\"timestamp\":\"2025-02-10T15:36:22+0800\",\"windows\":[{\"ops\":[{\"opType\":\"*\",\"totalCount\":2631,\"topUsers\":[{\"user\":\"work\",\"count\":2345},{\"user\":\"hbase\",\"count\":249},{\"user\":\"spark\",\"count\":20},{\"user\":\"flink\",\"count\":14},{\"user\":\"hdfs\",\"count\":1},{\"user\":\"impala\",\"count\":1},{\"user\":\"yarn\",\"count\":1}],\"allUsers\":[{\"user\":\"work\",\"count\":2345},{\"user\":\"hbase\",\"count\":249},{\"user\":\"spark\",\"count\":20},{\"user\":\"flink\",\"count\":14},{\"user\":\"hdfs\",\"count\":1},{\"user\":\"impala\",\"count\":1},{\"user\":\"yarn\",\"count\":1}]},{\"opType\":\"rollEditLog\",\"totalCount\":1,\"topUsers\":[{\"user\":\"hdfs\",\"count\":1}],\"allUsers\":[{\"user\":\"hdfs\",\"count\":1}]},{\"opType\":\"listCachePools\",\"totalCount\":1,\"topUsers\":[{\"user\":\"impala\",\"count\":1}],\"allUsers\":[{\"user\":\"impala\",\"count\":1}]},{\"opType\":\"listStatus\",\"totalCount\":155,\"topUsers\":[{\"user\":\"hbase\",\"count\":130},{\"user\":\"flink\",\"count\":14},{\"user\":\"spark\",\"count\":10},{\"user\":\"yarn\",\"count\":1}],\"allUsers\":[{\"user\":\"hbase\",\"count\":130},{\"user\":\"flink\",\"count\":14},{\"user\":\"spark\",\"count\":10},{\"user\":\"yarn\",\"count\":1}]},{\"opType\":\"delete\",\"totalCount\":89,\"topUsers\":[{\"user\":\"hbase\",\"count\":89}],\"allUsers\":[{\"user\":\"hbase\",\"count\":89}]},{\"opType\":\"getfileinfo\",\"totalCount\":646,\"topUsers\":[{\"user\":\"work\",\"count\":635},{\"user\":\"hbase\",\"count\":11}],\"allUsers\":[{\"user\":\"work\",\"count\":635},{\"user\":\"hbase\",\"count\":11}]},{\"opType\":\"rename\",\"totalCount\":3,\"topUsers\":[{\"user\":\"hbase\",\"count\":3}],\"allUsers\":[{\"user\":\"hbase\",\"count\":3}]},{\"opType\":\"mkdirs\",\"totalCount\":1,\"topUsers\":[{\"user\":\"hbase\",\"count\":1}],\"allUsers\":[{\"user\":\"hbase\",\"count\":1}]},{\"opType\":\"setTimes\",\"totalCount\":3,\"topUsers\":[{\"user\":\"hbase\",\"count\":3}],\"allUsers\":[{\"user\":\"hbase\",\"count\":3}]},{\"opType\":\"open\",\"totalCount\":1720,\"topUsers\":[{\"user\":\"work\",\"count\":1710},{\"user\":\"spark\",\"count\":10}],\"allUsers\":[{\"user\":\"work\",\"count\":1710},{\"user\":\"spark\",\"count\":10}]},{\"opType\":\"contentSummary\",\"totalCount\":12,\"topUsers\":[{\"user\":\"hbase\",\"count\":12}],\"allUsers\":[{\"user\":\"hbase\",\"count\":12}]}],\"windowLenMs\":60000},{\"ops\":[{\"opType\":\"*\",\"totalCount\":15000,\"topUsers\":[{\"user\":\"work\",\"count\":12653},{\"user\":\"hbase\",\"count\":1795},{\"user\":\"mapred\",\"count\":224},{\"user\":\"yarn\",\"count\":155},{\"user\":\"spark\",\"count\":141},{\"user\":\"flink\",\"count\":24},{\"user\":\"impala\",\"count\":5},{\"user\":\"hdfs\",\"count\":3}],\"allUsers\":[{\"user\":\"work\",\"count\":12653},{\"user\":\"hbase\",\"count\":1795},{\"user\":\"mapred\",\"count\":224},{\"user\":\"yarn\",\"count\":155},{\"user\":\"spark\",\"count\":141},{\"user\":\"flink\",\"count\":24},{\"user\":\"impala\",\"count\":5},{\"user\":\"hdfs\",\"count\":3}]},{\"opType\":\"setErasureCodingPolicy\",\"totalCount\":2,\"topUsers\":[{\"user\":\"work\",\"count\":2}],\"allUsers\":[{\"user\":\"work\",\"count\":2}]},{\"opType\":\"rollEditLog\",\"totalCount\":3,\"topUsers\":[{\"user\":\"hdfs\",\"count\":3}],\"allUsers\":[{\"user\":\"hdfs\",\"count\":3}]},{\"opType\":\"rename (options=[NONE])\",\"totalCount\":14,\"topUsers\":[{\"user\":\"mapred\",\"count\":14}],\"allUsers\":[{\"user\":\"mapred\",\"count\":14}]},{\"opType\":\"listCachePools\",\"totalCount\":5,\"topUsers\":[{\"user\":\"impala\",\"count\":5}],\"allUsers\":[{\"user\":\"impala\",\"count\":5}]},{\"opType\":\"listStatus\",\"totalCount\":525,\"topUsers\":[{\"user\":\"hbase\",\"count\":215},{\"user\":\"mapred\",\"count\":182},{\"user\":\"spark\",\"count\":68},{\"user\":\"work\",\"count\":31},{\"user\":\"flink\",\"count\":24},{\"user\":\"yarn\",\"count\":5}],\"allUsers\":[{\"user\":\"hbase\",\"count\":215},{\"user\":\"mapred\",\"count\":182},{\"user\":\"spark\",\"count\":68},{\"user\":\"work\",\"count\":31},{\"user\":\"flink\",\"count\":24},{\"user\":\"yarn\",\"count\":5}]},{\"opType\":\"delete\",\"totalCount\":170,\"topUsers\":[{\"user\":\"hbase\",\"count\":107},{\"user\":\"yarn\",\"count\":30},{\"user\":\"work\",\"count\":26},{\"user\":\"mapred\",\"count\":7}],\"allUsers\":[{\"user\":\"hbase\",\"count\":107},{\"user\":\"yarn\",\"count\":30},{\"user\":\"work\",\"count\":26},{\"user\":\"mapred\",\"count\":7}]},{\"opType\":\"setReplication\",\"totalCount\":14,\"topUsers\":[{\"user\":\"work\",\"count\":14}],\"allUsers\":[{\"user\":\"work\",\"count\":14}]},{\"opType\":\"getfileinfo\",\"totalCount\":4088,\"topUsers\":[{\"user\":\"work\",\"count\":3213},{\"user\":\"hbase\",\"count\":801},{\"user\":\"yarn\",\"count\":60},{\"user\":\"mapred\",\"count\":14}],\"allUsers\":[{\"user\":\"work\",\"count\":3213},{\"user\":\"hbase\",\"count\":801},{\"user\":\"yarn\",\"count\":60},{\"user\":\"mapred\",\"count\":14}]},{\"opType\":\"rename\",\"totalCount\":92,\"topUsers\":[{\"user\":\"work\",\"count\":49},{\"user\":\"hbase\",\"count\":43}],\"allUsers\":[{\"user\":\"work\",\"count\":49},{\"user\":\"hbase\",\"count\":43}]},{\"opType\":\"mkdirs\",\"totalCount\":13,\"topUsers\":[{\"user\":\"work\",\"count\":9},{\"user\":\"hbase\",\"count\":4}],\"allUsers\":[{\"user\":\"work\",\"count\":9},{\"user\":\"hbase\",\"count\":4}]},{\"opType\":\"create\",\"totalCount\":205,\"topUsers\":[{\"user\":\"work\",\"count\":124},{\"user\":\"hbase\",\"count\":51},{\"user\":\"yarn\",\"count\":30}],\"allUsers\":[{\"user\":\"work\",\"count\":124},{\"user\":\"hbase\",\"count\":51},{\"user\":\"yarn\",\"count\":30}]},{\"opType\":\"setTimes\",\"totalCount\":32,\"topUsers\":[{\"user\":\"hbase\",\"count\":32}],\"allUsers\":[{\"user\":\"hbase\",\"count\":32}]},{\"opType\":\"setPermission\",\"totalCount\":43,\"topUsers\":[{\"user\":\"yarn\",\"count\":30},{\"user\":\"work\",\"count\":13}],\"allUsers\":[{\"user\":\"yarn\",\"count\":30},{\"user\":\"work\",\"count\":13}]},{\"opType\":\"open\",\"totalCount\":9777,\"topUsers\":[{\"user\":\"work\",\"count\":9167},{\"user\":\"hbase\",\"count\":530},{\"user\":\"spark\",\"count\":73},{\"user\":\"mapred\",\"count\":7}],\"allUsers\":[{\"user\":\"work\",\"count\":9167},{\"user\":\"hbase\",\"count\":530},{\"user\":\"spark\",\"count\":73},{\"user\":\"mapred\",\"count\":7}]},{\"opType\":\"contentSummary\",\"totalCount\":17,\"topUsers\":[{\"user\":\"hbase\",\"count\":12},{\"user\":\"work\",\"count\":5}],\"allUsers\":[{\"user\":\"hbase\",\"count\":12},{\"user\":\"work\",\"count\":5}]}],\"windowLenMs\":300000},{\"ops\":[{\"opType\":\"*\",\"totalCount\":60023,\"topUsers\":[{\"user\":\"work\",\"count\":53170},{\"user\":\"hbase\",\"count\":5134},{\"user\":\"spark\",\"count\":582},{\"user\":\"yarn\",\"count\":493},{\"user\":\"mapred\",\"count\":450},{\"user\":\"flink\",\"count\":125},{\"user\":\"hdfs\",\"count\":44},{\"user\":\"impala\",\"count\":19},{\"user\":\"dolphinscheduler\",\"count\":6}],\"allUsers\":[{\"user\":\"work\",\"count\":53170},{\"user\":\"hbase\",\"count\":5134},{\"user\":\"spark\",\"count\":582},{\"user\":\"yarn\",\"count\":493},{\"user\":\"mapred\",\"count\":450},{\"user\":\"flink\",\"count\":125},{\"user\":\"hdfs\",\"count\":44},{\"user\":\"impala\",\"count\":19},{\"user\":\"dolphinscheduler\",\"count\":6}]},{\"opType\":\"setErasureCodingPolicy\",\"totalCount\":5,\"topUsers\":[{\"user\":\"work\",\"count\":5}],\"allUsers\":[{\"user\":\"work\",\"count\":5}]},{\"opType\":\"rollEditLog\",\"totalCount\":11,\"topUsers\":[{\"user\":\"hdfs\",\"count\":11}],\"allUsers\":[{\"user\":\"hdfs\",\"count\":11}]},{\"opType\":\"rename (options=[NONE])\",\"totalCount\":28,\"topUsers\":[{\"user\":\"mapred\",\"count\":28}],\"allUsers\":[{\"user\":\"mapred\",\"count\":28}]},{\"opType\":\"listCachePools\",\"totalCount\":19,\"topUsers\":[{\"user\":\"impala\",\"count\":19}],\"allUsers\":[{\"user\":\"impala\",\"count\":19}]},{\"opType\":\"listStatus\",\"totalCount\":1482,\"topUsers\":[{\"user\":\"hbase\",\"count\":576},{\"user\":\"mapred\",\"count\":364},{\"user\":\"spark\",\"count\":317},{\"user\":\"flink\",\"count\":125},{\"user\":\"work\",\"count\":77},{\"user\":\"yarn\",\"count\":18},{\"user\":\"hdfs\",\"count\":5}],\"allUsers\":[{\"user\":\"hbase\",\"count\":576},{\"user\":\"mapred\",\"count\":364},{\"user\":\"spark\",\"count\":317},{\"user\":\"flink\",\"count\":125},{\"user\":\"work\",\"count\":77},{\"user\":\"yarn\",\"count\":18},{\"user\":\"hdfs\",\"count\":5}]},{\"opType\":\"delete\",\"totalCount\":314,\"topUsers\":[{\"user\":\"work\",\"count\":113},{\"user\":\"yarn\",\"count\":95},{\"user\":\"hbase\",\"count\":92},{\"user\":\"mapred\",\"count\":14}],\"allUsers\":[{\"user\":\"work\",\"count\":113},{\"user\":\"yarn\",\"count\":95},{\"user\":\"hbase\",\"count\":92},{\"user\":\"mapred\",\"count\":14}]},{\"opType\":\"setReplication\",\"totalCount\":34,\"topUsers\":[{\"user\":\"work\",\"count\":34}],\"allUsers\":[{\"user\":\"work\",\"count\":34}]},{\"opType\":\"getfileinfo\",\"totalCount\":23446,\"topUsers\":[{\"user\":\"work\",\"count\":20434},{\"user\":\"hbase\",\"count\":2763},{\"user\":\"yarn\",\"count\":190},{\"user\":\"mapred\",\"count\":29},{\"user\":\"hdfs\",\"count\":27},{\"user\":\"dolphinscheduler\",\"count\":3}],\"allUsers\":[{\"user\":\"work\",\"count\":20434},{\"user\":\"hbase\",\"count\":2763},{\"user\":\"yarn\",\"count\":190},{\"user\":\"mapred\",\"count\":29},{\"user\":\"hdfs\",\"count\":27},{\"user\":\"dolphinscheduler\",\"count\":3}]},{\"opType\":\"rename\",\"totalCount\":835,\"topUsers\":[{\"user\":\"work\",\"count\":685},{\"user\":\"hbase\",\"count\":150}],\"allUsers\":[{\"user\":\"work\",\"count\":685},{\"user\":\"hbase\",\"count\":150}]},{\"opType\":\"mkdirs\",\"totalCount\":69,\"topUsers\":[{\"user\":\"work\",\"count\":53},{\"user\":\"hbase\",\"count\":15},{\"user\":\"mapred\",\"count\":1}],\"allUsers\":[{\"user\":\"work\",\"count\":53},{\"user\":\"hbase\",\"count\":15},{\"user\":\"mapred\",\"count\":1}]},{\"opType\":\"listEncryptionZones\",\"totalCount\":1,\"topUsers\":[{\"user\":\"hdfs\",\"count\":1}],\"allUsers\":[{\"user\":\"hdfs\",\"count\":1}]},{\"opType\":\"create\",\"totalCount\":1629,\"topUsers\":[{\"user\":\"work\",\"count\":1414},{\"user\":\"hbase\",\"count\":120},{\"user\":\"yarn\",\"count\":95}],\"allUsers\":[{\"user\":\"work\",\"count\":1414},{\"user\":\"hbase\",\"count\":120},{\"user\":\"yarn\",\"count\":95}]},{\"opType\":\"setTimes\",\"totalCount\":71,\"topUsers\":[{\"user\":\"hbase\",\"count\":69},{\"user\":\"work\",\"count\":2}],\"allUsers\":[{\"user\":\"hbase\",\"count\":69},{\"user\":\"work\",\"count\":2}]},{\"opType\":\"setPermission\",\"totalCount\":189,\"topUsers\":[{\"user\":\"yarn\",\"count\":95},{\"user\":\"work\",\"count\":94}],\"allUsers\":[{\"user\":\"yarn\",\"count\":95},{\"user\":\"work\",\"count\":94}]},{\"opType\":\"open\",\"totalCount\":31841,\"topUsers\":[{\"user\":\"work\",\"count\":30250},{\"user\":\"hbase\",\"count\":1309},{\"user\":\"spark\",\"count\":265},{\"user\":\"mapred\",\"count\":14},{\"user\":\"dolphinscheduler\",\"count\":3}],\"allUsers\":[{\"user\":\"work\",\"count\":30250},{\"user\":\"hbase\",\"count\":1309},{\"user\":\"spark\",\"count\":265},{\"user\":\"mapred\",\"count\":14},{\"user\":\"dolphinscheduler\",\"count\":3}]},{\"opType\":\"contentSummary\",\"totalCount\":49,\"topUsers\":[{\"user\":\"hbase\",\"count\":40},{\"user\":\"work\",\"count\":9}],\"allUsers\":[{\"user\":\"hbase\",\"count\":40},{\"user\":\"work\",\"count\":9}]}],\"windowLenMs\":1500000}]}",
+    "TotalSyncCount" : 1,
+    "TotalSyncTimes" : "1 4 ",
+    "NumInMaintenanceLiveDataNodes" : 0,
+    "NumInMaintenanceDeadDataNodes" : 0,
+    "NumEnteringMaintenanceDataNodes" : 0
+  }, {
+    "name" : "java.nio:type=BufferPool,name=mapped",
+    "modelerType" : "sun.management.ManagementFactoryHelper$1",
+    "Count" : 0,
+    "TotalCapacity" : 0,
+    "MemoryUsed" : 0,
+    "Name" : "mapped",
+    "ObjectName" : "java.nio:type=BufferPool,name=mapped"
+  }, {
+    "name" : "java.lang:type=MemoryPool,name=Par Survivor Space",
+    "modelerType" : "sun.management.MemoryPoolImpl",
+    "Valid" : true,
+    "PeakUsage" : {
+      "committed" : 214695936,
+      "init" : 214695936,
+      "max" : 214695936,
+      "used" : 214695936
+    },
+    "MemoryManagerNames" : [ "ConcurrentMarkSweep", "ParNew" ],
+    "UsageThresholdSupported" : false,
+    "CollectionUsageThreshold" : 0,
+    "CollectionUsageThresholdExceeded" : false,
+    "CollectionUsageThresholdCount" : 0,
+    "CollectionUsageThresholdSupported" : true,
+    "Usage" : {
+      "committed" : 214695936,
+      "init" : 214695936,
+      "max" : 214695936,
+      "used" : 6150808
+    },
+    "CollectionUsage" : {
+      "committed" : 214695936,
+      "init" : 214695936,
+      "max" : 214695936,
+      "used" : 6150808
+    },
+    "Name" : "Par Survivor Space",
+    "Type" : "HEAP",
+    "ObjectName" : "java.lang:type=MemoryPool,name=Par Survivor Space"
+  }, {
+    "name" : "Hadoop:service=NameNode,name=RetryCache.NameNodeRetryCache",
+    "modelerType" : "RetryCache.NameNodeRetryCache",
+    "tag.Context" : "rpc",
+    "tag.Hostname" : "master-1-1.emr-demo.cn-north-1.emr.example.com",
+    "CacheCleared" : 0,
+    "CacheHit" : 560,
+    "CacheUpdated" : 25053823
+  }, {
+    "name" : "com.sun.management:type=DiagnosticCommand",
+    "modelerType" : "sun.management.DiagnosticCommandImpl"
+  }, {
+    "name" : "Hadoop:service=NameNode,name=RpcActivityForPort8020",
+    "modelerType" : "RpcActivityForPort8020",
+    "tag.port" : "8020",
+    "tag.serverName" : "ClientNamenodeProtocol",
+    "tag.Context" : "rpc",
+    "tag.NumOpenConnectionsPerUser" : "{\"work\":139,\"impala\":1,\"flink\":3,\"spark\":3,\"hdfs\":22,\"yarn\":1,\"hbase\":21}",
+    "tag.Hostname" : "master-1-1.emr-demo.cn-north-1.emr.example.com",
+    "DeferredRpcProcessingTimeNumOps" : 0,
+    "DeferredRpcProcessingTimeAvgTime" : 0.0,
+    "ReceivedBytes" : 81209994332,
+    "RpcAuthenticationFailures" : 0,
+    "RpcAuthenticationSuccesses" : 0,
+    "RpcAuthorizationFailures" : 0,
+    "RpcAuthorizationSuccesses" : 26661589,
+    "RpcClientBackoff" : 0,
+    "RpcLockWaitTimeNumOps" : 253756548,
+    "RpcLockWaitTimeAvgTime" : 0.0259009009009009,
+    "RpcProcessingTimeNumOps" : 253756548,
+    "RpcProcessingTimeAvgTime" : 0.052552552552552555,
+    "RpcQueueTimeNumOps" : 253756548,
+    "RpcQueueTimeAvgTime" : 0.0,
+    "RpcSlowCalls" : 0,
+    "SentBytes" : 248400246049,
+    "NumOpenConnections" : 190,
+    "CallQueueLength" : 0,
+    "NumDroppedConnections" : 0
+  }, {
+    "name" : "Hadoop:service=NameNode,name=UgiMetrics",
+    "modelerType" : "UgiMetrics",
+    "tag.Context" : "ugi",
+    "tag.Hostname" : "master-1-1.emr-demo.cn-north-1.emr.example.com",
+    "GetGroupsNumOps" : 86663,
+    "GetGroupsAvgTime" : 0.0,
+    "LoginFailureNumOps" : 0,
+    "LoginFailureAvgTime" : 0.0,
+    "LoginSuccessNumOps" : 1,
+    "LoginSuccessAvgTime" : 2.0,
+    "RenewalFailures" : 0,
+    "RenewalFailuresTotal" : 0
+  }, {
+    "name" : "com.sun.management:type=HotSpotDiagnostic",
+    "modelerType" : "sun.management.HotSpotDiagnostic",
+    "DiagnosticOptions" : [ {
+      "name" : "HeapDumpBeforeFullGC",
+      "origin" : "DEFAULT",
+      "value" : "false",
+      "writeable" : true
+    }, {
+      "name" : "HeapDumpAfterFullGC",
+      "origin" : "DEFAULT",
+      "value" : "false",
+      "writeable" : true
+    }, {
+      "name" : "HeapDumpOnOutOfMemoryError",
+      "origin" : "DEFAULT",
+      "value" : "false",
+      "writeable" : true
+    }, {
+      "name" : "HeapDumpPath",
+      "origin" : "DEFAULT",
+      "value" : "",
+      "writeable" : true
+    }, {
+      "name" : "CMSAbortablePrecleanWaitMillis",
+      "origin" : "DEFAULT",
+      "value" : "100",
+      "writeable" : true
+    }, {
+      "name" : "CMSWaitDuration",
+      "origin" : "DEFAULT",
+      "value" : "2000",
+      "writeable" : true
+    }, {
+      "name" : "CMSTriggerInterval",
+      "origin" : "DEFAULT",
+      "value" : "-1",
+      "writeable" : true
+    }, {
+      "name" : "PrintGC",
+      "origin" : "VM_CREATION",
+      "value" : "true",
+      "writeable" : true
+    }, {
+      "name" : "PrintGCDetails",
+      "origin" : "VM_CREATION",
+      "value" : "true",
+      "writeable" : true
+    }, {
+      "name" : "PrintGCDateStamps",
+      "origin" : "VM_CREATION",
+      "value" : "true",
+      "writeable" : true
+    }, {
+      "name" : "PrintGCTimeStamps",
+      "origin" : "VM_CREATION",
+      "value" : "true",
+      "writeable" : true
+    }, {
+      "name" : "PrintGCID",
+      "origin" : "DEFAULT",
+      "value" : "false",
+      "writeable" : true
+    }, {
+      "name" : "PrintClassHistogramBeforeFullGC",
+      "origin" : "DEFAULT",
+      "value" : "false",
+      "writeable" : true
+    }, {
+      "name" : "PrintClassHistogramAfterFullGC",
+      "origin" : "DEFAULT",
+      "value" : "false",
+      "writeable" : true
+    }, {
+      "name" : "PrintClassHistogram",
+      "origin" : "DEFAULT",
+      "value" : "false",
+      "writeable" : true
+    }, {
+      "name" : "MinHeapFreeRatio",
+      "origin" : "DEFAULT",
+      "value" : "40",
+      "writeable" : true
+    }, {
+      "name" : "MaxHeapFreeRatio",
+      "origin" : "DEFAULT",
+      "value" : "70",
+      "writeable" : true
+    }, {
+      "name" : "PrintConcurrentLocks",
+      "origin" : "DEFAULT",
+      "value" : "false",
+      "writeable" : true
+    }, {
+      "name" : "UnlockCommercialFeatures",
+      "origin" : "DEFAULT",
+      "value" : "false",
+      "writeable" : true
+    } ],
+    "ObjectName" : "com.sun.management:type=HotSpotDiagnostic"
+  }, {
+    "name" : "java.lang:type=MemoryPool,name=CMS Old Gen",
+    "modelerType" : "sun.management.MemoryPoolImpl",
+    "Valid" : true,
+    "PeakUsage" : {
+      "committed" : 6442450944,
+      "init" : 6442450944,
+      "max" : 6442450944,
+      "used" : 4509968344
+    },
+    "MemoryManagerNames" : [ "ConcurrentMarkSweep" ],
+    "UsageThreshold" : 0,
+    "UsageThresholdExceeded" : false,
+    "UsageThresholdCount" : 0,
+    "UsageThresholdSupported" : true,
+    "CollectionUsageThreshold" : 0,
+    "CollectionUsageThresholdExceeded" : false,
+    "CollectionUsageThresholdCount" : 0,
+    "CollectionUsageThresholdSupported" : true,
+    "Usage" : {
+      "committed" : 6442450944,
+      "init" : 6442450944,
+      "max" : 6442450944,
+      "used" : 618005896
+    },
+    "CollectionUsage" : {
+      "committed" : 6442450944,
+      "init" : 6442450944,
+      "max" : 6442450944,
+      "used" : 360951256
+    },
+    "Name" : "CMS Old Gen",
+    "Type" : "HEAP",
+    "ObjectName" : "java.lang:type=MemoryPool,name=CMS Old Gen"
+  } ]
+}
